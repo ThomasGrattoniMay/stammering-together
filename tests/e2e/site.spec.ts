@@ -1,0 +1,253 @@
+import AxeBuilder from "@axe-core/playwright";
+import { expect, test as base, type Page } from "@playwright/test";
+
+/** Every test also fails on an uncaught error or a console error. */
+const test = base.extend<{ quiet: void }>({
+  quiet: [async ({ page }, use) => {
+    const problems: string[] = [];
+    page.on("pageerror", (e) => problems.push(e.message));
+    page.on("console", (m) => { if (m.type() === "error") problems.push(m.text()); });
+    await use();
+    expect(problems).toEqual([]);
+  }, { auto: true }],
+});
+
+const paths = ["", "vision", "app", "network", "events", "for-charities", "founder", "faq", "get-involved", "contact", "about-this-demo"];
+const at = (locale: string, path = "") => `/${locale}/${path ? `${path}/` : ""}`;
+const openPhone = async (page: Page, locale = "en") => {
+  await page.goto(at(locale, "app"));
+  const phone = page.getByTestId("phone");
+  await expect(phone.locator("nav")).toBeVisible();
+  return phone;
+};
+const tab = (phone: ReturnType<Page["getByTestId"]>, name: string) => phone.locator("nav").getByRole("button", { name }).click();
+
+test.describe("pages", () => {
+  for (const path of paths) test(`/${path} has one heading, a title and no accessibility violations`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto(at("en", path));
+    await expect(page.locator("h1")).toHaveCount(1);
+    await expect(page).toHaveTitle(/Stammering Together/);
+    await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", /.{30,}/);
+    await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 700) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 40)); } });
+    await page.waitForTimeout(500);
+    /* Close map markers may overlap. The list beside the map offers the same choices at full size. */
+    const { violations } = await new AxeBuilder({ page }).exclude(".map-marker").exclude(".map-cluster").withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa"]).analyze();
+    expect(violations.map((v) => `${v.id}: ${v.nodes.slice(0, 4).map((n) => `${n.target} ${n.any[0]?.message ?? ""}`).join(" | ")}`)).toEqual([]);
+  });
+
+  test("every internal link leads to a page", async ({ page, request }) => {
+    const links = new Set<string>();
+    for (const path of paths) {
+      await page.goto(at("en", path));
+      for (const href of await page.locator("a[href^='/']").evaluateAll((all) => all.map((a) => a.getAttribute("href")!))) links.add(href.split("#")[0]!);
+    }
+    expect(links.size).toBeGreaterThanOrEqual(paths.length - 1);
+    for (const href of links) expect((await request.get(href)).status(), href).toBe(200);
+  });
+
+  test("main navigation works", async ({ page }) => {
+    await page.goto(at("en"));
+    await page.getByRole("navigation", { name: "Main" }).getByRole("link", { name: "For charities" }).click();
+    await expect(page).toHaveURL(/\/en\/for-charities/);
+  });
+});
+
+test.describe("languages", () => {
+  test("the menu changes language and keeps the page", async ({ page }) => {
+    await page.goto(at("en", "events"));
+    await page.getByRole("banner").getByRole("button", { name: /^Language/ }).click();
+    await page.getByRole("menuitemradio", { name: "العربية" }).click();
+    await expect(page).toHaveURL(/\/ar\/events/);
+    await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
+    await expect(page.locator("html")).toHaveAttribute("lang", "ar");
+  });
+  for (const locale of ["fr", "es", "pt", "de", "hi", "ar", "zh", "ja"]) test(`${locale} home page is translated and fits a small phone`, async ({ page }) => {
+    await page.setViewportSize({ width: 360, height: 740 });
+    await page.goto(at(locale));
+    await expect(page.locator("h1")).not.toContainText("Connecting");
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0);
+  });
+  test("a phone greeting changes only the app language", async ({ page }) => {
+    await page.goto(at("en"));
+    await page.getByRole("button", { name: /Bonjour/ }).click();
+    await expect(page.getByTestId("phone").first()).toContainText("communauté");
+    await expect(page.locator("h1")).toContainText("Connecting");
+  });
+});
+
+test.describe("phone", () => {
+  test("search, filters and list or map", async ({ page }) => {
+    const phone = await openPhone(page);
+    await tab(phone, "Discover");
+    await phone.getByRole("searchbox").fill("lyon");
+    await expect(phone.getByText("Atelier Parole Libre")).toBeVisible();
+    await expect(phone.getByText("Northern Stammering Network")).toHaveCount(0);
+    await phone.getByRole("searchbox").fill("");
+    await phone.getByRole("button", { name: "Map", exact: true }).click();
+    await expect(phone.locator("[data-provider]")).toBeVisible();
+  });
+  test("calendar and event registration", async ({ page }) => {
+    const phone = await openPhone(page);
+    await tab(phone, "Discover");
+    await phone.getByRole("button", { name: "Events", exact: true }).click();
+    await phone.getByRole("button", { name: "Calendar", exact: true }).click();
+    await expect(phone.getByRole("button", { name: /^[A-Z][a-z]+ 20\d\d$/ })).toHaveCount(2);
+    await phone.getByRole("button", { name: "Upcoming" }).click();
+    await phone.getByText("Interviews on your own terms").click();
+    await phone.getByRole("button", { name: "Register", exact: true }).click();
+    await expect(phone.getByText("Registered (demonstration)")).toBeVisible();
+  });
+  test("support journey asks for consent before sharing", async ({ page }) => {
+    const phone = await openPhone(page);
+    await phone.getByRole("button", { name: /Find support/ }).click();
+    await phone.getByRole("button", { name: "Start" }).click();
+    await expect(phone.getByRole("button", { name: "Continue" })).toBeDisabled();
+    for (const answer of ["For me", "Joining a group", "Adults", "English", "Europe", "Either is fine", "Text message"]) {
+      await phone.getByText(answer, { exact: true }).click();
+      await phone.getByRole("button", { name: "Continue" }).click();
+    }
+    await expect(phone.getByText("Why this is suggested").first()).toBeVisible();
+    await phone.getByRole("button", { name: "Ask about support" }).first().click();
+    const send = phone.getByRole("button", { name: "Send enquiry" });
+    await expect(send).toBeDisabled();
+    await phone.getByRole("checkbox").check();
+    await send.click();
+    await expect(phone.getByText(/Nothing was sent/)).toBeVisible();
+  });
+  test("messages, requests and reset", async ({ page }) => {
+    const phone = await openPhone(page);
+    await tab(phone, "Messages");
+    await phone.getByRole("button", { name: /Wanjiru/ }).click();
+    await phone.getByRole("textbox").fill("Thank you, that helps");
+    await phone.getByRole("button", { name: "Send" }).click();
+    await expect(phone.getByText("Thank you, that helps")).toBeVisible();
+    await page.getByRole("button", { name: "Reset" }).first().click();
+    await expect(phone.getByText("Welcome to your community.")).toBeVisible();
+    await tab(phone, "Messages");
+    await expect(phone.getByText("Thank you, that helps")).toHaveCount(0);
+  });
+  test("translation is offered on request and labelled", async ({ page }) => {
+    const phone = await openPhone(page);
+    await tab(phone, "Community");
+    await phone.getByText("Mon fils de quatre ans commence à bégayer").click();
+    await phone.getByRole("button", { name: "Translate" }).first().click();
+    await expect(phone.getByText(/Machine translation/).first()).toBeVisible();
+  });
+  test("has no accessibility violations on its main screens, in English and Arabic", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    for (const locale of ["en", "ar"]) {
+      const phone = await openPhone(page, locale);
+      for (let i = 0; i < 5; i++) {
+        await phone.locator("nav button").nth(i).click();
+        const { violations } = await new AxeBuilder({ page }).include('[data-testid="phone"]').withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+        expect(violations.map((v) => `${locale} tab ${i} ${v.id}: ${v.nodes.slice(0, 3).map((n) => `${n.target} ${n.any[0]?.message ?? ""}`).join(" | ")}`)).toEqual([]);
+      }
+    }
+  });
+  test("opens full screen on a phone and closes with Escape", async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto(at("en"));
+    await page.getByRole("button", { name: "Open full screen" }).first().click();
+    const full = page.getByTestId("phone-full");
+    await tab(full, "Community");
+    await expect(full.getByText("Telling a new team, or not telling them")).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(full).toHaveCount(0);
+  });
+});
+
+test.describe("map", () => {
+  test("search, selection and keyboard", async ({ page }) => {
+    await page.goto(at("en", "network"));
+    await expect(page.locator("[data-provider=open]")).toBeVisible();
+    await page.getByRole("searchbox").fill("STAMMA");
+    await page.locator("main li button").filter({ hasText: "STAMMA" }).first().click();
+    await expect(page.getByText(/not a partner/i).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: /Google Maps/ })).toHaveAttribute("href", /google\.com\/maps/);
+  });
+  test("filters by country", async ({ page }) => {
+    await page.goto(at("en", "network"));
+    /* Repeated, because a choice made before the page is interactive is not kept. */
+    await expect(async () => {
+      await page.getByLabel("Country", { exact: true }).selectOption("BR");
+      await expect(page.locator("main li button").filter({ hasText: "STAMMA" })).toHaveCount(0, { timeout: 500 });
+    }).toPass();
+    await expect(page.locator("main li button").filter({ hasText: "Casa das Conversas" })).toBeVisible();
+  });
+});
+
+test.describe("events", () => {
+  test("filters, details and calendar file", async ({ page }) => {
+    await page.goto(at("en", "events"));
+    const list = page.getByTestId("event-list");
+    await expect(list.locator("> li")).toHaveCount(12);
+    await expect(async () => {
+      await page.locator("main").getByLabel("Language", { exact: true }).first().selectOption("fr");
+      await expect(list.locator("> li")).toHaveCount(1, { timeout: 500 });
+    }).toPass();
+    await list.getByRole("button", { name: "Café des familles" }).click();
+    const download = page.waitForEvent("download");
+    await page.getByRole("dialog").getByRole("button", { name: "Add to calendar" }).click();
+    expect((await download).suggestedFilename()).toMatch(/\.ics$/);
+    await page.keyboard.press("Escape");
+    await expect(page.getByRole("dialog")).toHaveCount(0);
+  });
+});
+
+test.describe("charity dashboard", () => {
+  test("a published event appears in the phone", async ({ page }) => {
+    await page.goto(at("en", "for-charities"));
+    const board = page.getByTestId("dashboard");
+    await board.scrollIntoViewIfNeeded();
+    await board.getByRole("navigation").getByRole("button", { name: "Events" }).click();
+    await board.getByRole("button", { name: "Create an event" }).click();
+    await board.getByRole("button", { name: "Publish event" }).click();
+    await expect(board.getByRole("alert")).toBeVisible();
+    await board.getByLabel("Title").fill("Open evening for new members");
+    await board.getByRole("button", { name: "Publish event" }).click();
+    await expect(board.getByRole("status")).toContainText("is published");
+    const phone = page.getByTestId("phone");
+    await phone.scrollIntoViewIfNeeded();
+    await expect(phone.getByText("Open evening for new members")).toBeVisible();
+  });
+  test("every section opens without accessibility violations", async ({ page }) => {
+    await page.goto(at("en", "for-charities"));
+    const board = page.getByTestId("dashboard");
+    await board.scrollIntoViewIfNeeded();
+    const buttons = board.getByRole("navigation").getByRole("button");
+    await expect(buttons).toHaveCount(9);
+    for (let i = 0; i < 9; i++) {
+      await buttons.nth(i).click();
+      const { violations } = await new AxeBuilder({ page }).include('[data-testid="dashboard"]').withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+      expect(violations.map((v) => `${i} ${v.id}: ${v.nodes.slice(0, 3).map((n) => `${n.target} ${n.any[0]?.message ?? ""}`).join(" | ")}`)).toEqual([]);
+    }
+  });
+});
+
+test.describe("interest form", () => {
+  test("explains errors, then says plainly that nothing was sent", async ({ page }) => {
+    await page.goto(at("en", "get-involved"));
+    await page.getByRole("button", { name: "Complete the demonstration" }).click();
+    await expect(page.locator("main [role=alert]")).toHaveCount(7);
+    for (const [label, value] of [["Organisation", "Example Charity"], ["Country", "Ireland"], ["Your name", "Sample Person"], ["Your role", "Trustee"], ["Email address", "person@example.org"]] as const) await page.getByLabel(label, { exact: true }).fill(value);
+    await page.getByLabel("Giving feedback").check();
+    await page.getByLabel(/I agree/).check();
+    await page.getByRole("button", { name: "Complete the demonstration" }).click();
+    await expect(page.getByText("Nothing has been sent")).toBeVisible();
+    await expect(page.locator("pre")).toContainText("Example Charity");
+  });
+});
+
+test("home page has no horizontal scrolling at common widths", async ({ page }) => {
+  for (const width of [320, 390, 768, 1024, 1440]) {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto(at("en"));
+    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), String(width)).toBeLessThanOrEqual(0);
+  }
+});
+
+test("stays hidden from search engines until switched on", async ({ page }) => {
+  await page.goto(at("en"));
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute("content", /noindex/);
+});

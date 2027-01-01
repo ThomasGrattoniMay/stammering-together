@@ -1,0 +1,460 @@
+{
+ "common": {
+  "skip": "Aller au contenu",
+  "englishOnly": "Cette partie n’est disponible qu’en anglais pour l’instant.",
+  "seeInApp": "Voir dans l’application"
+ },
+ "nav": {
+  "main": "Principal",
+  "vision": "Notre vision",
+  "app": "L’application",
+  "network": "Réseau mondial",
+  "charities": "Associations",
+  "about": "À propos",
+  "events": "Événements et bibliothèque",
+  "faq": "Questions",
+  "contact": "Contact",
+  "involved": "Participer",
+  "demo": "À propos de cette démonstration",
+  "cta": "Devenir partenaire fondateur",
+  "open": "Ouvrir le menu",
+  "close": "Fermer le menu",
+  "language": "Langue"
+ },
+ "footer": {
+  "nav": "Pied de page",
+  "line": "Une plateforme. De nombreuses organisations. Une communauté mondiale.",
+  "notice": "{name} est un titre provisoire. Ce site présente un projet de plateforme. Ce n’est pas une association déclarée, aucune organisation n’y participe encore et l’application n’est pas en service. Les personnes, messages, événements et chiffres des démonstrations sont fictifs. Les organisations réelles sont présentées à partir d’informations publiques."
+ },
+ "phone": {
+  "label": "Démonstration interactive de l’application",
+  "demo": "Démonstration, données fictives",
+  "reset": "Réinitialiser",
+  "expand": "Plein écran",
+  "close": "Fermer l’application"
+ },
+ "hero": {
+  "label": "Une initiative pour la communauté mondiale du bégaiement",
+  "title": "Relier le monde du <a>bégaiement.</a>",
+  "text": "Imaginez un lieu où les personnes qui bégaient trouvent du soutien, échangent avec d’autres et découvrent le travail d’associations du monde entier. Nous construisons une plateforme pour que cela devienne possible.",
+  "cta": "Devenir partenaire fondateur",
+  "cta2": "Explorer l’application",
+  "note": "Une initiative indépendante à la recherche d’associations fondatrices.",
+  "languages": "Choisir la langue de l’application",
+  "languagesHint": "Touchez une salutation. L’application change de langue."
+ },
+ "mission": {
+  "statement": "Le lieu où vous vivez, la langue que vous parlez et votre situation ne devraient pas décider si vous pouvez trouver du soutien, ou vous trouver les uns les autres.",
+  "one": "Partout dans le monde, des associations et des groupes d’entraide font déjà ce travail avec beaucoup de soin. Vu de l’extérieur, il est souvent difficile à trouver.",
+  "two": "Nous voulons réunir ce travail sur une plateforme multilingue, pour que davantage de personnes découvrent ce qui existe déjà."
+ },
+ "challenge": {
+  "title": "Le soutien existe. Le trouver devrait être plus simple.",
+  "text": "Un groupe ici, une brochure là, une vidéo partagée une seule fois. Les informations utiles sont dispersées entre de nombreux sites, langues et pays, et la plupart des gens n’en voient qu’une petite partie.",
+  "evidence": "Le bégaiement est courant. Le <link>NHS britannique estime</link> qu’il concerne environ 1 adulte sur 50, et qu’environ 1 jeune enfant sur 12 traverse une période de bégaiement.",
+  "toggle": "Comparer",
+  "today": "Aujourd’hui",
+  "together": "Ensemble",
+  "todayNote": "Une illustration des endroits où une seule personne devrait chercher.",
+  "togetherNote": "Les sept mêmes choses, chacune appartenant toujours à l’organisation qui l’a créée.",
+  "slips": {
+   "group": {
+    "what": "Groupe du soir, deuxième mardi",
+    "where": "Sur le site d’une association"
+   },
+   "leaflet": {
+    "what": "Brochure pour les enseignants",
+    "where": "Dans la salle d’attente d’une clinique"
+   },
+   "post": {
+    "what": "Atelier sur les entretiens d’embauche",
+    "where": "Dans une publication sur un réseau social"
+   },
+   "newsletter": {
+    "what": "Week-end en famille, dernières places",
+    "where": "Dans la lettre aux membres"
+   },
+   "chat": {
+    "what": "« Quelqu’un connaît un groupe en arabe ? »",
+    "where": "Dans une discussion privée"
+   },
+   "pdf": {
+    "what": "Guide pour les parents, en français",
+    "where": "Dans un PDF, page 14"
+   },
+   "talk": {
+    "what": "Témoignages d’étudiants qui bégaient",
+    "where": "Sur une chaîne vidéo"
+   }
+  }
+ },
+ "model": {
+  "title": "Chacun garde sa place. Nous construisons <a>la table.</a>",
+  "text": "En rapprochant les organisations existantes, nous pouvons rendre leur travail commun plus facile à découvrir, plus accessible et mieux relié.",
+  "centre": "Un lieu commun pour être trouvé",
+  "alt": "Une table ronde vue d’en haut. Autour sont assis les organisations, les événements, les ressources, les services, les personnes qui bégaient, les familles et les pairs. La plateforme commune est la table au centre.",
+  "seats": {
+   "organisations": {
+    "name": "Associations et organisations",
+    "short": "Associations",
+    "text": "Elles apportent leur savoir, la confiance et des années de travail. Elles gardent leur nom, leur indépendance, leur site et leur communauté."
+   },
+   "events": {
+    "name": "Événements",
+    "short": "Événements",
+    "text": "Annoncés une fois par l’organisateur, puis montrés aux personnes qui parlent cette langue, à leur heure."
+   },
+   "resources": {
+    "name": "Articles et guides",
+    "short": "Guides",
+    "text": "Ils restent sur le site de leur éditeur. La plateforme aide à les trouver et y envoie les lecteurs."
+   },
+   "services": {
+    "name": "Services de soutien",
+    "short": "Soutien",
+    "text": "Chaque organisation décide de ce qu’elle propose et si elle accepte des demandes. Rien n’est partagé sans accord."
+   },
+   "people": {
+    "name": "Personnes qui bégaient",
+    "short": "Personnes",
+    "text": "Elles cherchent ce qu’elles veulent, dans leur langue, sans avoir besoin d’un compte."
+   },
+   "families": {
+    "name": "Familles",
+    "short": "Familles",
+    "text": "Elles trouvent des informations claires et d’autres parents qui se sont posé les mêmes questions."
+   },
+   "peers": {
+    "name": "Liens entre pairs",
+    "short": "Pairs",
+    "text": "Des personnes qui ont une expérience à partager et d’autres qui aimeraient l’entendre, mises en relation seulement si les deux le veulent."
+   }
+  }
+ },
+ "map": {
+  "title": "Un beau travail se fait sur <a>chaque continent.</a>",
+  "text": "L’ambition est de relier des organisations par-delà les pays, les langues et les communautés. Cette carte part de ce qui est déjà public et montre à quoi pourrait ressembler un réseau plus complet.",
+  "search": "Nom, ville ou pays",
+  "count": "{count, plural, =0 {Aucune organisation} one {# organisation} other {# organisations}}",
+  "results": "Organisations",
+  "view": "Affichage",
+  "back": "Toutes les organisations",
+  "where": "Où",
+  "country": "Pays",
+  "status": "Statut",
+  "type": "Type d’organisation",
+  "meeting": "Mode de rencontre",
+  "google": "Ouvrir dans Google Maps",
+  "legend": {
+   "confirmed": "A accepté par écrit de participer. Il n’y en a pas encore.",
+   "listed": "Une organisation réelle, présentée à partir d’informations publiques. Ni partenaire, ni soutien déclaré.",
+   "illustrative": "Fictif, pour montrer à quoi ressemblerait un profil complet."
+  },
+  "more": "Ouvrir le répertoire complet"
+ },
+ "tour": {
+  "title": "Faites un tour dans l’application",
+  "text": "Tout fonctionne sur ce téléphone. Explorez-le librement ou laissez la visite vous montrer six points de départ.",
+  "play": "Lancer la visite",
+  "pause": "Pause",
+  "steps": {
+   "discover": {
+    "name": "Découvrir des associations",
+    "text": "Cherchez par pays, langue ou type de soutien, en liste ou sur une carte."
+   },
+   "events": {
+    "name": "Explorer les événements",
+    "text": "Voyez l’heure de l’organisateur et la vôtre, le prix et l’accessibilité."
+   },
+   "library": {
+    "name": "Trouver des informations",
+    "text": "Des sélections pour les parents, les étudiants et la vie au travail, avec un lien vers la source."
+   },
+   "community": {
+    "name": "Rejoindre la communauté",
+    "text": "Des conversations sans compteur d’abonnés ni score de popularité."
+   },
+   "support": {
+    "name": "Demander du soutien",
+    "text": "Sept questions courtes, des raisons claires et votre accord avant tout partage."
+   },
+   "languages": {
+    "name": "Échanger entre les langues",
+    "text": "Lisez un message dans sa langue d’origine, ou demandez une traduction."
+   }
+  }
+ },
+ "eventsHome": {
+  "title": "Un calendrier tenu à <a>plusieurs mains.</a>",
+  "text": "Plus besoin de consulter une douzaine de sites et de lettres d’information. Chaque organisation ajoute ses événements, et tout le monde peut les trouver.",
+  "fictional": "Événements fictifs d’organisations fictives.",
+  "all": "Tous les événements et le calendrier",
+  "libraryTitle": "Une bibliothèque qui renvoie à la source",
+  "libraryText": "Ces liens sont réels. Chacun mène à l’organisation qui a écrit le texte, car son travail mérite d’être lu dans ses propres mots."
+ },
+ "communityHome": {
+  "title": "Être compris sans devoir s’expliquer",
+  "text": "On raconte une journée ordinaire, on se pose des questions et on n’est pas toujours d’accord, avec bienveillance. Certains suivent une thérapie, d’autres non. Tous ont leur place.",
+  "fictional": "Une conversation fictive écrite pour cette démonstration.",
+  "peerTitle": "Toujours savoir à qui l’on parle",
+  "peerText": "Les pairs aidants apportent leur vécu. Ce ne sont pas des thérapeutes, et l’application ne laisse jamais de doute.",
+  "roles": {
+   "member": "Toute personne qui participe",
+   "peer": "Partage son vécu",
+   "mentor": "A suivi une formation avec une organisation",
+   "charity": "Parle au nom d’une organisation",
+   "professional": "Possède une qualification reconnue"
+  }
+ },
+ "supportHome": {
+  "title": "De la recherche à l’aide",
+  "text": "Quelques questions, sans se presser, mènent à des organisations adaptées, avec la raison de chaque suggestion. La personne en choisit une, ou aucune.",
+  "cta": "Essayer le parcours",
+  "choose": "Vous décidez de ce qui est partagé",
+  "receipt": "Ce que l’organisation verrait",
+  "nothing": "Rien du tout",
+  "withdraw": "Dans un vrai service, vous pourriez revenir sur ce choix à tout moment.",
+  "share": {
+   "need": {
+    "label": "Ce qui aiderait",
+    "value": "Rejoindre un groupe"
+   },
+   "language": {
+    "label": "Langue",
+    "value": "Portugais"
+   },
+   "region": {
+    "label": "Région approximative",
+    "value": "Amérique du Sud"
+   },
+   "age": {
+    "label": "Tranche d’âge",
+    "value": "Adulte"
+   },
+   "contact": {
+    "label": "Comment répondre",
+    "value": "Par message écrit"
+   },
+   "name": {
+    "label": "Prénom",
+    "value": "Prénom fictif"
+   }
+  }
+ },
+ "languagesHome": {
+  "title": "Pas traduit après coup. Multilingue dès le départ.",
+  "text": "Choisissez une langue et lisez la même promesse. Le site et l’application fonctionnent en neuf langues, et d’autres peuvent s’ajouter.",
+  "choose": "Afficher en",
+  "note": "Ces traductions sont des ébauches à faire relire par des personnes qui parlent chaque langue. Les informations cliniques, de consentement et de protection seraient toujours relues par une personne avant publication."
+ },
+ "benefits": {
+  "title": "Votre travail. Une portée plus large. Une <a>communauté mondiale</a> plus forte.",
+  "text": "Partout dans le monde, des organisations offrent déjà un soutien, des ressources et des occasions précieuses. Notre ambition est de réunir ce travail sur une plateforme accessible, pour que davantage de personnes découvrent le soutien qui existe déjà.",
+  "gainTitle": "Ce que la participation pourrait apporter",
+  "gain": {
+   "visible": {
+    "name": "Être plus facile à trouver",
+    "text": "Une personne qui cherche dans votre langue ou près de chez vous pourrait vous trouver sans connaître votre nom."
+   },
+   "events": {
+    "name": "Remplir la salle",
+    "text": "Ajoutez un événement une fois : il apparaît dans le calendrier commun, chez vos abonnés et dans la recherche."
+   },
+   "reach": {
+    "name": "Être lu plus largement",
+    "text": "Vos guides restent sur votre site et touchent des lecteurs que votre lettre n’atteint pas."
+   },
+   "enquiries": {
+    "name": "Recevoir des demandes mieux préparées",
+    "text": "Les personnes savent déjà ce que vous proposez et ont accepté de partager leur question avec vous."
+   },
+   "learn": {
+    "name": "Travailler avec d’autres",
+    "text": "Rencontrez des organisations qui se posent les mêmes questions et préparez ensemble des campagnes ou des événements."
+   }
+  },
+  "notTitle": "Ce que cela ne voudrait pas dire",
+  "not": {
+   "independence": "Renoncer à votre indépendance ou à votre identité",
+   "website": "Remplacer votre site",
+   "ownership": "Perdre la propriété de vos ressources",
+   "services": "Céder le contrôle de vos services",
+   "data": "Partager automatiquement des informations confidentielles",
+   "money": "Prendre un engagement financier"
+  },
+  "honest": "Nous ne pouvons promettre ni public, ni financement, ni nombre de demandes, et nous ne ferons pas semblant."
+ },
+ "dashboard": {
+  "title": "Votre organisation, entre vos mains",
+  "text": "Une démonstration fonctionnelle de ce qu’une association participante pourrait gérer. Créez un événement et il apparaît sur le téléphone de cette page.",
+  "englishOnly": "Cette démonstration n’est disponible qu’en anglais pour l’instant.",
+  "cta": "Essayer le tableau de bord"
+ },
+ "invitation": {
+  "title": "Aidez à façonner l’avenir du soutien mondial au bégaiement.",
+  "text": "Aucun partenaire fondateur n’est encore confirmé. C’est tout le sens de cette invitation : concevoir la plateforme avec les organisations qui connaissent le mieux cette communauté.",
+  "cta": "Manifester votre intérêt",
+  "cta2": "Ce que cela change pour les associations",
+  "can": {
+   "feedback": "Donner votre avis sur la proposition",
+   "needs": "Signaler les besoins auxquels rien ne répond",
+   "safety": "Conseiller sur l’accessibilité et la protection des personnes",
+   "tools": "Façonner les outils des organisations",
+   "pilot": "Rejoindre un futur pilote, si les deux parties le veulent"
+  },
+  "none": "En discuter ne vous engage à rien."
+ },
+ "founder": {
+  "title": "Tout a commencé par une question simple",
+  "role": "Fondateur",
+  "photo": "Photographie à venir",
+  "more": "En savoir plus sur le fondateur"
+ },
+ "faq": {
+  "title": "Des questions légitimes",
+  "text": "Quand une décision n’est pas prise, nous le disons.",
+  "open": "Pas encore décidé",
+  "all": "Lire toutes les questions"
+ },
+ "form": {
+  "title": "Entamer la conversation",
+  "text": "Dites-nous qui vous êtes et ce qui vous intéresse. Cela prend environ deux minutes et n’engage à rien.",
+  "after": {
+   "one": "Nous lisons votre message et répondons personnellement.",
+   "two": "Nous échangeons par écrit ou par appel, comme vous préférez.",
+   "three": "Vous décidez d’aller plus loin ou non."
+  },
+  "or": "Ou écrivez à",
+  "demoNotice": "Ce formulaire est une démonstration. Rien de ce que vous écrivez n’est envoyé ni conservé.",
+  "organisation": "Organisation",
+  "country": "Pays",
+  "website": "Site web",
+  "contactName": "Votre nom",
+  "role": "Votre fonction",
+  "email": "Adresse e-mail",
+  "language": "Langue préférée",
+  "interests": "De quoi aimeriez-vous parler ?",
+  "interest": {
+   "listing": "Présenter notre organisation",
+   "events": "Faire connaître des événements",
+   "resources": "Partager des ressources",
+   "enquiries": "Recevoir des demandes de soutien",
+   "community": "Collaborer avec la communauté",
+   "pilot": "Participer à un pilote",
+   "feedback": "Donner un avis",
+   "international": "Partenariats internationaux"
+  },
+  "message": "Quelque chose à ajouter",
+  "optional": "facultatif",
+  "consent": "J’accepte que ces informations servent à répondre à cette manifestation d’intérêt.",
+  "privacyDemo": "En mode démonstration, les informations restent dans cet onglet et disparaissent à sa fermeture.",
+  "privacyLive": "Vos informations servent uniquement à vous répondre. Elles ne sont pas partagées et vous pouvez demander leur suppression.",
+  "submit": "Envoyer",
+  "submitDemo": "Terminer la démonstration",
+  "error": {
+   "organisation": "Indiquez le nom de votre organisation.",
+   "country": "Indiquez un pays.",
+   "website": "Indiquez une adresse comme example.org, ou laissez vide.",
+   "contactName": "Indiquez votre nom.",
+   "role": "Indiquez votre fonction.",
+   "email": "Indiquez une adresse comme nom@example.org.",
+   "interests": "Choisissez au moins un sujet.",
+   "consent": "Cochez la case pour que nous puissions répondre."
+  },
+  "demoTitle": "Rien n’a été envoyé",
+  "demoText": "Le formulaire fonctionne, mais il n’est pas encore relié à une messagerie. Vous pouvez garder une copie de votre texte.",
+  "sentTitle": "Merci. Votre message a été envoyé.",
+  "sentText": "Nous répondrons à l’adresse indiquée.",
+  "failedTitle": "Votre message n’a pas été envoyé",
+  "failedText": "Un problème est survenu. Gardez une copie ci-dessous et réessayez.",
+  "download": "Télécharger une copie",
+  "byEmail": "Envoyer par e-mail",
+  "again": "Revenir au formulaire",
+  "subject": "Manifestation d’intérêt"
+ },
+ "eventsPage": {
+  "title": "Événements et bibliothèque",
+  "text": "Tout au même endroit, quel que soit l’organisateur. Les heures sont affichées dans votre fuseau horaire.",
+  "type": "Type d’événement",
+  "near": "Pays",
+  "date": "Quand",
+  "week": "7 prochains jours",
+  "fortnight": "14 prochains jours",
+  "month": "30 prochains jours",
+  "fictional": "Tous ces événements sont des exemples fictifs d’organisations fictives.",
+  "count": "{count, plural, =0 {Aucun événement} one {# événement} other {# événements}}",
+  "previous": "Mois précédent",
+  "next": "Mois suivant",
+  "close": "Fermer",
+  "libraryTitle": "La bibliothèque",
+  "libraryText": "Les entrées avec un lien mènent à l’original sur le site de l’éditeur. Les exemples sont signalés.",
+  "collections": "Sélections"
+ },
+ "vision": {
+  "title": "Un monde où aucune personne qui bégaie n’est isolée.",
+  "text": "Notre mission est d’unir la communauté mondiale du bégaiement grâce à une plateforme multilingue qui rend l’information, les événements, les liens entre pairs et le soutien plus accessibles, partout.",
+  "principlesTitle": "Ce à quoi nous tenons",
+  "principles": {
+   "collaboration": {
+    "name": "Collaborer, pas rivaliser",
+    "text": "Nous rapprochons les organisations existantes et reconnaissons leur travail."
+   },
+   "connection": {
+    "name": "Relier, pas remplacer",
+    "text": "Les associations gardent leur identité, leurs services et leurs liens."
+   },
+   "borders": {
+    "name": "Sans frontières",
+    "text": "Un groupe en ligne sur un autre continent peut être exactement le bon."
+   },
+   "respect": {
+    "name": "Chaque expérience compte",
+    "text": "Il n’y a pas une seule façon de bégayer ni une seule façon de le vivre. Personne ici n’a besoin d’être réparé."
+   },
+   "languages": {
+    "name": "Chaque langue compte",
+    "text": "Les langues et cultures locales d’abord, la traduction comme un pont."
+   },
+   "judgement": {
+    "name": "Du soutien sans jugement",
+    "text": "Chacun choisit ce qu’il veut, y compris rien du tout."
+   }
+  },
+  "dayTitle": "Une journée dans la communauté",
+  "dayText": "Cinq scénarios illustratifs. Ce ne sont pas des témoignages et ces personnes n’existent pas."
+ },
+ "appPage": {
+  "safeTitle": "La sécurité d’abord",
+  "safeText": "Une vraie communauté pourrait réunir des personnes d’âges différents. Voici les exigences d’un futur service. Rien de cela n’est encore construit ni approuvé.",
+  "safeLink": "Ce qui est réel et ce qui est simulé",
+  "safe": {
+   "age": "Des expériences adaptées à l’âge, avec une vérification appropriée",
+   "moderation": "Une modération formée, avec signalement et blocage dans chaque conversation",
+   "messaging": "Des messages seulement avec accord, et jamais entre adultes et enfants",
+   "location": "Aucune localisation précise, jamais",
+   "peers": "Formation et accompagnement de chaque pair aidant",
+   "escalation": "Des étapes claires pour signaler une inquiétude et obtenir une aide urgente"
+  }
+ },
+ "networkPage": {
+  "correct": "Si vous représentez une organisation citée ici et souhaitez une correction ou un retrait, contactez-nous."
+ },
+ "charitiesPage": {
+  "phoneTitle": "Et voici ce que les gens verraient",
+  "phoneText": "Le téléphone et le tableau de bord partagent les mêmes données fictives. Publiez un événement ci-dessus, puis retrouvez-le ici dans Événements."
+ },
+ "contactPage": {
+  "title": "Nous contacter",
+  "text": "C’est une petite initiative indépendante. Les messages sont lus par son fondateur.",
+  "charity": "Vous travaillez pour une association",
+  "charityText": "Le formulaire de manifestation d’intérêt est le meilleur point de départ.",
+  "charityCta": "Manifester votre intérêt",
+  "write": "Vous préférez écrire",
+  "noEmail": "Une adresse e-mail sera bientôt publiée ici.",
+  "support": "Vous cherchez du soutien",
+  "supportText": "La plateforme n’est pas encore en service, nous ne pouvons donc pas offrir de soutien nous-mêmes. Le répertoire présente des organisations qui pourraient vous aider.",
+  "supportCta": "Voir le répertoire",
+  "urgent": "C’est urgent",
+  "urgentText": "Ce site n’est pas un service d’urgence. En cas d’urgence, appelez le numéro d’urgence de votre pays."
+ }
+}

@@ -1,0 +1,96 @@
+# Stammering Together (working title)
+
+A demonstration website for a proposed multilingual platform that connects stammering charities, people who stammer and their families around the world. It is made for conversations with charities that might become founding collaborators.
+
+It is not a live service. No organisation has joined, nothing typed into it is sent anywhere, and the people, messages, events and figures in the demonstrations are fictional.
+
+- [What needs your approval before you share it widely](docs/decisions.md)
+- [What is real and what is simulated](#what-is-real-and-what-is-simulated)
+- [Put it online](#put-it-online)
+
+## Run it on a computer
+
+You need Node.js 22 or later.
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+```
+
+| Command | What it does |
+| --- | --- |
+| `npm run build` | Builds the finished site into `out/` |
+| `npm start` | Serves `out/` |
+| `npm run lint`, `npm run typecheck` | Code checks |
+| `npm test` | Search, matching, date, data and translation tests |
+| `npm run test:e2e` | Browser and accessibility tests, run after `npm run build` |
+
+## Put it online
+
+The site is plain files, with no server and no database.
+
+**Vercel.** Import this repository at [vercel.com/new](https://vercel.com/new) and press Deploy. No settings are needed. Every push to `main` then updates the site. To use your own domain, add it under Settings > Domains and set `NEXT_PUBLIC_SITE_URL` to it.
+
+**GitHub Pages.** On a free GitHub plan the repository has to be public. Choose "GitHub Actions" under Settings > Pages, add the repository variable `ENABLE_PAGES` with the value `true`, and run the GitHub Pages workflow.
+
+## Settings
+
+Set these in Vercel under Settings > Environment Variables, or copy `.env.example` to `.env.local` on your computer. Redeploy after a change. They are all visible to visitors in the finished site, so never put a secret in them.
+
+| Setting | Effect |
+| --- | --- |
+| `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY` | Switches every map to Google Maps |
+| `NEXT_PUBLIC_CONTACT_EMAIL` | Shows an email address on the contact page and beside the form |
+| `NEXT_PUBLIC_FORM_ENDPOINT` | Sends the interest form, as JSON, to this address. Until it is set the form says that nothing was sent |
+| `NEXT_PUBLIC_SITE_URL` | The public address, used for sharing previews and the sitemap |
+| `NEXT_PUBLIC_ALLOW_INDEXING` | `true` lets search engines list the site. Off by default |
+| `NEXT_PUBLIC_BASE_PATH` | Only needed when the site lives in a folder of a domain |
+
+### Google Maps
+
+1. In [Google Cloud](https://console.cloud.google.com/google/maps-apis), create a project, add billing and enable **Maps JavaScript API**.
+2. Create an API key. Under application restrictions choose **Websites** and add your site's address. Under API restrictions choose **Maps JavaScript API** only.
+3. Put the key in `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY` and redeploy. Set a daily quota and a budget alert so that costs cannot surprise you.
+
+Without a key, or if Google refuses it, the site uses its own map (MapLibre with public domain outlines). Markers, filters and country selection work the same way in both.
+
+### Name, founder and partners
+
+- **Name and founder:** `src/config/site.ts`. The name appears everywhere from this one place. The sharing image `public/og.png` has the name drawn into it, so replace that too.
+- **Founder photograph:** put an approved picture in `public/` and set `founder.photo`, for example `"/founder.jpg"`.
+- **Founder text and questions:** `src/content/en.ts`.
+- **Colours:** the tokens at the top of `src/app/globals.css`.
+- **Partners:** once an organisation has agreed in writing, add its id to `confirmedPartnerIds` in `src/config/site.ts`. Nobody is shown as participating before that.
+
+### Words and languages
+
+Website text is in `src/messages/site`, app text in `src/messages/app`, one file per language. Anything missing falls back to English. To add a language, add it to `src/i18n/locales.ts` and create both files. `npm test` reports missing or broken entries.
+
+## What is real and what is simulated
+
+| Real | Simulated |
+| --- | --- |
+| The website, in nine languages (draft translations) | Members, conversations, messages and peer supporters |
+| The map, and real organisations listed from public information with their source | Eleven fictional organisations with full sample profiles |
+| Search, filters and calendar downloads | All events |
+| Links to resources on their publishers' websites | Support matching and enquiries, which go nowhere |
+| Form checking, and a copy of what you wrote | Form delivery, until an endpoint is set |
+| | Every figure in the charity dashboard, and translations of posts |
+
+Demonstration state is kept in memory and disappears when the tab closes. There are no analytics, cookies for tracking or accounts.
+
+## How it is organised
+
+```
+src/app         pages
+src/components  website sections
+src/prototype   the phone app
+src/dashboard   the charity dashboard (English only)
+src/map         one map component over Google Maps or MapLibre
+src/data        organisations, events, resources, sample community
+src/messages    interface text
+src/config      name, contact details, switches
+tests           unit, browser and accessibility tests
+```
+
+The phone and the dashboard share one store (`src/prototype/store.ts`), which is why an event published in the dashboard appears in the phone.

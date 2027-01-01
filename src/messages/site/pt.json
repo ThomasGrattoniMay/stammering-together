@@ -1,0 +1,460 @@
+{
+ "common": {
+  "skip": "Ir para o conteúdo",
+  "englishOnly": "Esta parte só está disponível em inglês por enquanto.",
+  "seeInApp": "Ver no app"
+ },
+ "nav": {
+  "main": "Principal",
+  "vision": "Nossa visão",
+  "app": "O app",
+  "network": "Rede global",
+  "charities": "Associações",
+  "about": "Sobre",
+  "events": "Eventos e biblioteca",
+  "faq": "Perguntas",
+  "contact": "Contato",
+  "involved": "Participar",
+  "demo": "Sobre esta demonstração",
+  "cta": "Seja um parceiro fundador",
+  "open": "Abrir menu",
+  "close": "Fechar menu",
+  "language": "Idioma"
+ },
+ "footer": {
+  "nav": "Rodapé",
+  "line": "Uma plataforma. Muitas organizações. Uma comunidade global.",
+  "notice": "{name} é um título provisório. Este site demonstra uma plataforma proposta. Não é uma entidade registrada, nenhuma organização aderiu ainda e o app não está em funcionamento. Pessoas, mensagens, eventos e números das demonstrações são fictícios. Organizações reais aparecem apenas com base em informações públicas."
+ },
+ "phone": {
+  "label": "Demonstração interativa do app",
+  "demo": "Demonstração, dados fictícios",
+  "reset": "Reiniciar",
+  "expand": "Tela cheia",
+  "close": "Fechar o app"
+ },
+ "hero": {
+  "label": "Uma iniciativa para a comunidade global da gagueira",
+  "title": "Conectando o mundo da <a>gagueira.</a>",
+  "text": "Imagine um lugar onde pessoas que gaguejam possam encontrar apoio, conversar com outras e conhecer o trabalho de associações do mundo todo. Estamos construindo uma plataforma para tornar isso possível.",
+  "cta": "Seja um parceiro fundador",
+  "cta2": "Explorar o app",
+  "note": "Uma iniciativa independente em busca de associações fundadoras.",
+  "languages": "Escolher o idioma do app",
+  "languagesHint": "Toque em uma saudação. O app muda de idioma."
+ },
+ "mission": {
+  "statement": "O lugar onde você vive, a língua que você fala e a sua situação não deveriam decidir se você encontra apoio, ou se encontramos uns aos outros.",
+  "one": "No mundo todo, associações e grupos de autoajuda já fazem esse trabalho com muito cuidado. Grande parte dele é difícil de encontrar de fora.",
+  "two": "Queremos reunir esse trabalho em uma plataforma multilíngue, para que mais pessoas descubram o que já existe."
+ },
+ "challenge": {
+  "title": "O apoio existe. Encontrá-lo deveria ser mais fácil.",
+  "text": "Um grupo aqui, um folheto ali, um vídeo compartilhado uma vez em um chat. Informações úteis estão espalhadas por muitos sites, idiomas e países, e a maioria das pessoas só vê uma pequena parte.",
+  "evidence": "A gagueira é comum. O <link>NHS britânico estima</link> que ela afeta cerca de 1 em cada 50 adultos, e que cerca de 1 em cada 12 crianças pequenas passa por uma fase de gagueira.",
+  "toggle": "Comparar",
+  "today": "Hoje",
+  "together": "Juntos",
+  "todayNote": "Uma ilustração de onde uma só pessoa teria de procurar.",
+  "togetherNote": "As mesmas sete coisas, cada uma ainda pertencendo a quem a criou.",
+  "slips": {
+   "group": {
+    "what": "Grupo noturno, segunda terça-feira",
+    "where": "No site de uma associação"
+   },
+   "leaflet": {
+    "what": "Folheto para professores",
+    "where": "Na sala de espera de uma clínica"
+   },
+   "post": {
+    "what": "Oficina sobre entrevistas de emprego",
+    "where": "Em uma publicação nas redes"
+   },
+   "newsletter": {
+    "what": "Fim de semana em família, últimas vagas",
+    "where": "Em um boletim para associados"
+   },
+   "chat": {
+    "what": "“Alguém conhece um grupo em árabe?”",
+    "where": "Em um grupo privado"
+   },
+   "pdf": {
+    "what": "Guia para mães e pais, em francês",
+    "where": "Em um PDF, página 14"
+   },
+   "talk": {
+    "what": "Conversa de estudantes que gaguejam",
+    "where": "Em um canal de vídeo"
+   }
+  }
+ },
+ "model": {
+  "title": "Cada um mantém o seu lugar. Nós construímos <a>a mesa.</a>",
+  "text": "Ao aproximar organizações que já existem, podemos tornar o trabalho conjunto mais fácil de descobrir, mais acessível e mais conectado.",
+  "centre": "Um lugar comum para ser encontrado",
+  "alt": "Uma mesa redonda vista de cima. Ao redor estão organizações, eventos, recursos, serviços, pessoas que gaguejam, famílias e pares. A plataforma comum é a mesa no centro.",
+  "seats": {
+   "organisations": {
+    "name": "Associações e organizações",
+    "short": "Associações",
+    "text": "Trazem conhecimento, confiança e anos de trabalho. Mantêm o nome, a independência, o site e a comunidade."
+   },
+   "events": {
+    "name": "Eventos",
+    "short": "Eventos",
+    "text": "Publicados uma vez por quem organiza e mostrados a quem fala aquele idioma, no seu próprio horário."
+   },
+   "resources": {
+    "name": "Artigos e guias",
+    "short": "Guias",
+    "text": "Ficam no site de quem os publicou. A plataforma ajuda a encontrá-los e leva leitores até lá."
+   },
+   "services": {
+    "name": "Serviços de apoio",
+    "short": "Apoio",
+    "text": "Cada organização decide o que oferece e se aceita pedidos. Nada é compartilhado sem consentimento."
+   },
+   "people": {
+    "name": "Pessoas que gaguejam",
+    "short": "Pessoas",
+    "text": "Procuram o que querem, no idioma que preferem, sem precisar de conta."
+   },
+   "families": {
+    "name": "Famílias",
+    "short": "Famílias",
+    "text": "Encontram informações claras e outras famílias que fizeram as mesmas perguntas."
+   },
+   "peers": {
+    "name": "Ligação entre pares",
+    "short": "Pares",
+    "text": "Pessoas com experiência para compartilhar e pessoas que gostariam de ouvi-la, ligadas apenas quando ambas concordam."
+   }
+  }
+ },
+ "map": {
+  "title": "Há um ótimo trabalho em <a>cada continente.</a>",
+  "text": "A ambição é conectar organizações entre países, idiomas e comunidades. Este mapa parte do que já é público e mostra como poderia ser uma rede mais completa.",
+  "search": "Nome, cidade ou país",
+  "count": "{count, plural, =0 {Nenhuma organização} one {# organização} other {# organizações}}",
+  "results": "Organizações",
+  "view": "Visualização",
+  "back": "Todas as organizações",
+  "where": "Onde",
+  "country": "País",
+  "status": "Situação",
+  "type": "Tipo de organização",
+  "meeting": "Como se reúnem",
+  "google": "Abrir no Google Maps",
+  "legend": {
+   "confirmed": "Aceitou participar por escrito. Ainda não há nenhuma.",
+   "listed": "Uma organização real, apresentada com base em informações públicas. Não é parceira e nenhum endosso é sugerido.",
+   "illustrative": "Fictício, para mostrar como seria um perfil completo."
+  },
+  "more": "Abrir o diretório completo"
+ },
+ "tour": {
+  "title": "Dê uma volta pelo app",
+  "text": "Tudo no telefone funciona. Explore como quiser ou deixe a visita mostrar seis pontos de partida.",
+  "play": "Iniciar a visita",
+  "pause": "Pausar",
+  "steps": {
+   "discover": {
+    "name": "Descobrir associações",
+    "text": "Busque por país, idioma ou tipo de apoio, em lista ou no mapa."
+   },
+   "events": {
+    "name": "Explorar eventos",
+    "text": "Veja o horário de quem organiza e o seu, o preço e a acessibilidade."
+   },
+   "library": {
+    "name": "Encontrar informações",
+    "text": "Seleções para famílias, estudantes e pessoas no trabalho, com ligação à fonte original."
+   },
+   "community": {
+    "name": "Entrar na comunidade",
+    "text": "Conversas sem contagem de seguidores nem pontuação."
+   },
+   "support": {
+    "name": "Pedir apoio",
+    "text": "Sete perguntas curtas, motivos claros e consentimento antes de compartilhar qualquer coisa."
+   },
+   "languages": {
+    "name": "Conversar entre idiomas",
+    "text": "Leia uma mensagem no idioma em que foi escrita ou peça uma tradução."
+   }
+  }
+ },
+ "eventsHome": {
+  "title": "Um calendário feito por <a>muitas mãos.</a>",
+  "text": "Sem precisar consultar uma dúzia de sites e boletins. Cada organização adiciona seus eventos e todos podem encontrá-los.",
+  "fictional": "Eventos fictícios de organizações fictícias.",
+  "all": "Todos os eventos e o calendário",
+  "libraryTitle": "Uma biblioteca que leva à origem",
+  "libraryText": "Estes links são reais. Cada um leva à organização que o escreveu, porque o trabalho dela merece ser lido nas próprias palavras."
+ },
+ "communityHome": {
+  "title": "Ser compreendido sem ter de explicar",
+  "text": "As pessoas contam como é um dia comum, fazem perguntas e discordam com gentileza. Algumas fazem terapia e outras não. Todas têm lugar.",
+  "fictional": "Uma conversa fictícia escrita para esta demonstração.",
+  "peerTitle": "Sempre claro com quem você fala",
+  "peerText": "Apoiadores oferecem experiência vivida. Não são terapeutas, e o app nunca deixa que se confundam.",
+  "roles": {
+   "member": "Qualquer participante",
+   "peer": "Compartilha experiência vivida",
+   "mentor": "Concluiu formação com uma organização",
+   "charity": "Fala em nome de uma organização",
+   "professional": "Tem qualificação na área"
+  }
+ },
+ "supportHome": {
+  "title": "De encontrar a receber ajuda",
+  "text": "Algumas perguntas, sem pressa, levam a organizações adequadas, com o motivo de cada sugestão. A pessoa escolhe uma, ou nenhuma.",
+  "cta": "Experimentar o percurso",
+  "choose": "Você decide o que é compartilhado",
+  "receipt": "O que a organização veria",
+  "nothing": "Nada mesmo",
+  "withdraw": "Em um serviço real, você poderia retirar isto a qualquer momento.",
+  "share": {
+   "need": {
+    "label": "O que ajudaria",
+    "value": "Entrar em um grupo"
+   },
+   "language": {
+    "label": "Idioma",
+    "value": "Português"
+   },
+   "region": {
+    "label": "Região aproximada",
+    "value": "América do Sul"
+   },
+   "age": {
+    "label": "Faixa etária",
+    "value": "Adulto"
+   },
+   "contact": {
+    "label": "Como responder",
+    "value": "Por mensagem de texto"
+   },
+   "name": {
+    "label": "Primeiro nome",
+    "value": "Nome fictício"
+   }
+  }
+ },
+ "languagesHome": {
+  "title": "Não foi traduzido depois. Nasceu multilíngue.",
+  "text": "Escolha um idioma e leia a mesma promessa. O site e o app funcionam em nove idiomas, e outros podem ser adicionados.",
+  "choose": "Mostrar em",
+  "note": "Estas traduções são rascunhos que precisam da revisão de pessoas que falam cada idioma. Informações clínicas, de consentimento e de proteção seriam sempre revisadas por uma pessoa antes da publicação."
+ },
+ "benefits": {
+  "title": "O seu trabalho. Um alcance maior. Uma <a>comunidade global</a> mais forte.",
+  "text": "No mundo todo, organizações já oferecem apoio, recursos e oportunidades valiosos. Nossa ambição é reunir esse trabalho em uma plataforma acessível, para que mais pessoas descubram o apoio que já existe.",
+  "gainTitle": "O que participar poderia oferecer",
+  "gain": {
+   "visible": {
+    "name": "Ser mais fácil de encontrar",
+    "text": "Quem busca no seu idioma, ou perto de você, poderia encontrar a sua organização sem já saber o nome dela."
+   },
+   "events": {
+    "name": "Encher a sala",
+    "text": "Adicione um evento uma vez e ele aparece no calendário comum, para quem segue você e na busca."
+   },
+   "reach": {
+    "name": "Ser mais lido",
+    "text": "Seus guias ficam no seu site e chegam a leitores que o seu boletim não alcança."
+   },
+   "enquiries": {
+    "name": "Receber pedidos mais bem preparados",
+    "text": "As pessoas chegam sabendo o que você oferece e tendo aceitado compartilhar a pergunta delas."
+   },
+   "learn": {
+    "name": "Trabalhar com outros",
+    "text": "Conheça organizações com as mesmas perguntas e planejem juntos campanhas ou eventos."
+   }
+  },
+  "notTitle": "O que não significaria",
+  "not": {
+   "independence": "Abrir mão da sua independência ou identidade",
+   "website": "Substituir o seu site",
+   "ownership": "Perder a propriedade dos seus recursos",
+   "services": "Entregar o controle dos seus serviços",
+   "data": "Compartilhar informações confidenciais automaticamente",
+   "money": "Assumir um compromisso financeiro"
+  },
+  "honest": "Não podemos prometer mais público, financiamento ou um número de pedidos, e não vamos fingir que podemos."
+ },
+ "dashboard": {
+  "title": "A sua organização, nas suas mãos",
+  "text": "Uma demonstração funcional do que uma associação participante poderia administrar. Crie um evento e ele aparece no telefone desta página.",
+  "englishOnly": "Por enquanto, esta demonstração só está disponível em inglês.",
+  "cta": "Experimentar o painel"
+ },
+ "invitation": {
+  "title": "Ajude a moldar o futuro do apoio global à gagueira.",
+  "text": "Ainda não há parceiros fundadores confirmados. É esse o sentido deste convite: criar a plataforma com as organizações que melhor conhecem esta comunidade.",
+  "cta": "Manifestar interesse",
+  "cta2": "O que significa para as associações",
+  "can": {
+   "feedback": "Dar opinião sobre a proposta",
+   "needs": "Apontar necessidades não atendidas",
+   "safety": "Orientar sobre acessibilidade e proteção",
+   "tools": "Moldar as ferramentas das organizações",
+   "pilot": "Participar de um futuro piloto, se ambos quiserem"
+  },
+  "none": "Explorar isto juntos não compromete você com nada."
+ },
+ "founder": {
+  "title": "Começou com uma pergunta simples",
+  "role": "Fundador",
+  "photo": "Fotografia em breve",
+  "more": "Mais sobre o fundador"
+ },
+ "faq": {
+  "title": "Perguntas justas",
+  "text": "Quando algo não foi decidido, nós dizemos.",
+  "open": "Ainda não decidido",
+  "all": "Ler todas as perguntas"
+ },
+ "form": {
+  "title": "Comece uma conversa",
+  "text": "Conte quem você é e o que interessa a você. Leva cerca de dois minutos e não traz nenhum compromisso.",
+  "after": {
+   "one": "Lemos o que você envia e respondemos pessoalmente.",
+   "two": "Conversamos por escrito ou por chamada, como preferir.",
+   "three": "Você decide se quer continuar."
+  },
+  "or": "Ou escreva para",
+  "demoNotice": "Este formulário é uma demonstração. Nada do que você escreve é enviado ou guardado.",
+  "organisation": "Organização",
+  "country": "País",
+  "website": "Site",
+  "contactName": "Seu nome",
+  "role": "Sua função",
+  "email": "E-mail",
+  "language": "Idioma preferido",
+  "interests": "Sobre o que gostaria de conversar?",
+  "interest": {
+   "listing": "Listar a nossa organização",
+   "events": "Divulgar eventos",
+   "resources": "Compartilhar recursos",
+   "enquiries": "Receber pedidos de apoio",
+   "community": "Colaborar com a comunidade",
+   "pilot": "Participar de um piloto",
+   "feedback": "Dar opinião",
+   "international": "Parcerias internacionais"
+  },
+  "message": "Algo que queira acrescentar",
+  "optional": "opcional",
+  "consent": "Concordo que estes dados sejam usados para responder a esta manifestação de interesse.",
+  "privacyDemo": "No modo de demonstração, os dados ficam nesta aba e desaparecem quando você a fecha.",
+  "privacyLive": "Seus dados são usados apenas para responder a você. Não são compartilhados e você pode pedir a exclusão.",
+  "submit": "Enviar",
+  "submitDemo": "Concluir a demonstração",
+  "error": {
+   "organisation": "Escreva o nome da sua organização.",
+   "country": "Escreva um país.",
+   "website": "Escreva um endereço como example.org ou deixe em branco.",
+   "contactName": "Escreva o seu nome.",
+   "role": "Escreva a sua função.",
+   "email": "Escreva um e-mail como nome@example.org.",
+   "interests": "Escolha pelo menos um tema.",
+   "consent": "Marque a caixa para que possamos responder."
+  },
+  "demoTitle": "Nada foi enviado",
+  "demoText": "O formulário funciona, mas ainda não está ligado a uma caixa de entrada. Você pode guardar uma cópia do que escreveu.",
+  "sentTitle": "Obrigado. A sua mensagem foi enviada.",
+  "sentText": "Responderemos ao e-mail que você informou.",
+  "failedTitle": "A sua mensagem não foi enviada",
+  "failedText": "Algo deu errado. Guarde uma cópia e tente novamente.",
+  "download": "Baixar uma cópia",
+  "byEmail": "Enviar por e-mail",
+  "again": "Voltar ao formulário",
+  "subject": "Manifestação de interesse"
+ },
+ "eventsPage": {
+  "title": "Eventos e biblioteca",
+  "text": "Tudo em um só lugar, seja quem for que organiza. Os horários aparecem no seu fuso.",
+  "type": "Tipo de evento",
+  "near": "País",
+  "date": "Quando",
+  "week": "Próximos 7 dias",
+  "fortnight": "Próximos 14 dias",
+  "month": "Próximos 30 dias",
+  "fictional": "Todos estes eventos são exemplos fictícios de organizações fictícias.",
+  "count": "{count, plural, =0 {Nenhum evento} one {# evento} other {# eventos}}",
+  "previous": "Mês anterior",
+  "next": "Próximo mês",
+  "close": "Fechar",
+  "libraryTitle": "A biblioteca",
+  "libraryText": "Itens com link levam ao original no site de quem o publicou. Os exemplos estão marcados.",
+  "collections": "Seleções"
+ },
+ "vision": {
+  "title": "Um mundo onde ninguém que gagueja esteja isolado.",
+  "text": "Nossa missão é unir a comunidade global da gagueira com uma plataforma multilíngue que torne informações, eventos, contatos entre pares e apoio mais fáceis de alcançar, onde quer que as pessoas estejam.",
+  "principlesTitle": "Aquilo em que acreditamos",
+  "principles": {
+   "collaboration": {
+    "name": "Colaborar, não competir",
+    "text": "Aproximamos organizações existentes e damos crédito ao trabalho delas."
+   },
+   "connection": {
+    "name": "Conectar, não substituir",
+    "text": "As associações mantêm a identidade, os serviços e as relações."
+   },
+   "borders": {
+    "name": "Sem fronteiras",
+    "text": "Um grupo online em outro continente pode ser exatamente o certo."
+   },
+   "respect": {
+    "name": "Cada experiência conta",
+    "text": "Não há uma única forma de gaguejar nem de viver isso. Ninguém aqui precisa ser consertado."
+   },
+   "languages": {
+    "name": "Cada língua importa",
+    "text": "Línguas e culturas locais primeiro, com a tradução como ponte."
+   },
+   "judgement": {
+    "name": "Apoio sem julgamento",
+    "text": "Cada pessoa escolhe o que quer, inclusive nada."
+   }
+  },
+  "dayTitle": "Um dia na comunidade",
+  "dayText": "Cinco cenários ilustrativos. Não são depoimentos, e as pessoas não são reais."
+ },
+ "appPage": {
+  "safeTitle": "A segurança vem primeiro",
+  "safeText": "Uma comunidade real poderia reunir pessoas de idades diferentes. Estes são requisitos para um serviço futuro. Ainda não foram construídos nem aprovados.",
+  "safeLink": "O que é real e o que é simulado",
+  "safe": {
+   "age": "Experiências adequadas à idade, com verificação apropriada",
+   "moderation": "Moderação com formação, com denúncia e bloqueio em cada conversa",
+   "messaging": "Mensagens só com consentimento, e nunca entre adultos e crianças",
+   "location": "Nenhuma localização exata, nunca",
+   "peers": "Formação e supervisão para cada apoiador",
+   "escalation": "Passos claros para comunicar uma preocupação e obter ajuda urgente"
+  }
+ },
+ "networkPage": {
+  "correct": "Se você representa uma organização listada aqui e quer corrigir ou remover algo, entre em contato."
+ },
+ "charitiesPage": {
+  "phoneTitle": "E isto é o que as pessoas veriam",
+  "phoneText": "O telefone e o painel usam os mesmos dados fictícios. Publique um evento acima e encontre-o aqui, em Eventos."
+ },
+ "contactPage": {
+  "title": "Entre em contato",
+  "text": "Esta é uma iniciativa pequena e independente. As mensagens são lidas pelo fundador.",
+  "charity": "Você trabalha em uma associação",
+  "charityText": "O formulário de interesse é o melhor começo.",
+  "charityCta": "Manifestar interesse",
+  "write": "Você prefere escrever",
+  "noEmail": "Um endereço de e-mail será publicado aqui em breve.",
+  "support": "Você procura apoio",
+  "supportText": "A plataforma ainda não está funcionando, por isso não podemos oferecer apoio diretamente. O diretório lista organizações que talvez possam ajudar.",
+  "supportCta": "Ver o diretório",
+  "urgent": "É urgente",
+  "urgentText": "Este site não é um serviço de emergência. Em uma emergência, ligue para o número de emergência do seu país."
+ }
+}

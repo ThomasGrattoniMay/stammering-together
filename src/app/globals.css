@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------- Tokens --- */
+:root {
+  --ivory: #faf8f3;
+  --paper: #ffffff;
+  --ink: #142b3a;
+  --charcoal: #253238;
+  --muted: #56656d;
+  --teal: #175c60;
+  --teal-2: #397c7a;
+  --sage: #e5ede7;
+  --sage-deep: #d3e0d7;
+  --straw: #f4df8f;
+  --straw-deep: #ecd06b;
+  --straw-soft: #fbf3d3;
+  --clay: #c8795c;
+  --clay-soft: #f3ddd2;
+  --clay-ink: #8f452b;
+  --line: #dfdbd0;
+}
+
+@theme inline {
+  --color-*: initial;
+  --color-white: #fff;
+  --color-black: #000;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-app: #fdfcf9;
+  --color-ivory: var(--ivory);
+  --color-ink: var(--ink);
+  --color-charcoal: var(--charcoal);
+  --color-muted: var(--muted);
+  --color-teal: var(--teal);
+  --color-teal-2: var(--teal-2);
+  --color-sage: var(--sage);
+  --color-sage-deep: var(--sage-deep);
+  --color-straw: var(--straw);
+  --color-straw-deep: var(--straw-deep);
+  --color-straw-soft: var(--straw-soft);
+  --color-clay: var(--clay);
+  --color-clay-soft: var(--clay-soft);
+  --color-clay-ink: var(--clay-ink);
+  --color-line: var(--line);
+  --font-sans: var(--font-grotesk), var(--font-arabic), var(--font-devanagari), "PingFang SC", "Hiragino Sans", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-serif: var(--font-news), var(--font-arabic), var(--font-devanagari), "Songti SC", "Hiragino Mincho ProN", "Noto Serif CJK SC", serif;
+}
+
+/* ---------------------------------------------------------------- Base --- */
+@layer base {
+  html { background: var(--ivory); color: var(--ink); scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+  body { font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  button, select, input, textarea { font: inherit; color: inherit; }
+  button:not(:disabled), select, summary { cursor: pointer; }
+  :focus-visible { outline: 2.5px solid var(--teal); outline-offset: 2px; }
+  .on-dark :focus-visible, .on-dark:focus-visible { outline-color: var(--straw); }
+  ::selection { background: var(--straw); color: var(--ink); }
+  :lang(ja) body, :lang(zh) body { line-break: strict; }
+}
+
+/* Scripts without a true italic keep their upright form. */
+.accent { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.02em; }
+:is(:lang(ar), :lang(hi), :lang(zh), :lang(ja)) .accent { font-style: normal; font-weight: inherit; letter-spacing: 0; }
+:lang(en) .accent { font-style: italic; }
+
+/* ---------------------------------------------------------------- Type --- */
+@layer components {
+  .wrap { width: 100%; max-width: 82rem; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 3.5rem); }
+  .display { font-size: clamp(2.7rem, 1.35rem + 4.9vw, 5.6rem); line-height: 0.98; letter-spacing: -0.045em; font-weight: 560; text-wrap: balance; }
+  .h1 { font-size: clamp(2.3rem, 1.4rem + 3.4vw, 4.25rem); line-height: 1.02; letter-spacing: -0.038em; font-weight: 560; text-wrap: balance; }
+  .h2 { font-size: clamp(1.9rem, 1.35rem + 2.1vw, 3.1rem); line-height: 1.06; letter-spacing: -0.032em; font-weight: 560; text-wrap: balance; }
+  .h3 { font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); line-height: 1.22; letter-spacing: -0.018em; font-weight: 600; }
+  .lead { font-size: clamp(1.1rem, 1.02rem + 0.35vw, 1.3rem); line-height: 1.55; color: var(--charcoal); text-wrap: pretty; }
+  .prose-serif { font-family: var(--font-serif); font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem); line-height: 1.5; text-wrap: pretty; }
+  :is(.display, .h1, .h2, .h3) { overflow-wrap: break-word; }
+  @media (max-width: 480px) { :lang(de) :is(.display, .h1, .h2) { hyphens: auto; } }
+  :is(:lang(ar), :lang(hi)) :is(.display, .h1, .h2, .h3) { letter-spacing: 0; line-height: 1.25; }
+  :is(:lang(zh), :lang(ja)) :is(.display, .h1, .h2, .h3) { letter-spacing: -0.01em; line-height: 1.2; word-break: auto-phrase; }
+  :is(:lang(zh), :lang(ja)) .display { font-size: clamp(2.3rem, 1.3rem + 3.6vw, 4.4rem); }
+  :is(:lang(de), :lang(fr), :lang(es), :lang(pt)) .display { font-size: clamp(2.45rem, 1.3rem + 4.1vw, 4.8rem); }
+
+  .btn { display: inline-flex; min-height: 3.25rem; align-items: center; justify-content: center; gap: 0.6rem; border-radius: 0.85rem; padding: 0.7rem 1.4rem; font-size: 1rem; line-height: 1.2; font-weight: 600; transition: background-color 0.18s, border-color 0.18s, color 0.18s; }
+  .btn-ink { background: var(--ink); color: #fff; }
+  .btn-ink:hover { background: var(--teal); }
+  .btn-straw { background: var(--straw); color: var(--ink); }
+  .btn-straw:hover { background: var(--straw-deep); }
+  .btn-line { border: 1.5px solid color-mix(in srgb, currentColor 32%, transparent); }
+  .btn-line:hover { border-color: currentColor; }
+  .link { font-weight: 600; color: var(--teal); text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 4px; text-decoration-color: color-mix(in srgb, var(--teal) 35%, transparent); }
+  .link:hover { text-decoration-color: currentColor; }
+  .on-dark .link { color: var(--straw); text-decoration-color: color-mix(in srgb, var(--straw) 45%, transparent); }
+
+  .field { border: 1px solid #b9b9ae; border-radius: 0.65rem; background: #fff; color: var(--ink); }
+  .field:hover { border-color: var(--teal-2); }
+  .field::placeholder { color: var(--muted); opacity: 1; }
+  .field[aria-invalid="true"] { border-color: var(--clay-ink); box-shadow: inset 0 0 0 1px var(--clay-ink); }
+
+  .menu-item { display: flex; min-height: 2.75rem; cursor: pointer; align-items: center; gap: 0.65rem; border-radius: 0.5rem; padding-inline: 0.75rem; outline: none; }
+  .menu-item[data-highlighted] { background: var(--sage); }
+
+  .scroll-row { overflow-x: auto; scrollbar-width: none; }
+  .scroll-row::-webkit-scrollbar { display: none; }
+}
+
+[data-phone-scroll] { scrollbar-width: none; }
+[data-phone-scroll]::-webkit-scrollbar { display: none; }
+.app-surface { line-height: 1.45; letter-spacing: 0; text-align: start; }
+.app-surface :focus-visible { outline-offset: -2px; }
+
+/* ----------------------------------------------------------------- Map --- */
+.map-marker, .map-cluster { cursor: pointer; padding: 0; }
+.map-marker { width: 28px; height: 28px; display: grid; place-items: center; background: none; }
+.map-marker::before { content: ""; width: 15px; height: 15px; border: 2px solid #fff; background: var(--teal); box-shadow: 0 1px 3px rgb(20 43 58 / 0.35); transition: width 0.15s, height 0.15s; }
+/* Shape as well as colour tells the three states apart. */
+.map-marker-listed::before { border-radius: 50%; }
+.map-marker-illustrative::before { border-radius: 2px; transform: rotate(45deg); background: var(--clay); width: 14px; height: 14px; }
+.map-marker-confirmed::before { border-radius: 4px; background: var(--ink); width: 18px; height: 18px; }
+.map-marker:hover::before, .map-marker[aria-pressed="true"]::before { width: 22px; height: 22px; }
+.map-marker[aria-pressed="true"]::before { outline: 3px solid var(--ink); }
+.map-cluster { width: var(--size); height: var(--size); border-radius: 50%; border: 2px solid #fff; background: var(--ink); color: #fff; font-size: 14px; font-weight: 600; box-shadow: 0 1px 4px rgb(20 43 58 / 0.35); }
+.map-cluster:hover { background: var(--teal); }
+.map-marker:focus-visible, .map-cluster:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
+.map-marker:focus-visible { border-radius: 50%; }
+
+/* -------------------------------------------------------------- Motion --- */
+.rise { animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes rise { from { transform: translateY(18px); opacity: 0; } }
+[data-state="open"] > .accordion-body { animation: open 0.24s ease-out; }
+@keyframes open { from { opacity: 0; transform: translateY(-4px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+@media (forced-colors: active) { .map-marker::before, .map-cluster { forced-color-adjust: none; } }
