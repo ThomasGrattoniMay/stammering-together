@@ -29,13 +29,13 @@ npm run dev        # http://localhost:3000
 
 The site is plain files, with no server and no database.
 
-**Vercel.** Import this repository at [vercel.com/new](https://vercel.com/new) and press Deploy. No settings are needed. Every push to `main` then updates the site. To use your own domain, add it under Settings > Domains and set `NEXT_PUBLIC_SITE_URL` to it.
+**GitHub Pages (in use).** Every push to `main` publishes the site at https://thomasgrattonimay.github.io/stammering-together/. On a free GitHub plan the repository has to stay public. To stop publishing, add the repository variable `ENABLE_PAGES` with the value `false`.
 
-**GitHub Pages.** On a free GitHub plan the repository has to be public. Choose "GitHub Actions" under Settings > Pages, add the repository variable `ENABLE_PAGES` with the value `true`, and run the GitHub Pages workflow.
+**Vercel (alternative).** Import this repository at [vercel.com/new](https://vercel.com/new) and press Deploy. No settings are needed, and the repository can then be private. To use your own domain, add it under Settings > Domains and set `NEXT_PUBLIC_SITE_URL` to it.
 
 ## Settings
 
-Set these in Vercel under Settings > Environment Variables, or copy `.env.example` to `.env.local` on your computer. Redeploy after a change. They are all visible to visitors in the finished site, so never put a secret in them.
+On GitHub Pages, add these under Settings > Secrets and variables > Actions > Variables, with the names `GOOGLE_MAPS_API_KEY`, `CONTACT_EMAIL`, `FORM_ENDPOINT` and `ALLOW_INDEXING`, then run the GitHub Pages workflow again. The address is set automatically. On Vercel, or in `.env.local` on your computer, use the full names below. They are all visible to visitors in the finished site, so never put a secret in them.
 
 | Setting | Effect |
 | --- | --- |
