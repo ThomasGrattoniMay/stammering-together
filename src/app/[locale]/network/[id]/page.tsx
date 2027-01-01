@@ -84,7 +84,7 @@ function Profile({ organisation: o }: { organisation: Organisation }) {
             {facts.filter(([, v]) => v).map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}
           </dl>
         </div>
-        {o.city && <GoogleEmbed organisation={o} language={tag} title={`Google Maps: ${o.name}`} className="h-[380px] w-full lg:col-span-2 lg:h-[460px]" />}
+        {o.city && <GoogleEmbed organisation={o} country={o.country ? country : null} language={tag} title={`Google Maps: ${o.name}`} className="h-[380px] w-full lg:col-span-2 lg:h-[460px]" />}
       </div></section>
       <section className="wrap py-16 lg:py-24">
         {others.length > 0 && <>

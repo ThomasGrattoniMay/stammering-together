@@ -51,7 +51,7 @@ export function EventsPreview() {
       <div className="wrap grid gap-x-14 lg:grid-cols-12">
         <div className="pt-20 lg:col-span-5 lg:pt-36">
           <h2 className="h2 settle max-w-[11ch]">{t.rich("title", accent)}</h2><p className="lead mt-7 max-w-md">{t("text")}</p>
-          <div className="relative mt-12 hidden h-[500px] lg:block"><StillPhone name="calendar" className="!absolute start-[210px] top-16 float-fast [zoom:0.86]" /><StillPhone name="event" className="!absolute start-0 top-0 float-slow" /></div>
+          <StillPhone name="calendar" className="mt-14 mb-24 hidden lg:block [zoom:0.84]" />
         </div>
         <div className="relative z-10 bg-ground pt-12 pb-20 lg:col-span-7 lg:pt-36 lg:pb-32">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b border-ink pb-1">
@@ -161,6 +161,7 @@ export function SupportPreview() {
 }
 
 const taglines: Record<Locale, string> = {
+  sv: "En plattform. Många organisationer. En global gemenskap.", sw: "Jukwaa moja. Mashirika mengi. Jumuiya moja ya dunia.", ha: "Dandali ɗaya. Ƙungiyoyi da yawa. Al’ummar duniya ɗaya.", id: "Satu wadah. Banyak organisasi. Satu komunitas dunia.", vi: "Một nền tảng. Nhiều tổ chức. Một cộng đồng toàn cầu.", ko: "하나의 플랫폼. 많은 단체. 하나의 세계 공동체.",
   it: "Una piattaforma. Molte organizzazioni. Una comunità globale.", nl: "Eén platform. Veel organisaties. Eén wereldwijde gemeenschap.", pl: "Jedna platforma. Wiele organizacji. Jedna światowa społeczność.", tr: "Tek platform. Birçok kuruluş. Tek bir küresel topluluk.", ur: "ایک پلیٹ فارم۔ بہت سی تنظیمیں۔ ایک عالمی برادری۔", bn: "একটি মঞ্চ। বহু সংগঠন। একটি বিশ্ব সম্প্রদায়।",
   en: "One platform. Many organisations. One global community.", fr: "Une plateforme. De nombreuses organisations. Une communauté mondiale.", es: "Una plataforma. Muchas organizaciones. Una comunidad mundial.",
   pt: "Uma plataforma. Muitas organizações. Uma comunidade global.", de: "Eine Plattform. Viele Organisationen. Eine weltweite Gemeinschaft.", hi: "एक मंच। अनेक संगठन। एक वैश्विक समुदाय।", ar: "منصة واحدة. منظمات كثيرة. مجتمع عالمي واحد.",

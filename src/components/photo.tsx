@@ -2,7 +2,7 @@ import { useTranslations } from "next-intl";
 import { withBase } from "@/config/site";
 
 /** Licensed photographs, all graded the same way. None of them shows a member or a partner, and each one says so. Sources: public/photos/CREDITS.md */
-export function Photo({ name, alt, className, position, sizes = "100vw", drift = true, scrim }: { name: "laugh" | "dawn" | "table" | "hands" | "friends"; alt: string; className?: string; position?: string; sizes?: string; drift?: boolean; scrim?: string }) {
+export function Photo({ name, alt, className, position, sizes = "100vw", drift = true, scrim }: { name: "laugh" | "dawn" | "hands" | "friends"; alt: string; className?: string; position?: string; sizes?: string; drift?: boolean; scrim?: string }) {
   const t = useTranslations("photos");
   const src = (w: number) => withBase(`/photos/${name}-${w}.webp`);
   return (

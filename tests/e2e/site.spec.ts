@@ -65,7 +65,7 @@ test.describe("languages", () => {
     await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
     await expect(page.locator("html")).toHaveAttribute("lang", "ar");
   });
-  for (const locale of ["fr", "es", "pt", "de", "it", "nl", "pl", "tr", "ar", "ur", "hi", "bn", "zh", "ja"]) test(`${locale} home page is translated and fits a small phone`, async ({ page }) => {
+  for (const locale of ["fr", "es", "pt", "de", "it", "nl", "sv", "pl", "tr", "sw", "ha", "ar", "ur", "hi", "bn", "id", "vi", "zh", "ja", "ko"]) test(`${locale} home page is translated and fits a small phone`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 740 });
     await page.goto(at(locale));
     await expect(page.locator("h1")).not.toContainText("Connecting");
@@ -160,16 +160,24 @@ test.describe("phone", () => {
   });
 });
 
-test.describe("theme", () => {
-  for (const path of ["", "network", "events", "get-involved"]) test(`light theme on /${path} is remembered and accessible`, async ({ page }) => {
-    await page.emulateMedia({ reducedMotion: "reduce" });
-    await page.goto(at("en", path));
-    await expect(async () => { await page.getByRole("button", { name: "Light or dark" }).click(); await expect(page.locator("html")).toHaveAttribute("data-theme", "light", { timeout: 500 }); }).toPass();
-    await page.reload();
-    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
-    await page.waitForTimeout(500);
-    const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
-    expect(violations.map((v) => `${v.id}: ${v.nodes.slice(0, 4).map((n) => `${n.target} ${n.any[0]?.message ?? ""}`).join(" | ")}`)).toEqual([]);
+test.describe("table", () => {
+  test("a chair can be chosen with a pointer or the keyboard, and the empty one invites", async ({ page }) => {
+    await page.goto(at("en", ""));
+    const seat = (name: string) => page.locator(".table-seats").getByRole("button", { name });
+    await expect(page.locator(".table-seat")).toHaveCount(8);
+    await page.locator(".table-run").scrollIntoViewIfNeeded();
+    await expect(page.locator("canvas[data-ready]").last()).toBeVisible({ timeout: 15000 });
+    await seat("Articles and guides").focus();
+    await page.keyboard.press("Enter");
+    await expect(seat("Articles and guides")).toHaveAttribute("aria-pressed", "true");
+    await expect(page.locator(".table-words")).toContainText("Stay on the publisher");
+    await page.getByRole("button", { name: "Next seat" }).click();
+    await expect(page.locator(".table-words")).toContainText("Each organisation decides");
+    await seat("There is a place for your organisation at this table.").focus();
+    await page.keyboard.press("Enter");
+    await expect(page.locator(".table-words").getByRole("link", { name: "Become a founding partner" })).toBeVisible();
+    await page.getByText("Read as a list").click();
+    await expect(page.locator(".table-list dt")).toHaveCount(8);
   });
 });
 
@@ -181,7 +189,7 @@ test.describe("map", () => {
     await expect(google).toBeVisible();
     await page.getByRole("searchbox", { name: "Search by name, city or country" }).fill("STAMMA");
     await page.locator("main li button").filter({ hasText: "STAMMA" }).first().click();
-    await expect(google).toHaveAttribute("src", /q=.*STAMMA/);
+    await expect(google).toHaveAttribute("src", /q=43\+Bedford\+Street/);
     await openStreets(page);
     await expect(page.locator("[data-provider=osm]")).toBeVisible();
     await expect(page.getByText(/not a partner/i).first()).toBeVisible();

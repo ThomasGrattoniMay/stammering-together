@@ -1,0 +1,501 @@
+{
+  "common": {
+    "skip": "Nenda kwenye maudhui makuu",
+    "englishOnly": "Sehemu hii kwa sasa iko kwa Kiingereza tu.",
+    "seeInApp": "Tazama kwenye programu"
+  },
+  "nav": {
+    "main": "Menyu kuu",
+    "vision": "Maono yetu",
+    "app": "Tembelea programu",
+    "network": "Mtandao wa dunia",
+    "charities": "Kwa mashirika",
+    "about": "Kuhusu",
+    "events": "Matukio na maktaba",
+    "faq": "Maswali",
+    "contact": "Mawasiliano",
+    "involved": "Shiriki",
+    "demo": "Kuhusu onyesho hili",
+    "cta": "Kuwa mshirika mwanzilishi",
+    "open": "Fungua menyu",
+    "close": "Funga menyu",
+    "language": "Lugha"
+  },
+  "footer": {
+    "nav": "Sehemu ya chini",
+    "line": "Jukwaa moja. Mashirika mengi. Jumuiya moja ya dunia.",
+    "notice": "Tovuti hii inawasilisha jukwaa linalopendekezwa. Si shirika la hisani lililosajiliwa, hakuna shirika lililojiunga bado, na programu haijaanza kufanya kazi. Watu, ujumbe, matukio na takwimu katika onyesho ni vya kubuni. Mashirika halisi yameorodheshwa kwa taarifa za umma pekee."
+  },
+  "phone": {
+    "label": "Onyesho la programu linalofanya kazi",
+    "demo": "Onyesho, data ya mfano",
+    "reset": "Anza upya",
+    "expand": "Fungua skrini nzima",
+    "close": "Funga programu"
+  },
+  "hero": {
+    "label": "Mpango kwa ajili ya jumuiya ya dunia ya watu wenye kigugumizi",
+    "title": "Kuunganisha ulimwengu wa <a>kigugumizi.</a>",
+    "text": "Fikiria mahali pamoja ambapo watu wenye kigugumizi wanaweza kupata msaada, kukutana na wengine na kugundua kazi ya mashirika duniani kote. Tunajenga jukwaa la kuliwezesha hilo.",
+    "cta": "Kuwa mshirika mwanzilishi",
+    "cta2": "Tembelea programu",
+    "note": "Mpango huru unaotafuta mashirika waanzilishi.",
+    "languages": "Chagua lugha ya programu",
+    "languagesHint": "Gusa salamu. Programu itabadilisha lugha."
+  },
+  "mission": {
+    "statement": "Mahali unapoishi, lugha unayozungumza na hali yako havipaswi kuamua kama unaweza kupata msaada au kukutana na wenzako.",
+    "one": "Mashirika na vikundi vya kusaidiana duniani kote tayari vinafanya kazi hii kwa uangalifu. Sehemu kubwa yake ni vigumu kuipata kutoka nje.",
+    "two": "Tunataka kuikusanya kazi hiyo kwenye jukwaa moja la lugha nyingi, ili watu wengi zaidi wagundue kilichopo."
+  },
+  "challenge": {
+    "title": "Msaada upo. Kuupata kunapaswa kuwa rahisi zaidi.",
+    "text": "Kikundi hapa, kipeperushi pale, video iliyotumwa mara moja kwenye gumzo. Taarifa muhimu zimetawanyika kwenye tovuti, lugha na nchi nyingi, na watu wengi huona sehemu ndogo tu.",
+    "evidence": "Kigugumizi ni jambo la kawaida. <link>NHS ya Uingereza inakadiria</link> kwamba takriban mtu mzima 1 kati ya 50 ana kigugumizi, na takriban mtoto mdogo 1 kati ya 12 hupitia kipindi cha kigugumizi.",
+    "toggle": "Linganisha",
+    "today": "Leo",
+    "together": "Pamoja",
+    "todayNote": "Mfano wa mahali ambapo mtu mmoja anaweza kulazimika kutafuta.",
+    "togetherNote": "Mambo yaleyale saba, kila moja bado ni la shirika lililolitengeneza.",
+    "slips": {
+      "group": {
+        "what": "Kikundi cha jioni, Jumanne ya pili",
+        "where": "Kwenye tovuti ya shirika"
+      },
+      "leaflet": {
+        "what": "Kipeperushi kwa walimu",
+        "where": "Katika chumba cha kusubiri cha kliniki"
+      },
+      "post": {
+        "what": "Warsha ya usaili wa kazi",
+        "where": "Katika chapisho la mitandao ya kijamii"
+      },
+      "newsletter": {
+        "what": "Wikendi ya familia, nafasi za mwisho",
+        "where": "Katika jarida la wanachama"
+      },
+      "chat": {
+        "what": "“Kuna anayejua kikundi cha Kiarabu?”",
+        "where": "Katika gumzo la kikundi la faragha"
+      },
+      "pdf": {
+        "what": "Mwongozo kwa wazazi, kwa Kifaransa",
+        "where": "Katika PDF, ukurasa wa 14"
+      },
+      "talk": {
+        "what": "Mazungumzo ya wanafunzi wenye kigugumizi",
+        "where": "Kwenye chaneli ya video"
+      }
+    }
+  },
+  "model": {
+    "seat": "Kila mmoja anabaki na kiti chake.",
+    "table": "Sisi tunajenga <a>meza.</a>",
+    "text": "Kwa kuyaleta pamoja mashirika yaliyopo, tunaweza kufanya kazi yao ya pamoja iwe rahisi kugunduliwa, kufikiwa na kuunganishwa zaidi.",
+    "alt": "Meza ya duara ikionekana kutoka juu. Kuizunguka wameketi mashirika, matukio, nyenzo, huduma, watu wenye kigugumizi, familia na wenzao. Jukwaa la pamoja ni meza iliyo katikati.",
+    "invite": "Kuna nafasi ya shirika lako kwenye meza hii.",
+    "hint": "Chagua kiti uone kinacholeta.",
+    "list": "Soma kama orodha",
+    "previous": "Kiti kilichotangulia",
+    "next": "Kiti kinachofuata",
+    "seats": {
+      "organisations": {
+        "name": "Mashirika ya hisani na taasisi",
+        "short": "Mashirika",
+        "text": "Huleta utaalamu, uaminifu na miaka ya kazi. Hubaki na jina lao, uhuru wao, tovuti yao na jumuiya yao.",
+        "reach": "Miaka ya maarifa ya mahali pamoja inaweza kuwasaidia watu mbali zaidi ya nchi moja."
+      },
+      "events": {
+        "name": "Matukio",
+        "short": "Matukio",
+        "text": "Huwekwa mara moja na mwandaaji, kisha huonyeshwa kwa wanaozungumza lugha hiyo, kwa saa za mahali walipo.",
+        "reach": "Jioni moja mjini Leeds inaweza kumkaribisha mtu anayesikiliza kutoka Lagos."
+      },
+      "resources": {
+        "name": "Makala na miongozo",
+        "short": "Miongozo",
+        "text": "Hubaki kwenye tovuti ya mchapishaji. Jukwaa huwasaidia watu kuipata na kuwapeleka wasomaji huko.",
+        "reach": "Mwongozo ulioandikwa mara moja unaweza kupatikana kwa lugha nyingi."
+      },
+      "services": {
+        "name": "Huduma za msaada",
+        "short": "Msaada",
+        "text": "Kila shirika huamua linachotoa na kama linapokea maombi. Hakuna kinachoshirikiwa bila ridhaa.",
+        "reach": "Mtu anayehitaji msaada anaweza kumpata anayeutoa, popote anapoishi."
+      },
+      "people": {
+        "name": "Watu wenye kigugumizi",
+        "short": "Watu",
+        "text": "Hutafuta wanachotaka, kwa lugha wanayoipenda, bila kuhitaji akaunti ili kutazama.",
+        "reach": "Hakuna anayelazimika kutafuta peke yake, au kwa lugha isiyo yake."
+      },
+      "families": {
+        "name": "Familia",
+        "short": "Familia",
+        "text": "Hupata taarifa zilizo wazi na wazazi wengine waliouliza maswali yaleyale.",
+        "reach": "Swali la mzazi mmoja linaweza kuwasaidia wengine wengi."
+      },
+      "peers": {
+        "name": "Uhusiano wa wenzao",
+        "short": "Wenzao",
+        "text": "Watu wenye uzoefu wa kushiriki na wanaopenda kuusikia, huunganishwa pale tu wote wawili wanapokubali.",
+        "reach": "Mtu anayekuelewa huenda anaishi katika bara jingine."
+      }
+    }
+  },
+  "map": {
+    "title": "Kazi nzuri inafanyika katika <a>kila bara.</a>",
+    "text": "Lengo ni kuunganisha mashirika kati ya nchi, lugha na jumuiya. Ramani hii inaanza na yale ambayo tayari ni ya umma, na inaonyesha jinsi mtandao kamili zaidi unavyoweza kuonekana.",
+    "search": "Tafuta kwa jina, mji au nchi",
+    "count": "{count, plural, =0 {Hakuna shirika} one {Shirika #} other {Mashirika #}}",
+    "results": "Mashirika",
+    "view": "Mwonekano",
+    "back": "Mashirika yote",
+    "where": "Wapi",
+    "country": "Nchi",
+    "status": "Hali",
+    "type": "Aina ya shirika",
+    "meeting": "Jinsi wanavyokutana",
+    "google": "Fungua kwenye Google Maps",
+    "legend": {
+      "confirmed": "Limekubali kwa maandishi kushiriki. Bado hakuna.",
+      "listed": "Shirika halisi, linaloonyeshwa kwa taarifa za umma. Si mshirika, na haimaanishi kwamba linaunga mkono.",
+      "illustrative": "La kubuni, kuonyesha jinsi wasifu kamili unavyoweza kuonekana."
+    },
+    "more": "Fungua saraka kamili",
+    "pick": "Chagua shirika ulione kwenye Google Maps"
+  },
+  "tour": {
+    "title": "Tembelea programu",
+    "text": "Kila kitu kwenye simu kinafanya kazi. Ichunguze mwenyewe, au acha ziara ikuonyeshe mahali sita pa kuanzia.",
+    "play": "Anza ziara",
+    "pause": "Sitisha",
+    "steps": {
+      "discover": {
+        "name": "Tafuta mashirika",
+        "text": "Tafuta kwa nchi, lugha au aina ya msaada, kwenye orodha au ramani."
+      },
+      "events": {
+        "name": "Chunguza matukio",
+        "text": "Ona saa ya mwandaaji na saa yako, gharama na ufikivu."
+      },
+      "library": {
+        "name": "Tafuta taarifa",
+        "text": "Mikusanyo kwa wazazi, wanafunzi na wafanyakazi, yenye viungo vya chanzo."
+      },
+      "community": {
+        "name": "Jiunge na jumuiya",
+        "text": "Mazungumzo bila idadi ya wafuasi au alama za umaarufu."
+      },
+      "support": {
+        "name": "Omba msaada",
+        "text": "Maswali saba mafupi, sababu wazi kwa kila pendekezo, na ridhaa yako kabla ya chochote kushirikiwa."
+      },
+      "languages": {
+        "name": "Ungana kupitia lugha mbalimbali",
+        "text": "Soma chapisho kwa lugha liliyoandikwa, au omba tafsiri."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Kalenda moja, inayotunzwa na <a>mikono mingi.</a>",
+    "text": "Hakuna tena kupekua tovuti na majarida kadhaa. Kila shirika huongeza matukio yake, na kila mtu anaweza kuyapata.",
+    "fictional": "Matukio ya mfano ya mashirika ya kubuni.",
+    "all": "Matukio yote na kalenda",
+    "libraryTitle": "Maktaba inayoelekeza kwenye chanzo",
+    "libraryText": "Viungo hivi ni halisi. Kila kimoja kinaelekeza kwa shirika lililoandika, kwa sababu kazi yao inastahili kusomwa kwa maneno yao wenyewe."
+  },
+  "communityHome": {
+    "title": "Kueleweka, bila kulazimika kueleza",
+    "text": "Watu hushiriki jinsi siku ya kawaida ilivyo, huulizana maswali na hutofautiana kwa upole. Wengine wako kwenye tiba, wengine hapana. Wote wana nafasi hapa.",
+    "fictional": "Mazungumzo ya kubuni, yaliyoandikwa kwa ajili ya onyesho hili.",
+    "peerTitle": "Daima ni wazi unazungumza na nani",
+    "peerText": "Wasaidizi wenza hushiriki uzoefu wao wenyewe. Wao si watoa tiba, na programu kamwe hairuhusu wachanganywe.",
+    "roles": {
+      "member": "Yeyote anayeshiriki",
+      "peer": "Hushiriki uzoefu wake mwenyewe",
+      "mentor": "Amekamilisha mafunzo katika shirika",
+      "charity": "Huzungumza kwa niaba ya shirika",
+      "professional": "Ana sifa za kitaaluma zinazofaa"
+    }
+  },
+  "supportHome": {
+    "title": "Kutoka kutafuta hadi kupata msaada",
+    "text": "Maswali machache yasiyo na haraka huelekeza kwa mashirika yanayofaa, pamoja na sababu ya kila pendekezo. Unachagua moja, au hakuna.",
+    "cta": "Jaribu njia ya msaada",
+    "choose": "Wewe unaamua kinachoshirikiwa",
+    "receipt": "Shirika lingeona",
+    "nothing": "Hakuna chochote",
+    "withdraw": "Katika huduma halisi, ungeweza kuondoa ridhaa wakati wowote.",
+    "share": {
+      "need": {
+        "label": "Kitakachosaidia",
+        "value": "Kujiunga na kikundi"
+      },
+      "language": {
+        "label": "Lugha",
+        "value": "Kireno"
+      },
+      "region": {
+        "label": "Eneo la makadirio",
+        "value": "Amerika Kusini"
+      },
+      "age": {
+        "label": "Kundi la umri",
+        "value": "Watu wazima"
+      },
+      "contact": {
+        "label": "Jinsi ya kujibu",
+        "value": "Kwa ujumbe wa maandishi"
+      },
+      "name": {
+        "label": "Jina",
+        "value": "Jina la mfano"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Haikutafsiriwa baadaye. Ni ya lugha nyingi tangu mwanzo.",
+    "text": "Chagua lugha usome ahadi ileile. Tovuti na programu zote zinafanya kazi kwa lugha ishirini na moja, na nyingine zinaweza kuongezwa.",
+    "choose": "Onyesha kwa lugha hii",
+    "note": "Tafsiri hizi ni rasimu na zinahitaji kupitiwa na mzungumzaji wa kila lugha. Taarifa za matibabu, ridhaa na usalama zitakaguliwa na binadamu kila mara kabla ya kuchapishwa."
+  },
+  "benefits": {
+    "title": "Kazi yenu. Kufika mbali zaidi. <a>Jumuiya ya dunia</a> yenye nguvu zaidi.",
+    "text": "Mashirika ya kigugumizi duniani kote tayari yanatoa msaada, nyenzo na fursa zenye thamani kubwa. Tunatamani kuikusanya kazi hiyo kwenye jukwaa moja linalofikika, ili watu wengi zaidi wagundue msaada uliopo.",
+    "gainTitle": "Ushiriki unaweza kuleta nini",
+    "gain": {
+      "visible": {
+        "name": "Kupatikana kwa urahisi",
+        "text": "Mtu anayetafuta kwa lugha yenu, au karibu nanyi, anaweza kuwapata bila kulijua jina tayari."
+      },
+      "events": {
+        "name": "Kujaza ukumbi",
+        "text": "Tukio huongezwa mara moja na kuonekana kwenye kalenda ya pamoja, kwa wafuasi na katika utafutaji."
+      },
+      "reach": {
+        "name": "Kusomwa zaidi",
+        "text": "Miongozo hubaki kwenye tovuti yenu na kuwafikia wasomaji ambao jarida haliwafikii."
+      },
+      "enquiries": {
+        "name": "Maombi yaliyoandaliwa vizuri",
+        "text": "Watu huja wakijua mnachotoa, na wakiwa wamechagua kushiriki swali lao."
+      },
+      "learn": {
+        "name": "Kufanya kazi na wengine",
+        "text": "Kutana na mashirika yenye maswali yaleyale, na mpange kampeni au matukio pamoja."
+      }
+    },
+    "notTitle": "Haimaanishi",
+    "not": {
+      "independence": "Kuacha uhuru au utambulisho wenu",
+      "website": "Kubadilisha tovuti yenu",
+      "ownership": "Kupoteza umiliki wa nyenzo zenu",
+      "services": "Kukabidhi udhibiti wa huduma zenu",
+      "data": "Kushiriki taarifa za siri kiotomatiki",
+      "money": "Kuchukua wajibu wa kifedha"
+    },
+    "honest": "Hatuwezi kuahidi watu zaidi, fedha au idadi fulani ya maombi, na hatutajifanya kwamba tunaweza."
+  },
+  "dashboard": {
+    "title": "Shirika lenu, mikononi mwenu",
+    "text": "Onyesho linalofanya kazi la mambo ambayo shirika linaloshiriki lingeweza kusimamia. Tengeneza tukio na litaonekana kwenye simu katika ukurasa huu.",
+    "englishOnly": "Onyesho hili kwa sasa liko kwa Kiingereza tu.",
+    "cta": "Jaribu dashibodi"
+  },
+  "invitation": {
+    "title": "Saidia kujenga mustakabali wa msaada wa kigugumizi duniani.",
+    "text": "Hakuna mshirika mwanzilishi aliyethibitishwa bado. Hiyo ndiyo maana ya mwaliko huu: kulijenga jukwaa pamoja na mashirika yanayoijua jumuiya hii vizuri zaidi.",
+    "cta": "Onyesha nia",
+    "cta2": "Maana yake kwa mashirika",
+    "can": {
+      "feedback": "Toeni maoni kuhusu pendekezo",
+      "needs": "Tuelezeni mahitaji ambayo hayajatimizwa",
+      "safety": "Shaurini kuhusu ufikivu na usalama",
+      "tools": "Saidieni kubuni zana ambazo mashirika yangetumia",
+      "pilot": "Jiungeni na majaribio ya baadaye iwapo pande zote mbili zitakubali"
+    },
+    "none": "Kulichunguza hili pamoja hakuleti wajibu wowote."
+  },
+  "founder": {
+    "title": "Ilianza na swali rahisi",
+    "role": "Mwanzilishi",
+    "photo": "Picha itakuja",
+    "more": "Zaidi kuhusu mwanzilishi"
+  },
+  "faq": {
+    "title": "Maswali ya haki",
+    "text": "Pale ambapo jambo bado halijaamuliwa, tunasema hivyo.",
+    "open": "Bado halijaamuliwa",
+    "all": "Soma maswali yote"
+  },
+  "form": {
+    "title": "Anza mazungumzo",
+    "text": "Tuambie wewe ni nani na unavutiwa na nini. Inachukua takriban dakika mbili na haikufungi kwa lolote.",
+    "after": {
+      "one": "Tunasoma unachotuma na kujibu sisi wenyewe.",
+      "two": "Tunazungumza, kwa maandishi au kwa simu, kama inavyokufaa.",
+      "three": "Wewe unaamua kama inafaa kuendelea."
+    },
+    "or": "Au andika kwa",
+    "demoNotice": "Fomu hii ni onyesho. Hakuna unachoandika kinachotumwa au kuhifadhiwa.",
+    "organisation": "Shirika",
+    "country": "Nchi",
+    "website": "Tovuti",
+    "contactName": "Jina lako",
+    "role": "Jukumu lako",
+    "email": "Anwani ya barua pepe",
+    "language": "Lugha unayopendelea",
+    "interests": "Ungependa kuzungumza kuhusu nini?",
+    "interest": {
+      "listing": "Kuorodhesha shirika letu",
+      "events": "Kutangaza matukio",
+      "resources": "Kushiriki nyenzo",
+      "enquiries": "Kupokea maombi ya msaada",
+      "community": "Kushirikiana na jumuiya",
+      "pilot": "Kushiriki katika majaribio",
+      "feedback": "Kutoa maoni",
+      "international": "Ushirikiano wa kimataifa"
+    },
+    "message": "Chochote ungependa kuongeza",
+    "optional": "Si lazima",
+    "consent": "Nakubali taarifa hizi zitumike kujibu onyesho hili la nia.",
+    "privacyDemo": "Katika onyesho, taarifa hubaki kwenye kichupo hiki cha kivinjari na hutoweka unapokifunga.",
+    "privacyLive": "Taarifa zako hutumika kukujibu wewe tu. Hazipewi mtu mwingine, na unaweza kutuomba tuzifute.",
+    "submit": "Tuma",
+    "submitDemo": "Kamilisha onyesho",
+    "error": {
+      "organisation": "Andika jina la shirika lako.",
+      "country": "Andika nchi.",
+      "website": "Andika anwani ya wavuti kama example.org, au acha wazi.",
+      "contactName": "Andika jina lako.",
+      "role": "Andika jukumu lako.",
+      "email": "Andika barua pepe kama name@example.org.",
+      "interests": "Chagua angalau jambo moja.",
+      "consent": "Weka alama kwenye kisanduku ili tuweze kujibu."
+    },
+    "demoTitle": "Hakuna kilichotumwa",
+    "demoText": "Fomu inafanya kazi, lakini bado haijaunganishwa na kisanduku cha barua. Unaweza kuhifadhi nakala ya ulichoandika.",
+    "sentTitle": "Asante. Ujumbe wako umetumwa.",
+    "sentText": "Tutajibu kwa barua pepe uliyotupa.",
+    "failedTitle": "Ujumbe wako haukutumwa",
+    "failedText": "Kuna hitilafu iliyotokea njiani. Hifadhi nakala hapa chini na ujaribu tena.",
+    "download": "Pakua nakala",
+    "byEmail": "Tuma kwa barua pepe",
+    "again": "Rudi kwenye fomu",
+    "subject": "Onyesho la nia"
+  },
+  "eventsPage": {
+    "title": "Matukio na maktaba",
+    "text": "Kila kitu mahali pamoja, yeyote anayeandaa. Saa zinaonyeshwa kwa saa za mahali ulipo.",
+    "type": "Aina ya tukio",
+    "near": "Nchi",
+    "date": "Lini",
+    "week": "Siku 7 zijazo",
+    "fortnight": "Siku 14 zijazo",
+    "month": "Siku 30 zijazo",
+    "fictional": "Matukio yote hapa ni mifano ya kubuni ya mashirika ya kubuni.",
+    "count": "{count, plural, =0 {Hakuna tukio} one {Tukio #} other {Matukio #}}",
+    "previous": "Mwezi uliopita",
+    "next": "Mwezi ujao",
+    "close": "Funga",
+    "libraryTitle": "Maktaba",
+    "libraryText": "Maandishi yenye kiungo huelekeza kwenye chanzo katika tovuti ya mchapishaji. Mifano imewekewa alama.",
+    "collections": "Mikusanyo"
+  },
+  "vision": {
+    "title": "Ulimwengu ambamo hakuna mwenye kigugumizi aliye peke yake.",
+    "text": "Dhamira yetu ni kuiunganisha jumuiya ya dunia ya kigugumizi kupitia jukwaa la lugha nyingi linalorahisisha kufikia taarifa, matukio, wenzao na msaada, popote watu wanapoishi.",
+    "principlesTitle": "Kanuni zetu",
+    "principles": {
+      "collaboration": {
+        "name": "Ushirikiano kuliko ushindani",
+        "text": "Tunayaleta pamoja mashirika yaliyopo na kuitambua kazi yao."
+      },
+      "connection": {
+        "name": "Kuunganisha, si kuchukua nafasi",
+        "text": "Mashirika hubaki na utambulisho, huduma na mahusiano yao."
+      },
+      "borders": {
+        "name": "Bila mipaka",
+        "text": "Kikundi cha mtandaoni katika bara jingine kinaweza kuwa ndicho kinachofaa."
+      },
+      "respect": {
+        "name": "Kila uzoefu una thamani",
+        "text": "Hakuna njia moja ya kuwa na kigugumizi, wala ya kukihisi. Hakuna mtu hapa anayehitaji kurekebishwa."
+      },
+      "languages": {
+        "name": "Kila lugha ina thamani",
+        "text": "Lugha na tamaduni za mahali hutangulia, na tafsiri ndiyo daraja."
+      },
+      "judgement": {
+        "name": "Msaada bila kuhukumu",
+        "text": "Watu huchagua wanachotaka, hata kama ni kutochagua chochote."
+      }
+    },
+    "dayTitle": "Siku moja katika jumuiya",
+    "dayText": "Hali tano za kubuni. Si ushuhuda, na watu hawa si halisi."
+  },
+  "appPage": {
+    "safeTitle": "Usalama kwanza",
+    "safeText": "Jumuiya halisi inaweza kuwa na watu wa umri mbalimbali. Haya ni mahitaji ya huduma ya baadaye. Bado hayajajengwa wala kuidhinishwa.",
+    "safeLink": "Kilicho halisi na kilicho mfano",
+    "safe": {
+      "age": "Mazingira yanayolingana na umri, pamoja na uthibitisho wa umri unaofaa",
+      "moderation": "Wasimamizi waliofunzwa, na uwezo wa kuripoti na kuzuia katika kila mazungumzo",
+      "messaging": "Ujumbe kwa ridhaa tu, na kamwe si kati ya watu wazima na watoto",
+      "location": "Kamwe hakuna mahali kamili panapoonyeshwa",
+      "peers": "Mafunzo na usimamizi kwa kila msaidizi mwenza",
+      "escalation": "Hatua wazi za kutoa wasiwasi wa usalama na kupata msaada wa haraka"
+    }
+  },
+  "networkPage": {
+    "correct": "Ikiwa unawakilisha shirika lililo hapa na ungependa kusahihisha au kuondoa jambo, tafadhali wasiliana nasi."
+  },
+  "charitiesPage": {
+    "phoneTitle": "Na hiki ndicho watu wangeona",
+    "phoneText": "Simu na dashibodi hutumia data ileile ya mfano. Chapisha tukio hapo juu, kisha litafute katika Matukio hapa."
+  },
+  "contactPage": {
+    "title": "Wasiliana nasi",
+    "text": "Huu ni mpango mdogo na huru. Ujumbe husomwa na mwanzilishi wake.",
+    "charity": "Unafanya kazi katika shirika",
+    "charityText": "Fomu ya nia ndiyo mahali pazuri pa kuanzia.",
+    "charityCta": "Onyesha nia",
+    "write": "Ungependelea kuandika",
+    "noEmail": "Anwani ya barua pepe itawekwa hapa hivi karibuni.",
+    "support": "Unatafuta msaada",
+    "supportText": "Jukwaa bado halijaanza, kwa hivyo hatuwezi kutoa msaada sisi wenyewe. Saraka inaorodhesha mashirika ambayo huenda yakaweza.",
+    "supportCta": "Tazama saraka",
+    "urgent": "Ni dharura",
+    "urgentText": "Tovuti hii si huduma ya dharura. Katika dharura, piga namba ya dharura ya mahali ulipo."
+  },
+  "photos": {
+    "note": "Picha ya kielelezo",
+    "laugh": "Watu wawili sakafuni wakicheka pamoja huku wa tatu akisoma nyuma yao",
+    "dawn": "Marafiki wanne waliokumbatiana wakitazama jua likichomoza",
+    "hands": "Watu wawili wameketi karibu wakizungumza, mikono imefumbatana",
+    "friends": "Marafiki watatu wameketi juu ya ukuta wa mawe wakicheka, nyuma yao msitu wenye ukungu"
+  },
+  "directory": {
+    "title": "Tafuta msaada, <a>nchi kwa nchi.</a>",
+    "text": "Chagua nchi uone mashirika yaliyopo na jinsi ya kuwasiliana nayo.",
+    "search": "Tafuta nchi au shirika",
+    "all": "Nchi zote",
+    "profile": "Tazama wasifu",
+    "contact": "Mawasiliano",
+    "email": "Barua pepe",
+    "phone": "Simu",
+    "helpline": "Simu ya msaada",
+    "address": "Anwani",
+    "form": "Fomu ya mawasiliano",
+    "openForm": "Fungua fomu",
+    "about": "Kwa ufupi",
+    "noContact": "Hakuna mawasiliano ambayo tumeweza kuyathibitisha kutoka kwa shirika lenyewe.",
+    "checked": "Taarifa za umma, zilizokaguliwa Januari 2027.",
+    "more": "Zaidi: {place}",
+    "none": "Hakuna kinacholingana na utafutaji huo.",
+    "correctLink": "Omba marekebisho",
+    "map": "Tazama kwenye ramani"
+  }
+}

@@ -19,8 +19,7 @@
     "cta": "Word oprichtende partner",
     "open": "Menu openen",
     "close": "Menu sluiten",
-    "language": "Taal",
-    "theme": "Licht of donker"
+    "language": "Taal"
   },
   "footer": {
     "nav": "Voettekst",
@@ -90,45 +89,57 @@
     }
   },
   "model": {
-    "title": "Iedereen houdt zijn eigen stoel. Wij bouwen <a>de tafel.</a>",
+    "seat": "Iedereen houdt zijn eigen stoel.",
+    "table": "Wij bouwen <a>de tafel.</a>",
     "text": "Door bestaande organisaties samen te brengen, maken we hun gezamenlijke werk makkelijker te vinden, toegankelijker en beter verbonden.",
-    "centre": "Eén gedeelde plek om gevonden te worden",
     "alt": "Een ronde tafel van bovenaf gezien. Eromheen zitten organisaties, evenementen, informatie, diensten, mensen die stotteren, gezinnen en lotgenoten. Het gedeelde platform is de tafel in het midden.",
+    "invite": "Er is een plaats voor uw organisatie aan deze tafel.",
+    "hint": "Kies een stoel om te zien wat die inbrengt.",
+    "list": "Lees als lijst",
+    "previous": "Vorige stoel",
+    "next": "Volgende stoel",
     "seats": {
       "organisations": {
         "name": "Verenigingen en organisaties",
         "short": "Organisaties",
-        "text": "Brengen kennis, vertrouwen en jaren werk mee. Ze houden hun naam, onafhankelijkheid, website en gemeenschap."
+        "text": "Brengen kennis, vertrouwen en jaren werk mee. Ze houden hun naam, onafhankelijkheid, website en gemeenschap.",
+        "reach": "Jarenlange lokale kennis zou ver buiten één land kunnen helpen."
       },
       "events": {
         "name": "Evenementen",
         "short": "Agenda",
-        "text": "Eén keer toegevoegd door de organisator en daarna getoond aan mensen die die taal spreken, in hun eigen tijdzone."
+        "text": "Eén keer toegevoegd door de organisator en daarna getoond aan mensen die die taal spreken, in hun eigen tijdzone.",
+        "reach": "Een avond in Leeds zou iemand kunnen verwelkomen die vanuit Lagos luistert."
       },
       "resources": {
         "name": "Artikelen en gidsen",
         "short": "Gidsen",
-        "text": "Blijven op de website van de uitgever. Het platform helpt mensen ze te vinden en stuurt lezers daarheen."
+        "text": "Blijven op de website van de uitgever. Het platform helpt mensen ze te vinden en stuurt lezers daarheen.",
+        "reach": "Een gids die één keer is geschreven, zou in vele talen te vinden kunnen zijn."
       },
       "services": {
         "name": "Ondersteuning",
         "short": "Steun",
-        "text": "Elke organisatie bepaalt wat ze aanbiedt en of ze vragen aanneemt. Niets wordt gedeeld zonder toestemming."
+        "text": "Elke organisatie bepaalt wat ze aanbiedt en of ze vragen aanneemt. Niets wordt gedeeld zonder toestemming.",
+        "reach": "Wie hulp nodig heeft, zou kunnen vinden wie die biedt, waar ook ter wereld."
       },
       "people": {
         "name": "Mensen die stotteren",
         "short": "Mensen",
-        "text": "Zoeken wat ze willen, in de taal die ze verkiezen, zonder dat een account nodig is."
+        "text": "Zoeken wat ze willen, in de taal die ze verkiezen, zonder dat een account nodig is.",
+        "reach": "Niemand hoeft alleen te zoeken, of in een taal die niet de eigen is."
       },
       "families": {
         "name": "Gezinnen",
         "short": "Gezinnen",
-        "text": "Vinden duidelijke informatie en andere ouders met dezelfde vragen."
+        "text": "Vinden duidelijke informatie en andere ouders met dezelfde vragen.",
+        "reach": "De vraag van één ouder zou veel anderen kunnen helpen."
       },
       "peers": {
         "name": "Contact met lotgenoten",
         "short": "Lotgenoten",
-        "text": "Mensen met ervaring om te delen en mensen die die graag horen, alleen in contact als beiden dat willen."
+        "text": "Mensen met ervaring om te delen en mensen die die graag horen, alleen in contact als beiden dat willen.",
+        "reach": "Iemand die het begrijpt, woont misschien op een ander continent."
       }
     }
   },
@@ -245,7 +256,7 @@
   },
   "languagesHome": {
     "title": "Niet achteraf vertaald. Meertalig vanaf het begin.",
-    "text": "Kies een taal en lees dezelfde belofte. De website en de app werken allebei in vijftien talen, en er kunnen er meer bij komen.",
+    "text": "Kies een taal en lees dezelfde belofte. De website en de app werken allebei in eenentwintig talen, en er kunnen er meer bij komen.",
     "choose": "Tonen in",
     "note": "Deze vertalingen zijn concepten die nagekeken moeten worden door mensen die de taal spreken. Informatie over zorg, toestemming en bescherming zou altijd door een mens worden gecontroleerd voordat ze verschijnt."
   },
@@ -463,7 +474,6 @@
     "note": "Illustratieve foto",
     "laugh": "Twee mensen zitten op de grond en lachen samen terwijl een derde achter hen leest",
     "dawn": "Vier vrienden met de armen om elkaar heen kijken naar de zonsopgang",
-    "table": "Handen die een maaltijd delen aan een tafel met het woord welkom in verschillende talen",
     "hands": "Twee mensen dicht bij elkaar in gesprek, met gevouwen handen",
     "friends": "Drie vrienden lachen op een stenen muur, met een mistig bos achter hen"
   },

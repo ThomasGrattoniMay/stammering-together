@@ -70,7 +70,7 @@ Website text is in `src/messages/site`, app text in `src/messages/app`, one file
 
 | Real | Simulated |
 | --- | --- |
-| The website, in fifteen languages (draft translations) | Members, conversations, messages and peer supporters |
+| The website, in twenty-one languages (draft translations) | Members, conversations, messages and peer supporters |
 | The map, and real organisations listed from public information with their source | Eleven fictional organisations with full sample profiles |
 | Search, filters and calendar downloads | All events |
 | Links to resources on their publishers' websites | Support matching and enquiries, which go nowhere |
@@ -97,7 +97,8 @@ The phone and the dashboard share one store (`src/prototype/store.ts`), which is
 
 ## Look and pictures
 
-- Colours live at the top of `src/app/globals.css`. A section takes its surface from one class: `cinema` and `emerald` are always dark, `night` follows the light switch, `day` is always ivory.
+- The table section ("Everyone keeps their own seat") is photographed from a 3D scene in `scripts/table/scene.py` and cut into layers in `public/table/`. To change a chair, an object or the light, edit that file and run `scripts/table/build.sh` (about 25 minutes). The scroll sequence is in `src/components/home/table-scene.ts`, the words and buttons in `model.tsx`.
+- Colours live at the top of `src/app/globals.css`. A section takes its surface from one class: `night`, `cinema` and `emerald` are always dark, `day` is always ivory.
 - The globe is drawn with three.js in `src/components/home/solid-globe.ts`. Browsers without 3D get the flat version in `flat-globe.ts`. Visitors who ask for less motion get a still globe they can turn by hand.
 - Photographs are licensed, illustrative and labelled on the page. Credits are in `public/photos/CREDITS.md`.
 - `scripts/stills.mjs` redraws the phone pictures in the events section and `scripts/share-image.mjs` the picture shown when the link is shared. Run them after changing the look.

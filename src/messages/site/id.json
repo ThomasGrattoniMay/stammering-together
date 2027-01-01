@@ -1,0 +1,501 @@
+{
+  "common": {
+    "skip": "Lompat ke isi utama",
+    "englishOnly": "Bagian ini untuk saat ini hanya tersedia dalam bahasa Inggris.",
+    "seeInApp": "Lihat di aplikasi"
+  },
+  "nav": {
+    "main": "Utama",
+    "vision": "Visi kami",
+    "app": "Jelajahi aplikasi",
+    "network": "Jaringan global",
+    "charities": "Untuk organisasi",
+    "about": "Tentang",
+    "events": "Acara dan pustaka",
+    "faq": "Pertanyaan",
+    "contact": "Kontak",
+    "involved": "Ikut terlibat",
+    "demo": "Tentang demonstrasi ini",
+    "cta": "Jadi mitra pendiri",
+    "open": "Buka menu",
+    "close": "Tutup menu",
+    "language": "Bahasa"
+  },
+  "footer": {
+    "nav": "Kaki halaman",
+    "line": "Satu wadah. Banyak organisasi. Satu komunitas dunia.",
+    "notice": "Situs web ini memperkenalkan sebuah wadah yang masih diusulkan. Ini bukan badan amal terdaftar, belum ada organisasi yang bergabung, dan aplikasinya belum beroperasi. Orang, pesan, acara, dan angka dalam demonstrasi ini rekaan. Organisasi nyata dicantumkan hanya berdasarkan informasi publik."
+  },
+  "phone": {
+    "label": "Demonstrasi aplikasi yang berfungsi",
+    "demo": "Demonstrasi, data contoh",
+    "reset": "Mulai lagi",
+    "expand": "Buka layar penuh",
+    "close": "Tutup aplikasi"
+  },
+  "hero": {
+    "label": "Sebuah prakarsa untuk komunitas gagap di seluruh dunia",
+    "title": "Menghubungkan dunia <a>gagap.</a>",
+    "text": "Bayangkan satu tempat di mana orang yang gagap dapat menemukan dukungan, bertemu sesama, dan mengenal karya organisasi di seluruh dunia. Kami membangun wadah untuk mewujudkannya.",
+    "cta": "Jadi mitra pendiri",
+    "cta2": "Jelajahi aplikasi",
+    "note": "Prakarsa independen yang mencari organisasi pendiri.",
+    "languages": "Pilih bahasa aplikasi",
+    "languagesHint": "Ketuk sebuah salam. Bahasa aplikasi akan berubah."
+  },
+  "mission": {
+    "statement": "Tempat Anda tinggal, bahasa Anda, dan keadaan Anda tidak seharusnya menentukan apakah Anda bisa mendapat dukungan atau menemukan satu sama lain.",
+    "one": "Organisasi dan kelompok swabantu di seluruh dunia sudah melakukan pekerjaan ini dengan penuh perhatian. Banyak di antaranya sulit ditemukan dari luar.",
+    "two": "Kami ingin menghimpun karya itu dalam satu wadah multibahasa, agar lebih banyak orang menemukan apa yang tersedia."
+  },
+  "challenge": {
+    "title": "Dukungan itu ada. Menemukannya seharusnya lebih mudah.",
+    "text": "Satu kelompok di sini, satu brosur di sana, sebuah video yang pernah dibagikan di obrolan. Informasi yang berguna tersebar di banyak situs, bahasa, dan negara, dan kebanyakan orang hanya melihat sebagian kecil.",
+    "evidence": "Gagap itu umum. <link>NHS di Britania Raya memperkirakan</link> sekitar 1 dari 50 orang dewasa gagap, dan sekitar 1 dari 12 anak kecil melalui masa gagap.",
+    "toggle": "Bandingkan",
+    "today": "Saat ini",
+    "together": "Bersama",
+    "todayNote": "Contoh tempat-tempat yang mungkin harus dicari seseorang.",
+    "togetherNote": "Tujuh hal yang sama, masing-masing tetap milik organisasi yang membuatnya.",
+    "slips": {
+      "group": {
+        "what": "Kelompok malam, Selasa kedua",
+        "where": "Di situs web sebuah organisasi"
+      },
+      "leaflet": {
+        "what": "Brosur untuk guru",
+        "where": "Di ruang tunggu klinik"
+      },
+      "post": {
+        "what": "Lokakarya wawancara kerja",
+        "where": "Di unggahan media sosial"
+      },
+      "newsletter": {
+        "what": "Akhir pekan keluarga, kursi terakhir",
+        "where": "Di buletin anggota"
+      },
+      "chat": {
+        "what": "“Ada yang tahu kelompok berbahasa Arab?”",
+        "where": "Di obrolan grup pribadi"
+      },
+      "pdf": {
+        "what": "Panduan untuk orang tua, dalam bahasa Prancis",
+        "where": "Di sebuah PDF, halaman 14"
+      },
+      "talk": {
+        "what": "Obrolan mahasiswa yang gagap",
+        "where": "Di sebuah kanal video"
+      }
+    }
+  },
+  "model": {
+    "seat": "Setiap orang tetap di kursinya.",
+    "table": "Kami membangun <a>mejanya.</a>",
+    "text": "Dengan mempertemukan organisasi yang sudah ada, kami dapat membuat karya bersama mereka lebih mudah ditemukan, lebih mudah diakses, dan lebih terhubung.",
+    "alt": "Sebuah meja bundar dilihat dari atas. Di sekelilingnya ada organisasi, acara, bahan bacaan, layanan, orang yang gagap, keluarga, dan teman sebaya. Wadah bersama adalah meja di tengahnya.",
+    "invite": "Ada tempat untuk organisasi Anda di meja ini.",
+    "hint": "Pilih sebuah kursi untuk melihat apa yang dibawanya.",
+    "list": "Baca sebagai daftar",
+    "previous": "Kursi sebelumnya",
+    "next": "Kursi berikutnya",
+    "seats": {
+      "organisations": {
+        "name": "Badan amal dan organisasi",
+        "short": "Organisasi",
+        "text": "Membawa keahlian, kepercayaan, dan kerja bertahun-tahun. Mereka tetap memiliki nama, kemandirian, situs web, dan komunitasnya.",
+        "reach": "Pengetahuan lokal bertahun-tahun bisa membantu orang jauh di luar satu negara."
+      },
+      "events": {
+        "name": "Acara",
+        "short": "Acara",
+        "text": "Dicantumkan sekali oleh penyelenggara, lalu ditampilkan kepada penutur bahasa itu, dalam zona waktu mereka.",
+        "reach": "Sebuah malam di Leeds bisa menyambut seseorang yang mendengarkan dari Lagos."
+      },
+      "resources": {
+        "name": "Artikel dan panduan",
+        "short": "Panduan",
+        "text": "Tetap berada di situs web penerbitnya. Wadah ini membantu orang menemukannya dan mengarahkan pembaca ke sana.",
+        "reach": "Panduan yang ditulis sekali bisa ditemukan dalam banyak bahasa."
+      },
+      "services": {
+        "name": "Layanan dukungan",
+        "short": "Dukungan",
+        "text": "Setiap organisasi menentukan apa yang ditawarkan dan apakah menerima permintaan. Tidak ada yang dibagikan tanpa persetujuan.",
+        "reach": "Orang yang butuh bantuan bisa menemukan siapa yang menawarkannya, di mana pun ia tinggal."
+      },
+      "people": {
+        "name": "Orang yang gagap",
+        "short": "Orang",
+        "text": "Mencari apa yang mereka inginkan, dalam bahasa pilihan mereka, tanpa perlu akun untuk melihat-lihat.",
+        "reach": "Tidak ada yang harus mencari sendirian, atau dalam bahasa yang bukan bahasanya."
+      },
+      "families": {
+        "name": "Keluarga",
+        "short": "Keluarga",
+        "text": "Menemukan informasi yang jelas dan orang tua lain yang pernah bertanya hal yang sama.",
+        "reach": "Pertanyaan satu orang tua bisa membantu banyak orang lain."
+      },
+      "peers": {
+        "name": "Hubungan sebaya",
+        "short": "Sebaya",
+        "text": "Orang yang punya pengalaman untuk dibagikan dan orang yang ingin mendengarnya, terhubung hanya jika keduanya setuju.",
+        "reach": "Orang yang memahami Anda mungkin tinggal di benua lain."
+      }
+    }
+  },
+  "map": {
+    "title": "Karya baik berlangsung di <a>setiap benua.</a>",
+    "text": "Tujuannya adalah menghubungkan organisasi lintas negara, bahasa, dan komunitas. Peta ini dimulai dari yang sudah publik, dan menunjukkan seperti apa jaringan yang lebih lengkap.",
+    "search": "Cari nama, kota, atau negara",
+    "count": "{count, plural, =0 {Tidak ada organisasi} other {# organisasi}}",
+    "results": "Organisasi",
+    "view": "Tampilan",
+    "back": "Semua organisasi",
+    "where": "Di mana",
+    "country": "Negara",
+    "status": "Status",
+    "type": "Jenis organisasi",
+    "meeting": "Cara bertemu",
+    "google": "Buka di Google Maps",
+    "legend": {
+      "confirmed": "Sudah setuju secara tertulis untuk ikut serta. Belum ada.",
+      "listed": "Organisasi nyata, ditampilkan dari informasi publik. Bukan mitra, dan tidak menyiratkan dukungan.",
+      "illustrative": "Rekaan, untuk menunjukkan seperti apa profil lengkapnya."
+    },
+    "more": "Buka direktori lengkap",
+    "pick": "Pilih organisasi untuk melihatnya di Google Maps"
+  },
+  "tour": {
+    "title": "Berkeliling di aplikasi",
+    "text": "Semua di ponsel ini berfungsi. Jelajahi sendiri, atau biarkan tur menunjukkan enam tempat untuk memulai.",
+    "play": "Mulai tur",
+    "pause": "Jeda",
+    "steps": {
+      "discover": {
+        "name": "Temukan organisasi",
+        "text": "Cari berdasarkan negara, bahasa, atau jenis dukungan, dalam daftar atau di peta."
+      },
+      "events": {
+        "name": "Jelajahi acara",
+        "text": "Lihat waktu penyelenggara dan waktu Anda, biaya, dan kemudahan akses."
+      },
+      "library": {
+        "name": "Temukan informasi",
+        "text": "Kumpulan untuk orang tua, pelajar, dan pekerja, dengan tautan ke aslinya."
+      },
+      "community": {
+        "name": "Bergabung dengan komunitas",
+        "text": "Percakapan tanpa jumlah pengikut atau skor popularitas."
+      },
+      "support": {
+        "name": "Minta dukungan",
+        "text": "Tujuh pertanyaan singkat, alasan jelas untuk setiap saran, dan persetujuan Anda sebelum apa pun dibagikan."
+      },
+      "languages": {
+        "name": "Terhubung lintas bahasa",
+        "text": "Baca kiriman dalam bahasa aslinya, atau minta terjemahan."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Satu kalender, dirawat oleh <a>banyak tangan.</a>",
+    "text": "Tak perlu lagi memeriksa belasan situs web dan buletin. Setiap organisasi menambahkan acaranya sendiri, dan semua orang bisa menemukannya.",
+    "fictional": "Contoh acara dari organisasi rekaan.",
+    "all": "Semua acara dan kalender",
+    "libraryTitle": "Pustaka yang mengantar ke sumbernya",
+    "libraryText": "Tautan ini nyata. Masing-masing menuju organisasi yang menulisnya, karena karya mereka layak dibaca dengan kata-kata mereka sendiri."
+  },
+  "communityHome": {
+    "title": "Dipahami, tanpa harus menjelaskan",
+    "text": "Orang berbagi seperti apa hari biasa, saling bertanya, dan berbeda pendapat dengan baik. Ada yang menjalani terapi, ada yang tidak. Keduanya punya tempat.",
+    "fictional": "Percakapan rekaan, ditulis untuk demonstrasi ini.",
+    "peerTitle": "Selalu jelas dengan siapa Anda berbicara",
+    "peerText": "Pendamping sebaya berbagi pengalamannya sendiri. Mereka bukan terapis, dan aplikasi tidak pernah membiarkan keduanya tertukar.",
+    "roles": {
+      "member": "Siapa pun yang ikut serta",
+      "peer": "Berbagi pengalamannya sendiri",
+      "mentor": "Telah menyelesaikan pelatihan di sebuah organisasi",
+      "charity": "Berbicara atas nama organisasi",
+      "professional": "Memiliki kualifikasi yang sesuai"
+    }
+  },
+  "supportHome": {
+    "title": "Dari mencari hingga didukung",
+    "text": "Beberapa pertanyaan tanpa terburu-buru mengarah ke organisasi yang sesuai, dengan alasan di balik setiap saran. Anda memilih satu, atau tidak sama sekali.",
+    "cta": "Coba jalur dukungan",
+    "choose": "Anda memutuskan apa yang dibagikan",
+    "receipt": "Organisasi akan melihat",
+    "nothing": "Tidak ada sama sekali",
+    "withdraw": "Dalam layanan nyata, Anda bisa menariknya kembali kapan saja.",
+    "share": {
+      "need": {
+        "label": "Yang akan membantu",
+        "value": "Bergabung dengan kelompok"
+      },
+      "language": {
+        "label": "Bahasa",
+        "value": "Portugis"
+      },
+      "region": {
+        "label": "Perkiraan wilayah",
+        "value": "Amerika Selatan"
+      },
+      "age": {
+        "label": "Kelompok usia",
+        "value": "Dewasa"
+      },
+      "contact": {
+        "label": "Cara membalas",
+        "value": "Lewat pesan teks"
+      },
+      "name": {
+        "label": "Nama",
+        "value": "Nama contoh"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Bukan diterjemahkan belakangan. Multibahasa sejak awal.",
+    "text": "Pilih bahasa dan baca janji yang sama. Situs web dan aplikasi berfungsi dalam dua puluh satu bahasa, dan lainnya bisa ditambahkan.",
+    "choose": "Tampilkan dalam bahasa ini",
+    "note": "Terjemahan ini masih draf dan perlu ditinjau oleh penutur tiap bahasa. Informasi klinis, persetujuan, dan keselamatan akan selalu diperiksa manusia sebelum diterbitkan."
+  },
+  "benefits": {
+    "title": "Karya Anda. Jangkauan lebih luas. <a>Komunitas dunia</a> yang lebih kuat.",
+    "text": "Organisasi gagap di seluruh dunia sudah memberikan dukungan, bahan, dan kesempatan yang tak ternilai. Kami ingin menghimpun karya itu dalam satu wadah yang mudah diakses, agar lebih banyak orang menemukan dukungan yang ada.",
+    "gainTitle": "Yang bisa didapat dari ikut serta",
+    "gain": {
+      "visible": {
+        "name": "Lebih mudah ditemukan",
+        "text": "Seseorang yang mencari dalam bahasa Anda, atau di dekat Anda, bisa menemukan Anda tanpa tahu namanya."
+      },
+      "events": {
+        "name": "Ruangan yang terisi",
+        "text": "Acara ditambahkan sekali dan muncul di kalender bersama, bagi pengikut, dan dalam pencarian."
+      },
+      "reach": {
+        "name": "Lebih banyak dibaca",
+        "text": "Panduan tetap di situs web Anda dan menemukan pembaca yang tidak terjangkau buletin."
+      },
+      "enquiries": {
+        "name": "Permintaan yang lebih siap",
+        "text": "Orang datang dengan mengetahui apa yang Anda tawarkan, dan telah memilih membagikan pertanyaannya."
+      },
+      "learn": {
+        "name": "Bekerja dengan yang lain",
+        "text": "Kenali organisasi yang menghadapi pertanyaan sama, dan rencanakan kampanye atau acara bersama."
+      }
+    },
+    "notTitle": "Yang bukan maksudnya",
+    "not": {
+      "independence": "Melepaskan kemandirian atau jati diri",
+      "website": "Mengganti situs web Anda",
+      "ownership": "Kehilangan kepemilikan bahan Anda",
+      "services": "Menyerahkan kendali layanan Anda",
+      "data": "Membagikan informasi rahasia secara otomatis",
+      "money": "Menanggung kewajiban keuangan"
+    },
+    "honest": "Kami tidak bisa menjanjikan lebih banyak orang, dana, atau jumlah permintaan tertentu, dan tidak akan berpura-pura bisa."
+  },
+  "dashboard": {
+    "title": "Organisasi Anda, di tangan Anda",
+    "text": "Demonstrasi yang berfungsi tentang apa yang bisa dikelola organisasi peserta. Buat sebuah acara dan acara itu muncul di ponsel pada halaman ini.",
+    "englishOnly": "Demonstrasi ini untuk saat ini hanya dalam bahasa Inggris.",
+    "cta": "Coba dasbor"
+  },
+  "invitation": {
+    "title": "Bantu membentuk masa depan dukungan gagap di seluruh dunia.",
+    "text": "Belum ada mitra pendiri yang dikonfirmasi. Itulah maksud undangan ini: membentuk wadah ini bersama organisasi yang paling mengenal komunitas.",
+    "cta": "Nyatakan minat",
+    "cta2": "Artinya bagi organisasi",
+    "can": {
+      "feedback": "Beri masukan atas usulan ini",
+      "needs": "Ceritakan kebutuhan yang belum terpenuhi",
+      "safety": "Beri saran soal akses dan keselamatan",
+      "tools": "Bantu merancang alat yang akan dipakai organisasi",
+      "pilot": "Ikut uji coba di masa depan bila kedua pihak setuju"
+    },
+    "none": "Menjajaki ini bersama tidak menimbulkan kewajiban apa pun."
+  },
+  "founder": {
+    "title": "Berawal dari pertanyaan sederhana",
+    "role": "Pendiri",
+    "photo": "Foto menyusul",
+    "more": "Selengkapnya tentang pendiri"
+  },
+  "faq": {
+    "title": "Pertanyaan yang wajar",
+    "text": "Bila ada yang belum diputuskan, kami mengatakannya.",
+    "open": "Belum diputuskan",
+    "all": "Baca semua pertanyaan"
+  },
+  "form": {
+    "title": "Mulai percakapan",
+    "text": "Ceritakan siapa Anda dan apa yang menarik bagi Anda. Ini memakan waktu sekitar dua menit dan tidak mengikat.",
+    "after": {
+      "one": "Kami membaca yang Anda kirim dan membalas secara pribadi.",
+      "two": "Kita berbicara, lewat tulisan atau telepon, sesuai kenyamanan Anda.",
+      "three": "Anda memutuskan apakah layak dilanjutkan."
+    },
+    "or": "Atau tulis ke",
+    "demoNotice": "Formulir ini sebuah demonstrasi. Apa pun yang Anda ketik tidak dikirim atau disimpan.",
+    "organisation": "Organisasi",
+    "country": "Negara",
+    "website": "Situs web",
+    "contactName": "Nama Anda",
+    "role": "Peran Anda",
+    "email": "Alamat email",
+    "language": "Bahasa pilihan",
+    "interests": "Apa yang ingin Anda bicarakan?",
+    "interest": {
+      "listing": "Mencantumkan organisasi kami",
+      "events": "Mempromosikan acara",
+      "resources": "Berbagi bahan",
+      "enquiries": "Menerima permintaan dukungan",
+      "community": "Bekerja sama dengan komunitas",
+      "pilot": "Ikut dalam uji coba",
+      "feedback": "Memberi masukan",
+      "international": "Kemitraan internasional"
+    },
+    "message": "Ada yang ingin ditambahkan",
+    "optional": "Opsional",
+    "consent": "Saya setuju data ini digunakan untuk membalas pernyataan minat ini.",
+    "privacyDemo": "Dalam demonstrasi, data tetap di tab peramban ini dan hilang saat Anda menutupnya.",
+    "privacyLive": "Data Anda hanya digunakan untuk membalas Anda. Tidak diteruskan, dan Anda dapat meminta kami menghapusnya.",
+    "submit": "Kirim",
+    "submitDemo": "Selesaikan demonstrasi",
+    "error": {
+      "organisation": "Masukkan nama organisasi Anda.",
+      "country": "Masukkan sebuah negara.",
+      "website": "Masukkan alamat web seperti example.org, atau kosongkan.",
+      "contactName": "Masukkan nama Anda.",
+      "role": "Masukkan peran Anda.",
+      "email": "Masukkan alamat email seperti name@example.org.",
+      "interests": "Pilih setidaknya satu hal.",
+      "consent": "Centang kotaknya agar kami bisa membalas."
+    },
+    "demoTitle": "Tidak ada yang dikirim",
+    "demoText": "Formulir ini berfungsi, tetapi belum terhubung ke kotak masuk. Anda bisa menyimpan salinan tulisan Anda.",
+    "sentTitle": "Terima kasih. Pesan Anda telah dikirim.",
+    "sentText": "Kami akan membalas ke alamat email yang Anda berikan.",
+    "failedTitle": "Pesan Anda tidak terkirim",
+    "failedText": "Ada yang salah di perjalanan. Simpan salinan di bawah dan coba lagi.",
+    "download": "Unduh salinan",
+    "byEmail": "Kirim lewat email",
+    "again": "Kembali ke formulir",
+    "subject": "Pernyataan minat"
+  },
+  "eventsPage": {
+    "title": "Acara dan pustaka",
+    "text": "Semua di satu tempat, siapa pun penyelenggaranya. Waktu ditampilkan dalam zona waktu Anda.",
+    "type": "Jenis acara",
+    "near": "Negara",
+    "date": "Kapan",
+    "week": "7 hari ke depan",
+    "fortnight": "14 hari ke depan",
+    "month": "30 hari ke depan",
+    "fictional": "Semua acara di sini adalah contoh rekaan dari organisasi rekaan.",
+    "count": "{count, plural, =0 {Tidak ada acara} other {# acara}}",
+    "previous": "Bulan sebelumnya",
+    "next": "Bulan berikutnya",
+    "close": "Tutup",
+    "libraryTitle": "Pustaka",
+    "libraryText": "Bacaan bertautan mengarah ke aslinya di situs web penerbit. Contoh diberi tanda.",
+    "collections": "Kumpulan"
+  },
+  "vision": {
+    "title": "Dunia di mana tak seorang pun yang gagap merasa sendirian.",
+    "text": "Misi kami adalah menyatukan komunitas gagap dunia melalui wadah multibahasa yang membuat informasi, acara, pertemanan, dan dukungan lebih mudah dijangkau, di mana pun orang tinggal.",
+    "principlesTitle": "Prinsip kami",
+    "principles": {
+      "collaboration": {
+        "name": "Bekerja sama, bukan bersaing",
+        "text": "Kami mempertemukan organisasi yang sudah ada dan mengakui karya mereka."
+      },
+      "connection": {
+        "name": "Menghubungkan, bukan menggantikan",
+        "text": "Organisasi tetap memiliki jati diri, layanan, dan hubungannya."
+      },
+      "borders": {
+        "name": "Tanpa batas negara",
+        "text": "Kelompok daring di benua lain mungkin justru yang tepat."
+      },
+      "respect": {
+        "name": "Setiap pengalaman berarti",
+        "text": "Tidak ada satu cara untuk gagap, atau untuk merasakannya. Tak seorang pun di sini perlu diperbaiki."
+      },
+      "languages": {
+        "name": "Setiap bahasa berarti",
+        "text": "Bahasa dan budaya setempat didahulukan, dan terjemahan adalah jembatannya."
+      },
+      "judgement": {
+        "name": "Dukungan tanpa menghakimi",
+        "text": "Orang memilih apa yang mereka inginkan, termasuk tidak memilih apa pun."
+      }
+    },
+    "dayTitle": "Sehari dalam komunitas",
+    "dayText": "Lima situasi rekaan. Ini bukan testimoni, dan orang-orangnya tidak nyata."
+  },
+  "appPage": {
+    "safeTitle": "Keselamatan yang utama",
+    "safeText": "Komunitas yang berjalan bisa berisi orang dari berbagai usia. Ini adalah syarat untuk layanan di masa depan. Semuanya belum dibangun atau disetujui.",
+    "safeLink": "Mana yang nyata, mana yang contoh",
+    "safe": {
+      "age": "Pengalaman sesuai usia, dengan pemeriksaan usia yang layak",
+      "moderation": "Moderator terlatih, serta opsi lapor dan blokir di setiap percakapan",
+      "messaging": "Pesan hanya dengan persetujuan, dan tidak pernah antara orang dewasa dan anak",
+      "location": "Tidak pernah menampilkan lokasi persis",
+      "peers": "Pelatihan dan pengawasan untuk setiap pendamping sebaya",
+      "escalation": "Langkah jelas untuk menyampaikan kekhawatiran keselamatan dan mendapat bantuan mendesak"
+    }
+  },
+  "networkPage": {
+    "correct": "Jika Anda mewakili organisasi yang ditampilkan di sini dan ingin memperbaiki atau menghapus sesuatu, silakan hubungi kami."
+  },
+  "charitiesPage": {
+    "phoneTitle": "Dan inilah yang akan dilihat orang",
+    "phoneText": "Ponsel dan dasbor berbagi data contoh yang sama. Terbitkan acara di atas, lalu cari di bagian Acara di sini."
+  },
+  "contactPage": {
+    "title": "Hubungi kami",
+    "text": "Ini prakarsa kecil yang independen. Pesan dibaca oleh pendirinya.",
+    "charity": "Anda bekerja untuk sebuah organisasi",
+    "charityText": "Formulir minat adalah tempat terbaik untuk memulai.",
+    "charityCta": "Nyatakan minat",
+    "write": "Anda lebih suka menulis",
+    "noEmail": "Alamat email akan segera dicantumkan di sini.",
+    "support": "Anda mencari dukungan",
+    "supportText": "Wadah ini belum beroperasi, jadi kami belum bisa memberi dukungan sendiri. Direktori mencantumkan organisasi yang mungkin bisa.",
+    "supportCta": "Lihat direktori",
+    "urgent": "Ini mendesak",
+    "urgentText": "Situs web ini bukan layanan darurat. Dalam keadaan darurat, hubungi nomor darurat di tempat Anda berada."
+  },
+  "photos": {
+    "note": "Foto ilustrasi",
+    "laugh": "Dua orang di lantai tertawa bersama sementara orang ketiga membaca di belakang mereka",
+    "dawn": "Empat sahabat saling merangkul menyaksikan matahari terbit",
+    "hands": "Dua orang duduk berdekatan dan berbincang dengan tangan bertaut",
+    "friends": "Tiga sahabat duduk di tembok batu sambil tertawa, dengan hutan berkabut di belakang"
+  },
+  "directory": {
+    "title": "Temukan dukungan, <a>negara demi negara.</a>",
+    "text": "Pilih negara untuk melihat organisasi di sana dan cara menghubunginya.",
+    "search": "Cari negara atau organisasi",
+    "all": "Semua negara",
+    "profile": "Lihat profil",
+    "contact": "Kontak",
+    "email": "Email",
+    "phone": "Telepon",
+    "helpline": "Saluran bantuan",
+    "address": "Alamat",
+    "form": "Formulir kontak",
+    "openForm": "Buka formulir",
+    "about": "Sekilas",
+    "noContact": "Belum ada kontak yang dapat kami pastikan dari organisasi itu sendiri.",
+    "checked": "Informasi publik, diperiksa Januari 2027.",
+    "more": "Lainnya di {place}",
+    "none": "Tidak ada yang cocok dengan pencarian itu.",
+    "correctLink": "Minta perbaikan",
+    "map": "Lihat di peta"
+  }
+}

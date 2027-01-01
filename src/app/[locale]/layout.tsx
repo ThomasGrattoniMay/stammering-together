@@ -6,7 +6,6 @@ import { MotionConfig } from "motion/react";
 import { siteConfig } from "@/config/site";
 import { isLocale, localeInfo, locales } from "@/i18n/locales";
 import { Header } from "@/components/header";
-import { themeScript } from "@/components/theme-toggle";
 import { Footer } from "@/components/footer";
 import { fontVariables } from "../fonts";
 import "../globals.css";
@@ -27,7 +26,6 @@ export default async function LocaleLayout({ children, params }: LayoutProps<"/[
   return (
     <html lang={localeInfo[locale].tag} dir={localeInfo[locale].dir} className={fontVariables} suppressHydrationWarning>
       <body>
-        <script dangerouslySetInnerHTML={{ __html: themeScript }} />
         <NextIntlClientProvider messages={messages}>
           <MotionConfig reducedMotion="user">
             <a href="#content" className="btn btn-ink fixed start-4 top-3 z-[100] -translate-y-24 focus:translate-y-0">{t("skip")}</a>

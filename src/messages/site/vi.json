@@ -1,0 +1,501 @@
+{
+  "common": {
+    "skip": "Chuyển đến nội dung chính",
+    "englishOnly": "Phần này hiện chỉ có bằng tiếng Anh.",
+    "seeInApp": "Xem trong ứng dụng"
+  },
+  "nav": {
+    "main": "Trình đơn chính",
+    "vision": "Tầm nhìn",
+    "app": "Khám phá ứng dụng",
+    "network": "Mạng lưới toàn cầu",
+    "charities": "Dành cho tổ chức",
+    "about": "Giới thiệu",
+    "events": "Sự kiện và thư viện",
+    "faq": "Câu hỏi",
+    "contact": "Liên hệ",
+    "involved": "Tham gia",
+    "demo": "Về bản trình diễn này",
+    "cta": "Trở thành đối tác sáng lập",
+    "open": "Mở trình đơn",
+    "close": "Đóng trình đơn",
+    "language": "Ngôn ngữ"
+  },
+  "footer": {
+    "nav": "Chân trang",
+    "line": "Một nền tảng. Nhiều tổ chức. Một cộng đồng toàn cầu.",
+    "notice": "Trang web này giới thiệu một nền tảng đang được đề xuất. Đây không phải tổ chức từ thiện đã đăng ký, chưa có tổ chức nào tham gia và ứng dụng chưa hoạt động. Con người, tin nhắn, sự kiện và con số trong bản trình diễn đều là hư cấu. Các tổ chức có thật chỉ được liệt kê từ thông tin công khai."
+  },
+  "phone": {
+    "label": "Bản trình diễn ứng dụng dùng được",
+    "demo": "Trình diễn, dữ liệu mẫu",
+    "reset": "Bắt đầu lại",
+    "expand": "Mở toàn màn hình",
+    "close": "Đóng ứng dụng"
+  },
+  "hero": {
+    "label": "Sáng kiến cho cộng đồng người nói lắp trên toàn thế giới",
+    "title": "Kết nối thế giới của <a>người nói lắp.</a>",
+    "text": "Hãy hình dung một nơi mà người nói lắp có thể tìm sự hỗ trợ, gặp gỡ nhau và biết đến công việc của các tổ chức trên khắp thế giới. Chúng tôi đang xây dựng nền tảng để biến điều đó thành hiện thực.",
+    "cta": "Trở thành đối tác sáng lập",
+    "cta2": "Khám phá ứng dụng",
+    "note": "Sáng kiến độc lập đang tìm các tổ chức sáng lập.",
+    "languages": "Chọn ngôn ngữ cho ứng dụng",
+    "languagesHint": "Chạm vào một lời chào. Ứng dụng sẽ đổi ngôn ngữ."
+  },
+  "mission": {
+    "statement": "Nơi bạn sống, ngôn ngữ bạn nói và hoàn cảnh của bạn không nên quyết định việc bạn có được hỗ trợ hay tìm thấy nhau hay không.",
+    "one": "Các tổ chức và nhóm tự lực trên khắp thế giới đã và đang làm việc này rất tận tâm. Phần lớn lại khó tìm thấy từ bên ngoài.",
+    "two": "Chúng tôi muốn tập hợp công việc đó trên một nền tảng đa ngôn ngữ, để nhiều người hơn biết đến những gì đang có."
+  },
+  "challenge": {
+    "title": "Sự hỗ trợ đã có. Việc tìm thấy nó nên dễ hơn.",
+    "text": "Một nhóm ở đây, một tờ thông tin ở kia, một video từng được chia sẻ trong nhóm chat. Thông tin hữu ích nằm rải rác ở nhiều trang web, ngôn ngữ và quốc gia, và hầu hết mọi người chỉ thấy một phần nhỏ.",
+    "evidence": "Nói lắp là điều phổ biến. <link>Cơ quan y tế NHS của Anh ước tính</link> khoảng 1 trong 50 người lớn nói lắp, và khoảng 1 trong 12 trẻ nhỏ trải qua một giai đoạn nói lắp.",
+    "toggle": "So sánh",
+    "today": "Hiện nay",
+    "together": "Cùng nhau",
+    "todayNote": "Ví dụ về những nơi một người có thể phải tìm.",
+    "togetherNote": "Vẫn bảy điều ấy, mỗi điều vẫn thuộc về tổ chức đã tạo ra nó.",
+    "slips": {
+      "group": {
+        "what": "Nhóm buổi tối, thứ Ba tuần thứ hai",
+        "where": "Trên trang web của một tổ chức"
+      },
+      "leaflet": {
+        "what": "Tờ thông tin cho giáo viên",
+        "where": "Trong phòng chờ của phòng khám"
+      },
+      "post": {
+        "what": "Hội thảo về phỏng vấn xin việc",
+        "where": "Trong một bài đăng mạng xã hội"
+      },
+      "newsletter": {
+        "what": "Cuối tuần gia đình, những chỗ cuối",
+        "where": "Trong bản tin hội viên"
+      },
+      "chat": {
+        "what": "“Có ai biết nhóm nào nói tiếng Ả Rập không?”",
+        "where": "Trong một nhóm chat riêng"
+      },
+      "pdf": {
+        "what": "Cẩm nang cho cha mẹ, bằng tiếng Pháp",
+        "where": "Trong tệp PDF, trang 14"
+      },
+      "talk": {
+        "what": "Trò chuyện của sinh viên nói lắp",
+        "where": "Trên một kênh video"
+      }
+    }
+  },
+  "model": {
+    "seat": "Ai cũng giữ chỗ ngồi của mình.",
+    "table": "Chúng tôi dựng <a>chiếc bàn.</a>",
+    "text": "Bằng cách đưa các tổ chức hiện có lại gần nhau, chúng tôi có thể giúp công việc chung của họ dễ tìm hơn, dễ tiếp cận hơn và gắn kết hơn.",
+    "alt": "Một chiếc bàn tròn nhìn từ trên xuống. Quanh bàn là các tổ chức, sự kiện, tài liệu, dịch vụ, người nói lắp, gia đình và bạn đồng cảnh. Nền tảng chung là chiếc bàn ở giữa.",
+    "invite": "Có một chỗ dành cho tổ chức của bạn bên chiếc bàn này.",
+    "hint": "Chọn một chiếc ghế để xem ghế đó mang đến điều gì.",
+    "list": "Đọc dạng danh sách",
+    "previous": "Ghế trước",
+    "next": "Ghế tiếp theo",
+    "seats": {
+      "organisations": {
+        "name": "Tổ chức từ thiện và hội nhóm",
+        "short": "Tổ chức",
+        "text": "Mang đến chuyên môn, niềm tin và nhiều năm làm việc. Họ giữ nguyên tên gọi, sự độc lập, trang web và cộng đồng của mình.",
+        "reach": "Nhiều năm hiểu biết tại địa phương có thể giúp mọi người ở xa ngoài một quốc gia."
+      },
+      "events": {
+        "name": "Sự kiện",
+        "short": "Sự kiện",
+        "text": "Ban tổ chức đăng một lần, rồi hiển thị cho người nói ngôn ngữ đó, theo múi giờ của họ.",
+        "reach": "Một buổi tối ở Leeds có thể chào đón người đang lắng nghe từ Lagos."
+      },
+      "resources": {
+        "name": "Bài viết và cẩm nang",
+        "short": "Cẩm nang",
+        "text": "Vẫn nằm trên trang web của đơn vị xuất bản. Nền tảng giúp mọi người tìm thấy và đưa độc giả đến đó.",
+        "reach": "Một cẩm nang viết một lần có thể được tìm thấy bằng nhiều ngôn ngữ."
+      },
+      "services": {
+        "name": "Dịch vụ hỗ trợ",
+        "short": "Hỗ trợ",
+        "text": "Mỗi tổ chức tự quyết định cung cấp gì và có nhận yêu cầu hay không. Không điều gì được chia sẻ nếu chưa có sự đồng ý.",
+        "reach": "Người cần giúp đỡ có thể tìm được nơi hỗ trợ, dù sống ở đâu."
+      },
+      "people": {
+        "name": "Người nói lắp",
+        "short": "Mọi người",
+        "text": "Tìm điều mình muốn, bằng ngôn ngữ mình chọn, không cần tài khoản để xem.",
+        "reach": "Không ai phải tìm kiếm một mình, hay bằng thứ tiếng không phải của mình."
+      },
+      "families": {
+        "name": "Gia đình",
+        "short": "Gia đình",
+        "text": "Tìm được thông tin rõ ràng và những cha mẹ khác từng có cùng câu hỏi.",
+        "reach": "Câu hỏi của một người cha, người mẹ có thể giúp nhiều người khác."
+      },
+      "peers": {
+        "name": "Kết nối đồng cảnh",
+        "short": "Bạn bè",
+        "text": "Người có trải nghiệm để chia sẻ và người muốn lắng nghe, chỉ kết nối khi cả hai đồng ý.",
+        "reach": "Người hiểu bạn có thể đang sống ở một châu lục khác."
+      }
+    }
+  },
+  "map": {
+    "title": "Những việc tốt đang diễn ra ở <a>mọi châu lục.</a>",
+    "text": "Mục tiêu là kết nối các tổ chức qua nhiều quốc gia, ngôn ngữ và cộng đồng. Bản đồ này bắt đầu từ thông tin đã công khai, và cho thấy một mạng lưới đầy đủ hơn có thể trông ra sao.",
+    "search": "Tìm theo tên, thành phố hoặc quốc gia",
+    "count": "{count, plural, =0 {Không có tổ chức nào} other {# tổ chức}}",
+    "results": "Tổ chức",
+    "view": "Kiểu xem",
+    "back": "Tất cả tổ chức",
+    "where": "Ở đâu",
+    "country": "Quốc gia",
+    "status": "Trạng thái",
+    "type": "Loại tổ chức",
+    "meeting": "Cách gặp gỡ",
+    "google": "Mở trong Google Maps",
+    "legend": {
+      "confirmed": "Đã đồng ý tham gia bằng văn bản. Hiện chưa có.",
+      "listed": "Tổ chức có thật, hiển thị từ thông tin công khai. Không phải đối tác và không hàm ý ủng hộ.",
+      "illustrative": "Hư cấu, để cho thấy một hồ sơ đầy đủ có thể trông ra sao."
+    },
+    "more": "Mở danh bạ đầy đủ",
+    "pick": "Chọn một tổ chức để xem trên Google Maps"
+  },
+  "tour": {
+    "title": "Dạo một vòng ứng dụng",
+    "text": "Mọi thứ trên điện thoại đều hoạt động. Hãy tự khám phá, hoặc để phần hướng dẫn chỉ cho bạn sáu nơi để bắt đầu.",
+    "play": "Bắt đầu hướng dẫn",
+    "pause": "Tạm dừng",
+    "steps": {
+      "discover": {
+        "name": "Tìm tổ chức",
+        "text": "Tìm theo quốc gia, ngôn ngữ hoặc loại hỗ trợ, trong danh sách hoặc trên bản đồ."
+      },
+      "events": {
+        "name": "Khám phá sự kiện",
+        "text": "Xem giờ của ban tổ chức và giờ của bạn, chi phí và khả năng tiếp cận."
+      },
+      "library": {
+        "name": "Tìm thông tin",
+        "text": "Các bộ sưu tập cho cha mẹ, sinh viên và người đi làm, kèm liên kết đến bản gốc."
+      },
+      "community": {
+        "name": "Tham gia cộng đồng",
+        "text": "Những cuộc trò chuyện không có số người theo dõi hay điểm phổ biến."
+      },
+      "support": {
+        "name": "Yêu cầu hỗ trợ",
+        "text": "Bảy câu hỏi ngắn, lý do rõ ràng cho mỗi gợi ý và sự đồng ý của bạn trước khi chia sẻ bất cứ điều gì."
+      },
+      "languages": {
+        "name": "Kết nối qua các ngôn ngữ",
+        "text": "Đọc bài viết bằng ngôn ngữ gốc, hoặc yêu cầu bản dịch."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Một bộ lịch, do <a>nhiều bàn tay</a> cùng gìn giữ.",
+    "text": "Không còn phải xem hàng chục trang web và bản tin. Mỗi tổ chức tự thêm sự kiện của mình, và ai cũng có thể tìm thấy.",
+    "fictional": "Sự kiện mẫu của các tổ chức hư cấu.",
+    "all": "Tất cả sự kiện và lịch",
+    "libraryTitle": "Thư viện dẫn đến nguồn gốc",
+    "libraryText": "Các liên kết này là thật. Mỗi liên kết dẫn đến tổ chức đã viết bài, vì công việc của họ xứng đáng được đọc bằng chính lời của họ."
+  },
+  "communityHome": {
+    "title": "Được hiểu mà không cần giải thích",
+    "text": "Mọi người chia sẻ một ngày bình thường, hỏi han nhau và bất đồng một cách tử tế. Có người đang trị liệu, có người không. Cả hai đều có chỗ ở đây.",
+    "fictional": "Cuộc trò chuyện hư cấu, viết cho bản trình diễn này.",
+    "peerTitle": "Luôn rõ bạn đang nói chuyện với ai",
+    "peerText": "Người đồng hành chia sẻ trải nghiệm của chính họ. Họ không phải chuyên viên trị liệu, và ứng dụng không bao giờ để hai vai trò này bị nhầm lẫn.",
+    "roles": {
+      "member": "Bất kỳ ai tham gia",
+      "peer": "Chia sẻ trải nghiệm của mình",
+      "mentor": "Đã hoàn thành khóa đào tạo tại một tổ chức",
+      "charity": "Phát ngôn cho một tổ chức",
+      "professional": "Có chuyên môn phù hợp"
+    }
+  },
+  "supportHome": {
+    "title": "Từ tìm kiếm đến được hỗ trợ",
+    "text": "Vài câu hỏi thong thả dẫn đến những tổ chức phù hợp, kèm lý do của từng gợi ý. Bạn chọn một, hoặc không chọn nơi nào.",
+    "cta": "Thử lộ trình hỗ trợ",
+    "choose": "Bạn quyết định chia sẻ điều gì",
+    "receipt": "Tổ chức sẽ thấy",
+    "nothing": "Không có gì cả",
+    "withdraw": "Trong dịch vụ thật, bạn có thể rút lại bất cứ lúc nào.",
+    "share": {
+      "need": {
+        "label": "Điều sẽ giúp ích",
+        "value": "Tham gia một nhóm"
+      },
+      "language": {
+        "label": "Ngôn ngữ",
+        "value": "Tiếng Bồ Đào Nha"
+      },
+      "region": {
+        "label": "Khu vực ước chừng",
+        "value": "Nam Mỹ"
+      },
+      "age": {
+        "label": "Nhóm tuổi",
+        "value": "Người lớn"
+      },
+      "contact": {
+        "label": "Cách trả lời",
+        "value": "Qua tin nhắn"
+      },
+      "name": {
+        "label": "Tên",
+        "value": "Tên mẫu"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Không phải dịch sau. Đa ngôn ngữ ngay từ đầu.",
+    "text": "Chọn một ngôn ngữ và đọc cùng một lời hứa. Trang web và ứng dụng đều hoạt động bằng hai mươi mốt ngôn ngữ, và có thể thêm nữa.",
+    "choose": "Hiển thị bằng ngôn ngữ này",
+    "note": "Các bản dịch này là bản nháp và cần người nói từng ngôn ngữ xem lại. Thông tin về lâm sàng, sự đồng ý và an toàn sẽ luôn được con người kiểm tra trước khi công bố."
+  },
+  "benefits": {
+    "title": "Công việc của bạn. Lan tỏa rộng hơn. Một <a>cộng đồng toàn cầu</a> vững mạnh hơn.",
+    "text": "Các tổ chức về nói lắp trên khắp thế giới đã mang lại sự hỗ trợ, tài liệu và cơ hội vô giá. Chúng tôi mong tập hợp công việc đó trên một nền tảng dễ tiếp cận, để nhiều người hơn biết đến sự hỗ trợ đang có.",
+    "gainTitle": "Việc tham gia có thể mang lại",
+    "gain": {
+      "visible": {
+        "name": "Dễ được tìm thấy",
+        "text": "Người tìm bằng ngôn ngữ của bạn, hoặc ở gần bạn, có thể tìm thấy bạn mà không cần biết tên."
+      },
+      "events": {
+        "name": "Lấp đầy chỗ ngồi",
+        "text": "Sự kiện chỉ cần thêm một lần và xuất hiện trong lịch chung, với người theo dõi và trong tìm kiếm."
+      },
+      "reach": {
+        "name": "Được đọc nhiều hơn",
+        "text": "Cẩm nang vẫn ở trên trang web của bạn và đến với độc giả mà bản tin không tới được."
+      },
+      "enquiries": {
+        "name": "Yêu cầu được chuẩn bị tốt hơn",
+        "text": "Mọi người đến khi đã biết bạn cung cấp gì, và đã chọn chia sẻ câu hỏi của mình."
+      },
+      "learn": {
+        "name": "Làm việc cùng nhau",
+        "text": "Gặp các tổ chức có cùng trăn trở, và cùng lên kế hoạch cho chiến dịch hoặc sự kiện."
+      }
+    },
+    "notTitle": "Điều này không có nghĩa là",
+    "not": {
+      "independence": "Từ bỏ sự độc lập hay bản sắc",
+      "website": "Thay thế trang web của bạn",
+      "ownership": "Mất quyền sở hữu tài liệu",
+      "services": "Trao quyền kiểm soát dịch vụ của bạn",
+      "data": "Tự động chia sẻ thông tin bảo mật",
+      "money": "Nhận nghĩa vụ tài chính"
+    },
+    "honest": "Chúng tôi không thể hứa sẽ có thêm người, kinh phí hay một số lượng yêu cầu nào, và sẽ không giả vờ là có thể."
+  },
+  "dashboard": {
+    "title": "Tổ chức của bạn, trong tay bạn",
+    "text": "Bản trình diễn dùng được về những gì một tổ chức tham gia có thể quản lý. Tạo một sự kiện và nó sẽ hiện trên điện thoại ở trang này.",
+    "englishOnly": "Bản trình diễn này hiện chỉ có bằng tiếng Anh.",
+    "cta": "Dùng thử bảng điều khiển"
+  },
+  "invitation": {
+    "title": "Hãy cùng định hình tương lai của việc hỗ trợ người nói lắp trên toàn cầu.",
+    "text": "Chưa có đối tác sáng lập nào được xác nhận. Đó chính là ý nghĩa của lời mời này: định hình nền tảng cùng những tổ chức hiểu cộng đồng nhất.",
+    "cta": "Bày tỏ sự quan tâm",
+    "cta2": "Ý nghĩa đối với các tổ chức",
+    "can": {
+      "feedback": "Góp ý cho đề xuất",
+      "needs": "Cho chúng tôi biết những nhu cầu chưa được đáp ứng",
+      "safety": "Tư vấn về khả năng tiếp cận và an toàn",
+      "tools": "Giúp định hình các công cụ mà tổ chức sẽ dùng",
+      "pilot": "Tham gia thử nghiệm sau này nếu cả hai bên đồng ý"
+    },
+    "none": "Cùng tìm hiểu không tạo ra bất kỳ ràng buộc nào."
+  },
+  "founder": {
+    "title": "Bắt đầu từ một câu hỏi đơn giản",
+    "role": "Người sáng lập",
+    "photo": "Ảnh sẽ có sau",
+    "more": "Thêm về người sáng lập"
+  },
+  "faq": {
+    "title": "Những câu hỏi chính đáng",
+    "text": "Điều gì chưa được quyết định, chúng tôi sẽ nói rõ.",
+    "open": "Chưa quyết định",
+    "all": "Đọc tất cả câu hỏi"
+  },
+  "form": {
+    "title": "Bắt đầu cuộc trò chuyện",
+    "text": "Hãy cho chúng tôi biết bạn là ai và quan tâm điều gì. Chỉ mất khoảng hai phút và không ràng buộc gì.",
+    "after": {
+      "one": "Chúng tôi đọc những gì bạn gửi và trả lời riêng từng người.",
+      "two": "Chúng ta trao đổi, bằng văn bản hoặc cuộc gọi, tùy cách bạn thấy thoải mái.",
+      "three": "Bạn quyết định có nên tiếp tục hay không."
+    },
+    "or": "Hoặc viết đến",
+    "demoNotice": "Biểu mẫu này là bản trình diễn. Không điều gì bạn nhập được gửi đi hay lưu lại.",
+    "organisation": "Tổ chức",
+    "country": "Quốc gia",
+    "website": "Trang web",
+    "contactName": "Tên của bạn",
+    "role": "Vai trò của bạn",
+    "email": "Địa chỉ email",
+    "language": "Ngôn ngữ mong muốn",
+    "interests": "Bạn muốn trao đổi về điều gì?",
+    "interest": {
+      "listing": "Liệt kê tổ chức của chúng tôi",
+      "events": "Quảng bá sự kiện",
+      "resources": "Chia sẻ tài liệu",
+      "enquiries": "Nhận yêu cầu hỗ trợ",
+      "community": "Hợp tác với cộng đồng",
+      "pilot": "Tham gia thử nghiệm",
+      "feedback": "Góp ý",
+      "international": "Quan hệ đối tác quốc tế"
+    },
+    "message": "Điều bạn muốn bổ sung",
+    "optional": "Không bắt buộc",
+    "consent": "Tôi đồng ý để thông tin này được dùng để trả lời lời bày tỏ quan tâm này.",
+    "privacyDemo": "Trong bản trình diễn, thông tin chỉ nằm trong thẻ trình duyệt này và biến mất khi bạn đóng thẻ.",
+    "privacyLive": "Thông tin của bạn chỉ dùng để trả lời bạn. Chúng tôi không chuyển cho ai, và bạn có thể yêu cầu xóa.",
+    "submit": "Gửi",
+    "submitDemo": "Hoàn tất bản trình diễn",
+    "error": {
+      "organisation": "Nhập tên tổ chức của bạn.",
+      "country": "Nhập một quốc gia.",
+      "website": "Nhập địa chỉ web như example.org, hoặc để trống.",
+      "contactName": "Nhập tên của bạn.",
+      "role": "Nhập vai trò của bạn.",
+      "email": "Nhập địa chỉ email như name@example.org.",
+      "interests": "Chọn ít nhất một mục.",
+      "consent": "Đánh dấu vào ô để chúng tôi có thể trả lời."
+    },
+    "demoTitle": "Chưa có gì được gửi",
+    "demoText": "Biểu mẫu hoạt động nhưng chưa nối với hộp thư nào. Bạn có thể lưu một bản sao nội dung đã viết.",
+    "sentTitle": "Cảm ơn bạn. Tin nhắn đã được gửi.",
+    "sentText": "Chúng tôi sẽ trả lời đến địa chỉ email bạn đã cung cấp.",
+    "failedTitle": "Tin nhắn chưa được gửi",
+    "failedText": "Đã có trục trặc trên đường đi. Hãy lưu một bản sao bên dưới và thử lại.",
+    "download": "Tải xuống bản sao",
+    "byEmail": "Gửi qua email",
+    "again": "Quay lại biểu mẫu",
+    "subject": "Bày tỏ sự quan tâm"
+  },
+  "eventsPage": {
+    "title": "Sự kiện và thư viện",
+    "text": "Tất cả ở một nơi, dù ai tổ chức. Giờ được hiển thị theo múi giờ của bạn.",
+    "type": "Loại sự kiện",
+    "near": "Quốc gia",
+    "date": "Khi nào",
+    "week": "7 ngày tới",
+    "fortnight": "14 ngày tới",
+    "month": "30 ngày tới",
+    "fictional": "Mọi sự kiện ở đây đều là ví dụ hư cấu của các tổ chức hư cấu.",
+    "count": "{count, plural, =0 {Không có sự kiện nào} other {# sự kiện}}",
+    "previous": "Tháng trước",
+    "next": "Tháng sau",
+    "close": "Đóng",
+    "libraryTitle": "Thư viện",
+    "libraryText": "Các bài có liên kết dẫn đến bản gốc trên trang web của đơn vị xuất bản. Các mẫu được đánh dấu.",
+    "collections": "Bộ sưu tập"
+  },
+  "vision": {
+    "title": "Một thế giới mà không người nói lắp nào phải cô đơn.",
+    "text": "Sứ mệnh của chúng tôi là gắn kết cộng đồng người nói lắp toàn cầu qua một nền tảng đa ngôn ngữ giúp thông tin, sự kiện, kết nối và hỗ trợ dễ đến với mọi người hơn, dù họ sống ở đâu.",
+    "principlesTitle": "Nguyên tắc của chúng tôi",
+    "principles": {
+      "collaboration": {
+        "name": "Hợp tác thay vì cạnh tranh",
+        "text": "Chúng tôi đưa các tổ chức hiện có lại gần nhau và ghi nhận công việc của họ."
+      },
+      "connection": {
+        "name": "Kết nối, không thay thế",
+        "text": "Các tổ chức giữ bản sắc, dịch vụ và các mối quan hệ của mình."
+      },
+      "borders": {
+        "name": "Không biên giới",
+        "text": "Một nhóm trực tuyến ở châu lục khác có thể lại là nhóm phù hợp."
+      },
+      "respect": {
+        "name": "Mọi trải nghiệm đều đáng quý",
+        "text": "Không có một cách nói lắp duy nhất, hay một cách cảm nhận duy nhất về nó. Ở đây không ai cần phải được sửa chữa."
+      },
+      "languages": {
+        "name": "Mọi ngôn ngữ đều đáng quý",
+        "text": "Ngôn ngữ và văn hóa địa phương đi trước, và bản dịch là cây cầu."
+      },
+      "judgement": {
+        "name": "Hỗ trợ không phán xét",
+        "text": "Mọi người tự chọn điều mình muốn, kể cả khi không muốn gì."
+      }
+    },
+    "dayTitle": "Một ngày trong cộng đồng",
+    "dayText": "Năm tình huống hư cấu. Đây không phải lời chứng thực, và những người này không có thật."
+  },
+  "appPage": {
+    "safeTitle": "An toàn là trên hết",
+    "safeText": "Một cộng đồng hoạt động thật có thể gồm nhiều lứa tuổi. Đây là yêu cầu cho một dịch vụ tương lai. Chúng chưa được xây dựng hay phê duyệt.",
+    "safeLink": "Đâu là thật, đâu là mẫu",
+    "safe": {
+      "age": "Trải nghiệm phù hợp lứa tuổi, với cách xác minh tuổi thích hợp",
+      "moderation": "Người điều hành được đào tạo, cùng nút báo cáo và chặn trong mọi cuộc trò chuyện",
+      "messaging": "Chỉ nhắn tin khi có sự đồng ý, và không bao giờ giữa người lớn và trẻ em",
+      "location": "Không bao giờ hiển thị vị trí chính xác",
+      "peers": "Đào tạo và giám sát cho mọi người đồng hành",
+      "escalation": "Các bước rõ ràng để nêu lo ngại về an toàn và nhận trợ giúp khẩn cấp"
+    }
+  },
+  "networkPage": {
+    "correct": "Nếu bạn đại diện cho một tổ chức được hiển thị ở đây và muốn sửa hoặc gỡ điều gì, hãy liên hệ với chúng tôi."
+  },
+  "charitiesPage": {
+    "phoneTitle": "Và đây là điều mọi người sẽ thấy",
+    "phoneText": "Điện thoại và bảng điều khiển dùng chung dữ liệu mẫu. Hãy đăng một sự kiện ở trên, rồi tìm nó trong mục Sự kiện ở đây."
+  },
+  "contactPage": {
+    "title": "Liên hệ",
+    "text": "Đây là một sáng kiến nhỏ và độc lập. Người sáng lập đọc các tin nhắn.",
+    "charity": "Bạn làm việc cho một tổ chức",
+    "charityText": "Biểu mẫu quan tâm là nơi tốt nhất để bắt đầu.",
+    "charityCta": "Bày tỏ sự quan tâm",
+    "write": "Bạn muốn viết hơn",
+    "noEmail": "Một địa chỉ email sẽ sớm được đăng ở đây.",
+    "support": "Bạn đang tìm sự hỗ trợ",
+    "supportText": "Nền tảng chưa hoạt động nên chúng tôi chưa thể tự mình hỗ trợ. Danh bạ liệt kê những tổ chức có thể giúp.",
+    "supportCta": "Xem danh bạ",
+    "urgent": "Việc khẩn cấp",
+    "urgentText": "Trang web này không phải dịch vụ khẩn cấp. Trong tình huống khẩn cấp, hãy gọi số khẩn cấp tại nơi bạn ở."
+  },
+  "photos": {
+    "note": "Ảnh minh họa",
+    "laugh": "Hai người ngồi trên sàn cùng cười, phía sau có người thứ ba đang đọc",
+    "dawn": "Bốn người bạn khoác vai nhau ngắm mặt trời mọc",
+    "hands": "Hai người ngồi gần nhau trò chuyện, tay đan vào nhau",
+    "friends": "Ba người bạn ngồi cười trên bức tường đá, phía sau là rừng mờ sương"
+  },
+  "directory": {
+    "title": "Tìm hỗ trợ, <a>theo từng quốc gia.</a>",
+    "text": "Chọn một quốc gia để xem các tổ chức ở đó và cách liên hệ.",
+    "search": "Tìm quốc gia hoặc tổ chức",
+    "all": "Tất cả quốc gia",
+    "profile": "Xem hồ sơ",
+    "contact": "Liên hệ",
+    "email": "Email",
+    "phone": "Điện thoại",
+    "helpline": "Đường dây trợ giúp",
+    "address": "Địa chỉ",
+    "form": "Biểu mẫu liên hệ",
+    "openForm": "Mở biểu mẫu",
+    "about": "Tóm tắt",
+    "noContact": "Chưa có thông tin liên hệ nào mà chúng tôi xác nhận được từ chính tổ chức.",
+    "checked": "Thông tin công khai, kiểm tra vào tháng 1 năm 2027.",
+    "more": "Thêm tại {place}",
+    "none": "Không có kết quả phù hợp.",
+    "correctLink": "Yêu cầu chỉnh sửa",
+    "map": "Xem trên bản đồ"
+  }
+}

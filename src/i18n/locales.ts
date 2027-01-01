@@ -1,4 +1,4 @@
-export const locales = ["en", "fr", "es", "pt", "de", "it", "nl", "pl", "tr", "ar", "ur", "hi", "bn", "zh", "ja"] as const;
+export const locales = ["en", "fr", "es", "pt", "de", "it", "nl", "sv", "pl", "tr", "sw", "ha", "ar", "ur", "hi", "bn", "id", "vi", "zh", "ja", "ko"] as const;
 export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "en";
 
@@ -23,6 +23,12 @@ export const localeInfo: Record<Locale, LocaleInfo> = {
   tr: { native: "Türkçe", english: "Turkish", dir: "ltr", tag: "tr" },
   ur: { native: "اردو", english: "Urdu", dir: "rtl", tag: "ur" },
   bn: { native: "বাংলা", english: "Bengali", dir: "ltr", tag: "bn" },
+  sv: { native: "Svenska", english: "Swedish", dir: "ltr", tag: "sv" },
+  sw: { native: "Kiswahili", english: "Swahili", dir: "ltr", tag: "sw" },
+  ha: { native: "Hausa", english: "Hausa", dir: "ltr", tag: "ha" },
+  id: { native: "Bahasa Indonesia", english: "Indonesian", dir: "ltr", tag: "id" },
+  vi: { native: "Tiếng Việt", english: "Vietnamese", dir: "ltr", tag: "vi" },
+  ko: { native: "한국어", english: "Korean", dir: "ltr", tag: "ko" },
   hi: { native: "हिन्दी", english: "Hindi", dir: "ltr", tag: "hi" },
   ar: { native: "العربية", english: "Arabic", dir: "rtl", tag: "ar" },
   zh: { native: "简体中文", english: "Simplified Chinese", dir: "ltr", tag: "zh-Hans" },

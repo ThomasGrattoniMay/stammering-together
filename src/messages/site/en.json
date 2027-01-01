@@ -19,8 +19,7 @@
     "cta": "Become a founding partner",
     "open": "Open menu",
     "close": "Close menu",
-    "language": "Language",
-    "theme": "Light or dark"
+    "language": "Language"
   },
   "footer": {
     "nav": "Footer",
@@ -90,45 +89,57 @@
     }
   },
   "model": {
-    "title": "Everyone keeps their own seat. We build <a>the table.</a>",
+    "seat": "Everyone keeps their own seat.",
+    "table": "We build <a>the table.</a>",
     "text": "By bringing existing organisations together, we can make their collective work easier to discover, more accessible and more connected.",
-    "centre": "One shared place to be found",
     "alt": "A round table seen from above. Around it sit organisations, events, resources, services, people who stammer, families and peers. The shared platform is the table in the middle.",
+    "invite": "There is a place for your organisation at this table.",
+    "hint": "Choose a seat to see what it brings.",
+    "list": "Read as a list",
+    "previous": "Previous seat",
+    "next": "Next seat",
     "seats": {
       "organisations": {
         "name": "Charities and organisations",
         "short": "Charities",
-        "text": "Bring expertise, trust and years of work. They keep their name, independence, website and community."
+        "text": "Bring expertise, trust and years of work. They keep their name, independence, website and community.",
+        "reach": "Years of local knowledge could help people far beyond one country."
       },
       "events": {
         "name": "Events",
         "short": "Events",
-        "text": "Listed once by the organiser, then shown to people who speak that language, in their own time zone."
+        "text": "Listed once by the organiser, then shown to people who speak that language, in their own time zone.",
+        "reach": "An evening in Leeds could welcome someone listening from Lagos."
       },
       "resources": {
         "name": "Articles and guides",
         "short": "Guides",
-        "text": "Stay on the publisher’s own website. The platform helps people find them and sends readers there."
+        "text": "Stay on the publisher’s own website. The platform helps people find them and sends readers there.",
+        "reach": "A guide written once could be found in many languages."
       },
       "services": {
         "name": "Support services",
         "short": "Support",
-        "text": "Each organisation decides what it offers and whether it takes enquiries. Nothing is shared without consent."
+        "text": "Each organisation decides what it offers and whether it takes enquiries. Nothing is shared without consent.",
+        "reach": "Someone who needs help could find who offers it, wherever they live."
       },
       "people": {
         "name": "People who stammer",
         "short": "People",
-        "text": "Look for what they want, in the language they prefer, without needing an account to browse."
+        "text": "Look for what they want, in the language they prefer, without needing an account to browse.",
+        "reach": "No one has to search alone, or in a language that is not their own."
       },
       "families": {
         "name": "Families",
         "short": "Families",
-        "text": "Find clear information and other parents who have asked the same questions."
+        "text": "Find clear information and other parents who have asked the same questions.",
+        "reach": "One parent’s question could help many others."
       },
       "peers": {
         "name": "Peer connections",
         "short": "Peers",
-        "text": "People with experience to share, and people who would like to hear it, connected only when both agree."
+        "text": "People with experience to share, and people who would like to hear it, connected only when both agree.",
+        "reach": "Someone who understands may live on another continent."
       }
     }
   },
@@ -245,7 +256,7 @@
   },
   "languagesHome": {
     "title": "Not translated afterwards. Multilingual from the start.",
-    "text": "Choose a language and read the same promise. The website and the app both work in fifteen languages, and more can be added.",
+    "text": "Choose a language and read the same promise. The website and the app both work in twenty-one languages, and more can be added.",
     "choose": "Show in",
     "note": "These translations are drafts that need review by people who speak each language. Clinical, consent and safeguarding information would always be reviewed by a person before publication."
   },
@@ -403,7 +414,7 @@
     },
     "app": {
       "title": "Explore the app",
-      "description": "Try the interactive demonstration: find charities, events, information, community and support in fifteen languages."
+      "description": "Try the interactive demonstration: find charities, events, information, community and support in twenty-one languages."
     },
     "network": {
       "title": "Global network",
@@ -510,7 +521,7 @@
     "text": "We would rather be clear than impressive.",
     "works": {
       "title": "Works today",
-      "one": "The website, in fifteen languages, including right-to-left Arabic and Urdu. The translations are drafts.",
+      "one": "The website, in twenty-one languages, including right-to-left Arabic and Urdu. The translations are drafts.",
       "two": "The map and directory, with real organisations listed from public information.",
       "three": "Search, filters, calendar downloads and links to original resources.",
       "four": "Every control in the phone and the dashboard, using data in your browser."
@@ -545,7 +556,6 @@
     "note": "Illustrative photograph",
     "laugh": "Two people sitting on a floor, laughing together while a third reads behind them",
     "dawn": "Four friends with their arms round each other, watching the sunrise",
-    "table": "Hands sharing a meal at a table with the word welcome written in several languages",
     "hands": "Two people sitting close in conversation, hands folded",
     "friends": "Three friends on a stone wall, laughing, with a misty forest behind them"
   },

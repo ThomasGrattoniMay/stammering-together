@@ -18,6 +18,17 @@ export function Mark({ className, table = "var(--straw)" }: { className?: string
   );
 }
 
+/** The same mark with the chairs of the table section. The last seat, in gold, slides in to complete it. */
+export function OpenSeatMark({ className }: { className?: string }) {
+  return (
+    <svg viewBox="-54 -54 108 108" className={className} aria-hidden>
+      <circle r="21" fill="#b98d3e" />
+      {[-90, -45, 0, 45, 135, 180, 225].map((at) => <path key={at} d={arc(38, at - 11, at + 11)} fill="none" stroke="currentColor" strokeWidth="10.5" strokeLinecap="round" />)}
+      <path className="mark-seat" d={arc(38, 79, 101)} fill="none" stroke="#b98d3e" strokeWidth="10.5" strokeLinecap="round" />
+    </svg>
+  );
+}
+
 export function Wordmark({ className }: { className?: string }) {
   return (
     <span lang="en" dir="ltr" className={`flex items-center gap-2.5 text-[1.2rem] leading-none tracking-[-0.035em] whitespace-nowrap ${className ?? ""}`}>

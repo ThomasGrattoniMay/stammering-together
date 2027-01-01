@@ -90,7 +90,7 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
                   {current.status !== "illustrative" && !current.unnamed && <Link className="link inline-flex min-h-10 items-center gap-1.5 font-semibold" href={`/network/${current.id}`}>{d("profile")}<ArrowRight className="size-3.5 rtl:-scale-x-100" aria-hidden /></Link>}
                   {current.website && <a className="link inline-flex min-h-10 items-center gap-1.5" href={current.website} target="_blank" rel="noreferrer">{a("org.website")}<ExternalLink className="size-3.5" aria-hidden /></a>}
                   {current.source && <a className="link inline-flex min-h-10 items-center gap-1.5" href={current.source.url} target="_blank" rel="noreferrer">{a("org.source")}<ExternalLink className="size-3.5" aria-hidden /></a>}
-                  {current.status !== "illustrative" && current.city && <a className="link inline-flex min-h-10 items-center gap-1.5" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${current.name}, ${current.city}`)}`} target="_blank" rel="noreferrer">{t("google")}<MapPin className="size-3.5" aria-hidden /></a>}
+                  {current.status !== "illustrative" && current.city && <a className="link inline-flex min-h-10 items-center gap-1.5" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(current.pin ?? `${current.name}, ${current.city}`)}`} target="_blank" rel="noreferrer">{t("google")}<MapPin className="size-3.5" aria-hidden /></a>}
                 </div>
               </article>
             ) : (

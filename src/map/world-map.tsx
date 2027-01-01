@@ -2,7 +2,6 @@
 import "maplibre-gl/dist/maplibre-gl.css";
 import { useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
 import Supercluster from "supercluster";
-import { useLightTheme } from "@/components/theme-toggle";
 import { Globe2, Minus, Plus } from "lucide-react";
 import type { Organisation } from "@/data/types";
 import { countryByCode, countryByNumeric } from "@/data/countries";
@@ -34,8 +33,7 @@ export function WorldMap({ organisations, selectedId, selectedCountry, onSelect,
   const [attempt, setAttempt] = useState(0);
   const [view, setView] = useState(0);
   /* The phone is always light. */
-  const light = useLightTheme();
-  const dark = !light && !compact;
+  const dark = !compact;
 
   const changed = useEffectEvent(() => setView((v) => v + 1));
   const country = useEffectEvent((numeric: string) => { const c = countryByNumeric.get(numeric); if (c && listed.includes(numeric)) onSelectCountry(c.code); });

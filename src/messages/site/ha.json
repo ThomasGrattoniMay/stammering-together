@@ -1,0 +1,501 @@
+{
+  "common": {
+    "skip": "Je zuwa babban bayani",
+    "englishOnly": "A yanzu wannan ɓangaren yana cikin Turanci kawai.",
+    "seeInApp": "Duba a cikin manhaja"
+  },
+  "nav": {
+    "main": "Babban jeri",
+    "vision": "Hangen nesanmu",
+    "app": "Duba manhajar",
+    "network": "Hanyar sadarwa ta duniya",
+    "charities": "Domin ƙungiyoyi",
+    "about": "Game da mu",
+    "events": "Taruka da ɗakin karatu",
+    "faq": "Tambayoyi",
+    "contact": "Tuntuɓa",
+    "involved": "Shiga ciki",
+    "demo": "Game da wannan gwaji",
+    "cta": "Zama abokin kafa",
+    "open": "Buɗe jeri",
+    "close": "Rufe jeri",
+    "language": "Harshe"
+  },
+  "footer": {
+    "nav": "Ƙasan shafi",
+    "line": "Dandali ɗaya. Ƙungiyoyi da yawa. Al’ummar duniya ɗaya.",
+    "notice": "Wannan shafin yana gabatar da dandalin da ake shawarar kafawa. Ba ƙungiyar agaji mai rajista ba ce, babu ƙungiyar da ta shiga tukuna, kuma manhajar ba ta fara aiki ba. Mutane, saƙonni, taruka da alƙaluman da ke cikin gwajin ƙagaggu ne. An jera ƙungiyoyi na gaske ne bisa bayanan da jama’a ke iya gani kawai."
+  },
+  "phone": {
+    "label": "Gwajin manhaja mai aiki",
+    "demo": "Gwaji, bayanan misali",
+    "reset": "Sake farawa",
+    "expand": "Buɗe cikakken allo",
+    "close": "Rufe manhaja"
+  },
+  "hero": {
+    "label": "Shiri domin al’ummar masu in’ina ta duniya",
+    "title": "Haɗa duniyar <a>in’ina.</a>",
+    "text": "Ka yi tunanin wuri ɗaya inda masu in’ina za su iya samun tallafi, su haɗu da juna, su kuma san ayyukan ƙungiyoyi a faɗin duniya. Muna gina dandalin da zai sa hakan ya yiwu.",
+    "cta": "Zama abokin kafa",
+    "cta2": "Duba manhajar",
+    "note": "Shiri ne mai zaman kansa da ke neman ƙungiyoyin kafa.",
+    "languages": "Zaɓi harshen manhaja",
+    "languagesHint": "Taɓa gaisuwa. Manhajar za ta sauya harshe."
+  },
+  "mission": {
+    "statement": "Inda kake zaune, harshen da kake magana da shi da halin da kake ciki bai kamata su yanke ko za ka iya samun tallafi ko samun juna ba.",
+    "one": "Ƙungiyoyi da rukunonin taimakon kai a faɗin duniya suna yin wannan aiki cikin kulawa. Yawancinsa yana da wuyar samu daga waje.",
+    "two": "Muna so mu tattara wannan aikin a dandali ɗaya mai harsuna da yawa, domin ƙarin mutane su gano abin da ake da shi."
+  },
+  "challenge": {
+    "title": "Akwai tallafi. Ya kamata samunsa ya fi sauƙi.",
+    "text": "Rukuni a nan, takarda a can, bidiyo da aka taɓa turawa a hira. Bayanai masu amfani sun warwatse a shafuka, harsuna da ƙasashe da yawa, kuma yawancin mutane kaɗan kawai suke gani.",
+    "evidence": "In’ina abu ne da ya zama ruwan dare. <link>NHS ta Birtaniya ta ƙiyasta</link> cewa kusan mutum 1 cikin manya 50 yana in’ina, kuma kusan yaro 1 cikin ƙananan yara 12 yakan shiga lokacin in’ina.",
+    "toggle": "Kwatanta",
+    "today": "Yau",
+    "together": "Tare",
+    "todayNote": "Misali na wuraren da mutum ɗaya zai iya buƙatar dubawa.",
+    "togetherNote": "Abubuwa bakwai ɗin dai, kowanne har yanzu na ƙungiyar da ta yi shi ne.",
+    "slips": {
+      "group": {
+        "what": "Rukunin yamma, Talata ta biyu",
+        "where": "A shafin wata ƙungiya"
+      },
+      "leaflet": {
+        "what": "Takarda domin malamai",
+        "where": "A ɗakin jira na asibiti"
+      },
+      "post": {
+        "what": "Bitar hirar neman aiki",
+        "where": "A wani saƙon kafar sada zumunta"
+      },
+      "newsletter": {
+        "what": "Ƙarshen mako na iyali, kujerun ƙarshe",
+        "where": "A wasiƙar labarai ta mambobi"
+      },
+      "chat": {
+        "what": "“Akwai wanda ya san rukunin Larabci?”",
+        "where": "A hirar rukuni ta sirri"
+      },
+      "pdf": {
+        "what": "Jagora domin iyaye, da Faransanci",
+        "where": "A cikin PDF, shafi na 14"
+      },
+      "talk": {
+        "what": "Hirar ɗalibai masu in’ina",
+        "where": "A tashar bidiyo"
+      }
+    }
+  },
+  "model": {
+    "seat": "Kowa yana riƙe da kujerarsa.",
+    "table": "Mu muke gina <a>teburin.</a>",
+    "text": "Ta hanyar haɗa ƙungiyoyin da ake da su, za mu iya sa aikinsu na tare ya fi sauƙin ganowa, ya fi sauƙin isa gare shi, kuma ya fi haɗuwa.",
+    "alt": "Teburi mai zagaye da ake gani daga sama. A kewaye da shi akwai ƙungiyoyi, taruka, kayan karatu, ayyuka, masu in’ina, iyalai da takwarori. Dandalin na kowa shi ne teburin da ke tsakiya.",
+    "invite": "Akwai wuri domin ƙungiyarku a wannan teburi.",
+    "hint": "Zaɓi kujera ka ga abin da take kawowa.",
+    "list": "Karanta a matsayin jeri",
+    "previous": "Kujerar baya",
+    "next": "Kujera ta gaba",
+    "seats": {
+      "organisations": {
+        "name": "Ƙungiyoyin agaji da sauran ƙungiyoyi",
+        "short": "Ƙungiyoyi",
+        "text": "Suna kawo ƙwarewa, amana da shekarun aiki. Suna riƙe sunansu, ’yancinsu, shafinsu da al’ummarsu.",
+        "reach": "Shekarun ilimin gida za su iya taimaka wa mutane nesa da ƙasa ɗaya."
+      },
+      "events": {
+        "name": "Taruka",
+        "short": "Taruka",
+        "text": "Mai shiryawa yana saka su sau ɗaya, sannan a nuna su ga masu jin harshen, da lokacin inda suke.",
+        "reach": "Taron yamma a Leeds zai iya maraba da wanda yake sauraro daga Lagos."
+      },
+      "resources": {
+        "name": "Maƙaloli da jagorori",
+        "short": "Jagorori",
+        "text": "Suna nan a shafin mai wallafawa. Dandalin yana taimaka wa mutane su same su, ya kuma kai masu karatu can.",
+        "reach": "Jagorar da aka rubuta sau ɗaya za a iya samunta a harsuna da yawa."
+      },
+      "services": {
+        "name": "Ayyukan tallafi",
+        "short": "Tallafi",
+        "text": "Kowace ƙungiya tana yanke abin da take bayarwa da ko tana karɓar tambayoyi. Ba a raba komai ba tare da yarda ba.",
+        "reach": "Mai buƙatar taimako zai iya samun mai bayarwa, duk inda yake zaune."
+      },
+      "people": {
+        "name": "Masu in’ina",
+        "short": "Mutane",
+        "text": "Suna neman abin da suke so, da harshen da suka fi so, ba tare da buƙatar asusu domin dubawa ba.",
+        "reach": "Babu wanda dole ya nema shi kaɗai, ko da harshen da ba nasa ba."
+      },
+      "families": {
+        "name": "Iyalai",
+        "short": "Iyalai",
+        "text": "Suna samun bayani a fili da wasu iyaye da suka yi irin tambayoyin.",
+        "reach": "Tambayar uba ko uwa ɗaya za ta iya taimaka wa wasu da yawa."
+      },
+      "peers": {
+        "name": "Haɗin takwarori",
+        "short": "Takwarori",
+        "text": "Masu labarin da za su bayar da masu son jin sa, ana haɗa su ne kawai idan dukansu sun yarda.",
+        "reach": "Wanda ya fahimce ka yana iya zama a wata nahiya."
+      }
+    }
+  },
+  "map": {
+    "title": "Ana aikin kirki a <a>kowace nahiya.</a>",
+    "text": "Burin shi ne a haɗa ƙungiyoyi a tsakanin ƙasashe, harsuna da al’ummomi. Wannan taswira ta fara da abin da ya riga ya fito fili, kuma tana nuna yadda cikakkiyar hanyar sadarwa za ta iya kasancewa.",
+    "search": "Nema da suna, birni ko ƙasa",
+    "count": "{count, plural, =0 {Babu ƙungiya} one {Ƙungiya #} other {Ƙungiyoyi #}}",
+    "results": "Ƙungiyoyi",
+    "view": "Yanayin kallo",
+    "back": "Duk ƙungiyoyi",
+    "where": "A ina",
+    "country": "Ƙasa",
+    "status": "Matsayi",
+    "type": "Nau’in ƙungiya",
+    "meeting": "Yadda ake haɗuwa",
+    "google": "Buɗe a Google Maps",
+    "legend": {
+      "confirmed": "Ta yarda a rubuce cewa za ta shiga. Babu tukuna.",
+      "listed": "Ƙungiya ta gaske, ana nuna ta daga bayanan jama’a. Ba abokiyar hulɗa ba ce, kuma ba ya nufin tana goyon baya.",
+      "illustrative": "Ƙagaggiya, domin nuna yadda cikakken bayani zai iya kasancewa."
+    },
+    "more": "Buɗe cikakken kundin",
+    "pick": "Zaɓi ƙungiya domin ganin ta a Google Maps"
+  },
+  "tour": {
+    "title": "Zagaya cikin manhajar",
+    "text": "Komai na wayar yana aiki. Ka duba da kanka, ko ka bar yawon ya nuna maka wurare shida na farawa.",
+    "play": "Fara yawo",
+    "pause": "Dakata",
+    "steps": {
+      "discover": {
+        "name": "Nemo ƙungiyoyi",
+        "text": "Nema ta ƙasa, harshe ko irin tallafi, a jeri ko a taswira."
+      },
+      "events": {
+        "name": "Duba taruka",
+        "text": "Ga lokacin mai shiryawa da naka, kuɗi da sauƙin shiga."
+      },
+      "library": {
+        "name": "Nemo bayani",
+        "text": "Tarin kayan karatu domin iyaye, ɗalibai da ma’aikata, tare da hanyar zuwa na asali."
+      },
+      "community": {
+        "name": "Shiga al’umma",
+        "text": "Hira ba tare da yawan mabiya ko makin shahara ba."
+      },
+      "support": {
+        "name": "Nemi tallafi",
+        "text": "Gajerun tambayoyi bakwai, dalili a fili na kowace shawara, da yardarka kafin a raba komai."
+      },
+      "languages": {
+        "name": "Haɗuwa ta harsuna daban-daban",
+        "text": "Karanta rubutu a harshen da aka rubuta shi, ko ka nemi fassara."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Kalanda ɗaya, da <a>hannaye da yawa</a> ke kula da ita.",
+    "text": "Ba sai an sake duba shafuka da wasiƙun labarai masu yawa ba. Kowace ƙungiya tana saka tarukanta, kuma kowa zai iya samunsu.",
+    "fictional": "Tarukan misali na ƙagaggun ƙungiyoyi.",
+    "all": "Duk taruka da kalanda",
+    "libraryTitle": "Ɗakin karatu da ke kai wa ga tushe",
+    "libraryText": "Waɗannan hanyoyin na gaske ne. Kowace tana kai wa ga ƙungiyar da ta rubuta, domin aikinsu ya cancanci a karanta shi da kalmominsu."
+  },
+  "communityHome": {
+    "title": "A fahimce ka, ba sai ka yi bayani ba",
+    "text": "Mutane suna faɗin yadda rana ta yau da kullum take, suna tambayar juna, suna kuma saɓa ra’ayi cikin ladabi. Wasu suna yin magani, wasu ba sa yi. Dukansu suna da wuri.",
+    "fictional": "Ƙagaggiyar hira, an rubuta ta domin wannan gwaji.",
+    "peerTitle": "Kullum a fili yake wa kake magana da shi",
+    "peerText": "Takwarori masu tallafi suna ba da labarin kansu. Ba masu magani ba ne, kuma manhajar ba ta taɓa bari a ruɗe su.",
+    "roles": {
+      "member": "Duk wanda yake shiga",
+      "peer": "Yana ba da labarin kansa",
+      "mentor": "Ya kammala horo a wata ƙungiya",
+      "charity": "Yana magana a madadin ƙungiya",
+      "professional": "Yana da cancantar da ta dace"
+    }
+  },
+  "supportHome": {
+    "title": "Daga nema zuwa samun tallafi",
+    "text": "Tambayoyi kaɗan ba tare da gaggawa ba suna kaiwa ga ƙungiyoyin da suka dace, tare da dalilin kowace shawara. Ka zaɓi ɗaya, ko ka bar su duka.",
+    "cta": "Gwada hanyar tallafi",
+    "choose": "Kai ne ke yanke abin da za a raba",
+    "receipt": "Ƙungiyar za ta ga",
+    "nothing": "Babu komai",
+    "withdraw": "A aiki na gaske, za ka iya janye wannan a kowane lokaci.",
+    "share": {
+      "need": {
+        "label": "Abin da zai taimaka",
+        "value": "Shiga rukuni"
+      },
+      "language": {
+        "label": "Harshe",
+        "value": "Harshen Portugal"
+      },
+      "region": {
+        "label": "Yankin da aka ƙiyasta",
+        "value": "Kudancin Amurka"
+      },
+      "age": {
+        "label": "Rukunin shekaru",
+        "value": "Manya"
+      },
+      "contact": {
+        "label": "Yadda za a amsa",
+        "value": "Ta saƙon rubutu"
+      },
+      "name": {
+        "label": "Suna",
+        "value": "Sunan misali"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Ba fassara ce da aka yi daga baya ba. Harsuna da yawa tun farko.",
+    "text": "Zaɓi harshe ka karanta alƙawarin ɗaya. Shafin da manhajar suna aiki da harsuna ashirin da ɗaya, kuma za a iya ƙara wasu.",
+    "choose": "Nuna da wannan harshe",
+    "note": "Waɗannan fassarorin daftari ne, kuma suna buƙatar mai jin kowane harshe ya duba su. Bayanan lafiya, yarda da tsaro, mutum ne zai riƙa duba su kafin a wallafa."
+  },
+  "benefits": {
+    "title": "Aikinku. Isa nesa. <a>Al’ummar duniya</a> mai ƙarfi.",
+    "text": "Ƙungiyoyin in’ina a faɗin duniya sun riga suna ba da tallafi, kayan karatu da damammaki masu daraja. Burinmu shi ne mu tattara wannan aiki a dandali ɗaya mai sauƙin shiga, domin ƙarin mutane su gano tallafin da ake da shi.",
+    "gainTitle": "Abin da shiga zai iya kawowa",
+    "gain": {
+      "visible": {
+        "name": "Sauƙin samuwa",
+        "text": "Wanda yake nema da harshenku, ko kusa da ku, zai iya samunku ko da bai san sunan ba."
+      },
+      "events": {
+        "name": "Cika ɗaki",
+        "text": "Ana saka taro sau ɗaya, ya bayyana a kalandar kowa, ga mabiya da kuma a bincike."
+      },
+      "reach": {
+        "name": "Ƙarin masu karatu",
+        "text": "Jagororinku suna nan a shafinku, suna kuma samun masu karatu da wasiƙar labarai ba ta kaiwa."
+      },
+      "enquiries": {
+        "name": "Tambayoyi da aka shirya da kyau",
+        "text": "Mutane suna zuwa sun san abin da kuke bayarwa, kuma sun zaɓi raba tambayarsu."
+      },
+      "learn": {
+        "name": "Aiki tare da wasu",
+        "text": "Ku haɗu da ƙungiyoyi masu irin tambayoyinku, ku shirya kamfe ko taruka tare."
+      }
+    },
+    "notTitle": "Abin da ba ya nufi",
+    "not": {
+      "independence": "Barin ’yanci ko asalinku",
+      "website": "Maye gurbin shafinku",
+      "ownership": "Rasa mallakar kayanku",
+      "services": "Miƙa ikon ayyukanku",
+      "data": "Raba bayanan sirri kai tsaye",
+      "money": "Ɗaukar wani nauyin kuɗi"
+    },
+    "honest": "Ba za mu iya yin alƙawarin ƙarin mutane, kuɗi ko wani adadin tambayoyi ba, kuma ba za mu yi kamar za mu iya ba."
+  },
+  "dashboard": {
+    "title": "Ƙungiyarku, a hannunku",
+    "text": "Gwaji mai aiki na abin da ƙungiyar da ta shiga za ta iya sarrafawa. Ƙirƙiri taro zai bayyana a wayar da ke wannan shafi.",
+    "englishOnly": "A yanzu wannan gwajin yana cikin Turanci kawai.",
+    "cta": "Gwada allon sarrafawa"
+  },
+  "invitation": {
+    "title": "Ku taimaka a tsara makomar tallafin in’ina a duniya.",
+    "text": "Babu abokin kafa da aka tabbatar tukuna. Ma’anar wannan gayyata ke nan: a tsara dandalin tare da ƙungiyoyin da suka fi sanin al’ummar.",
+    "cta": "Nuna sha’awa",
+    "cta2": "Abin da yake nufi ga ƙungiyoyi",
+    "can": {
+      "feedback": "Ku ba da ra’ayi kan shawarar",
+      "needs": "Ku gaya mana buƙatun da ba a biya ba",
+      "safety": "Ku ba da shawara kan sauƙin shiga da tsaro",
+      "tools": "Ku taimaka a tsara kayan aikin da ƙungiyoyi za su yi amfani da su",
+      "pilot": "Ku shiga gwaji nan gaba idan ɓangarorin biyu sun yarda"
+    },
+    "none": "Duba wannan tare ba ya kawo wani nauyi."
+  },
+  "founder": {
+    "title": "Ya fara ne da wata tambaya mai sauƙi",
+    "role": "Wanda ya kafa",
+    "photo": "Hoto yana zuwa",
+    "more": "Ƙarin bayani kan wanda ya kafa"
+  },
+  "faq": {
+    "title": "Tambayoyin da suka dace",
+    "text": "Idan ba a yanke wani abu ba tukuna, muna faɗar haka.",
+    "open": "Ba a yanke ba tukuna",
+    "all": "Karanta duk tambayoyi"
+  },
+  "form": {
+    "title": "Fara tattaunawa",
+    "text": "Gaya mana ko kai wane ne da abin da yake burge ka. Yana ɗaukar kusan minti biyu, kuma bai ɗaure ka da komai ba.",
+    "after": {
+      "one": "Muna karanta abin da ka aiko, mu amsa da kanmu.",
+      "two": "Mukan yi magana, a rubuce ko ta waya, yadda ya dace da kai.",
+      "three": "Kai ne ke yanke ko ya dace a ci gaba."
+    },
+    "or": "Ko ka rubuta zuwa",
+    "demoNotice": "Wannan fom gwaji ne. Babu abin da ka rubuta da ake aikawa ko adanawa.",
+    "organisation": "Ƙungiya",
+    "country": "Ƙasa",
+    "website": "Shafin yanar gizo",
+    "contactName": "Sunanka",
+    "role": "Matsayinka",
+    "email": "Adireshin imel",
+    "language": "Harshen da ka fi so",
+    "interests": "Me kake so a tattauna?",
+    "interest": {
+      "listing": "Saka ƙungiyarmu a jeri",
+      "events": "Tallata taruka",
+      "resources": "Raba kayan karatu",
+      "enquiries": "Karɓar tambayoyin tallafi",
+      "community": "Haɗin gwiwa da al’umma",
+      "pilot": "Shiga gwaji",
+      "feedback": "Ba da ra’ayi",
+      "international": "Haɗin gwiwar ƙasa da ƙasa"
+    },
+    "message": "Duk abin da kake son ƙarawa",
+    "optional": "Ba dole ba",
+    "consent": "Na yarda a yi amfani da waɗannan bayanai domin amsa wannan nuna sha’awa.",
+    "privacyDemo": "A gwajin, bayanan suna zama a wannan shafin burauza kawai, kuma suna ɓacewa idan ka rufe shi.",
+    "privacyLive": "Ana amfani da bayananka domin amsa maka kawai. Ba a ba wa wani, kuma za ka iya neman mu goge su.",
+    "submit": "Aika",
+    "submitDemo": "Kammala gwajin",
+    "error": {
+      "organisation": "Rubuta sunan ƙungiyarka.",
+      "country": "Rubuta ƙasa.",
+      "website": "Rubuta adireshin yanar gizo kamar example.org, ko ka bar shi haka.",
+      "contactName": "Rubuta sunanka.",
+      "role": "Rubuta matsayinka.",
+      "email": "Rubuta adireshin imel kamar name@example.org.",
+      "interests": "Zaɓi aƙalla abu ɗaya.",
+      "consent": "Yi alama a akwatin domin mu iya amsawa."
+    },
+    "demoTitle": "Ba a aika komai ba",
+    "demoText": "Fom ɗin yana aiki, amma ba a haɗa shi da akwatin saƙo ba tukuna. Za ka iya adana kwafin abin da ka rubuta.",
+    "sentTitle": "Na gode. An aika saƙonka.",
+    "sentText": "Za mu amsa zuwa adireshin imel da ka bayar.",
+    "failedTitle": "Saƙonka bai tafi ba",
+    "failedText": "Wani abu ya samu matsala a hanya. Adana kwafi a ƙasa ka sake gwadawa.",
+    "download": "Sauke kwafi",
+    "byEmail": "Aika ta imel",
+    "again": "Koma fom",
+    "subject": "Nuna sha’awa"
+  },
+  "eventsPage": {
+    "title": "Taruka da ɗakin karatu",
+    "text": "Komai a wuri ɗaya, ko wa ya shirya. Ana nuna lokaci bisa yankin da kake.",
+    "type": "Irin taro",
+    "near": "Ƙasa",
+    "date": "Yaushe",
+    "week": "Kwanaki 7 masu zuwa",
+    "fortnight": "Kwanaki 14 masu zuwa",
+    "month": "Kwanaki 30 masu zuwa",
+    "fictional": "Duk tarukan da ke nan misalai ne ƙagaggu na ƙagaggun ƙungiyoyi.",
+    "count": "{count, plural, =0 {Babu taro} one {Taro #} other {Taruka #}}",
+    "previous": "Watan da ya wuce",
+    "next": "Wata mai zuwa",
+    "close": "Rufe",
+    "libraryTitle": "Ɗakin karatu",
+    "libraryText": "Rubuce-rubuce masu hanyar haɗi suna kai wa ga na asali a shafin mai wallafawa. An yi wa misalai alama.",
+    "collections": "Tarin kayan karatu"
+  },
+  "vision": {
+    "title": "Duniyar da babu mai in’ina da yake shi kaɗai.",
+    "text": "Manufarmu ita ce haɗa al’ummar in’ina ta duniya ta dandali mai harsuna da yawa, wanda zai sauƙaƙa samun bayanai, taruka, abokai da tallafi, duk inda mutane suke zaune.",
+    "principlesTitle": "Ƙa’idojinmu",
+    "principles": {
+      "collaboration": {
+        "name": "Haɗin kai kafin gasa",
+        "text": "Muna haɗa ƙungiyoyin da ake da su, muna kuma yaba aikinsu."
+      },
+      "connection": {
+        "name": "Haɗawa, ba mayewa ba",
+        "text": "Ƙungiyoyi suna riƙe asalinsu, ayyukansu da dangantakarsu."
+      },
+      "borders": {
+        "name": "Babu iyaka",
+        "text": "Rukunin intanet a wata nahiya zai iya zama wanda ya dace."
+      },
+      "respect": {
+        "name": "Kowane labari yana da daraja",
+        "text": "Babu hanya ɗaya ta yin in’ina, ko ta jin abin da ake ji game da ita. Babu wanda yake buƙatar a gyara shi a nan."
+      },
+      "languages": {
+        "name": "Kowane harshe yana da daraja",
+        "text": "Harsuna da al’adun gida su ne farko, fassara kuma ita ce gada."
+      },
+      "judgement": {
+        "name": "Tallafi ba tare da yanke hukunci ba",
+        "text": "Mutane suna zaɓar abin da suke so, ko da babu abin da suke so."
+      }
+    },
+    "dayTitle": "Rana ɗaya a cikin al’umma",
+    "dayText": "Yanayi biyar ƙagaggu. Ba shaidar mutane ba ne, kuma mutanen ba na gaske ba ne."
+  },
+  "appPage": {
+    "safeTitle": "Tsaro shi ne farko",
+    "safeText": "Al’umma mai aiki za ta iya haɗa mutane masu shekaru daban-daban. Waɗannan sharuɗɗa ne na aikin nan gaba. Ba a gina ko amince da su ba tukuna.",
+    "safeLink": "Abin da yake na gaske da abin da yake misali",
+    "safe": {
+      "age": "Yanayin da ya dace da shekaru, tare da tabbatar da shekaru yadda ya kamata",
+      "moderation": "Masu kula da aka horar, da damar kai rahoto da toshewa a kowace hira",
+      "messaging": "Saƙo da yarda kawai, kuma ba tsakanin manya da yara ba har abada",
+      "location": "Ba a taɓa nuna ainihin wuri ba",
+      "peers": "Horo da kulawa ga kowane takwara mai tallafi",
+      "escalation": "Matakai a fili na faɗar damuwar tsaro da samun taimakon gaggawa"
+    }
+  },
+  "networkPage": {
+    "correct": "Idan kana wakiltar wata ƙungiya da aka nuna a nan kuma kana son gyara ko cire wani abu, da fatan za a tuntuɓe mu."
+  },
+  "charitiesPage": {
+    "phoneTitle": "Kuma ga abin da mutane za su gani",
+    "phoneText": "Wayar da allon sarrafawa suna amfani da bayanan misali ɗaya. Wallafa taro a sama, sannan ka neme shi a Taruka a nan."
+  },
+  "contactPage": {
+    "title": "Tuntuɓe mu",
+    "text": "Wannan ƙaramin shiri ne mai zaman kansa. Wanda ya kafa shi ne yake karanta saƙonni.",
+    "charity": "Kana aiki a wata ƙungiya",
+    "charityText": "Fom ɗin nuna sha’awa shi ne wuri mafi kyau na farawa.",
+    "charityCta": "Nuna sha’awa",
+    "write": "Ka fi son rubutawa",
+    "noEmail": "Za a saka adireshin imel a nan nan ba da daɗewa ba.",
+    "support": "Kana neman tallafi",
+    "supportText": "Dandalin bai fara aiki ba, don haka ba za mu iya ba da tallafi da kanmu ba. Kundin ya jera ƙungiyoyin da ƙila za su iya.",
+    "supportCta": "Duba kundin",
+    "urgent": "Abin gaggawa ne",
+    "urgentText": "Wannan shafi ba aikin gaggawa ba ne. Idan akwai gaggawa, kira lambar gaggawa ta inda kake."
+  },
+  "photos": {
+    "note": "Hoton misali",
+    "laugh": "Mutane biyu a ƙasa suna dariya tare, na uku yana karatu a bayansu",
+    "dawn": "Abokai huɗu rungume da juna suna kallon fitowar rana",
+    "hands": "Mutane biyu zaune kusa da juna suna magana, hannayensu a haɗe",
+    "friends": "Abokai uku zaune a kan katangar dutse suna dariya, daji mai hazo a bayansu"
+  },
+  "directory": {
+    "title": "Nemo tallafi, <a>ƙasa bayan ƙasa.</a>",
+    "text": "Zaɓi ƙasa domin ganin ƙungiyoyin da ke can da yadda za a same su.",
+    "search": "Nemo ƙasa ko ƙungiya",
+    "all": "Duk ƙasashe",
+    "profile": "Duba bayani",
+    "contact": "Tuntuɓa",
+    "email": "Imel",
+    "phone": "Waya",
+    "helpline": "Layin taimako",
+    "address": "Adireshi",
+    "form": "Fom ɗin tuntuɓa",
+    "openForm": "Buɗe fom",
+    "about": "A taƙaice",
+    "noContact": "Babu bayanan tuntuɓa da muka iya tabbatarwa daga ƙungiyar kanta.",
+    "checked": "Bayanan jama’a, an duba su a Janairu 2027.",
+    "more": "Ƙari: {place}",
+    "none": "Babu abin da ya dace da wannan nema.",
+    "correctLink": "Nemi gyara",
+    "map": "Duba a taswira"
+  }
+}

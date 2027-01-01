@@ -19,8 +19,7 @@
     "cta": "Diventa partner fondatore",
     "open": "Apri il menu",
     "close": "Chiudi il menu",
-    "language": "Lingua",
-    "theme": "Chiaro o scuro"
+    "language": "Lingua"
   },
   "footer": {
     "nav": "Piè di pagina",
@@ -90,45 +89,57 @@
     }
   },
   "model": {
-    "title": "Ognuno mantiene il proprio posto. Noi costruiamo <a>il tavolo.</a>",
+    "seat": "Ognuno mantiene il proprio posto.",
+    "table": "Noi costruiamo <a>il tavolo.</a>",
     "text": "Riunendo le organizzazioni esistenti possiamo rendere il loro lavoro comune più facile da trovare, più accessibile e più connesso.",
-    "centre": "Un luogo comune in cui farsi trovare",
     "alt": "Un tavolo rotondo visto dall’alto. Intorno siedono organizzazioni, eventi, risorse, servizi, persone che balbettano, famiglie e pari. La piattaforma condivisa è il tavolo al centro.",
+    "invite": "C’è un posto per la vostra organizzazione a questo tavolo.",
+    "hint": "Scegli un posto per vedere che cosa porta.",
+    "list": "Leggi come elenco",
+    "previous": "Posto precedente",
+    "next": "Posto successivo",
     "seats": {
       "organisations": {
         "name": "Associazioni e organizzazioni",
         "short": "Associazioni",
-        "text": "Portano competenza, fiducia e anni di lavoro. Mantengono nome, indipendenza, sito e comunità."
+        "text": "Portano competenza, fiducia e anni di lavoro. Mantengono nome, indipendenza, sito e comunità.",
+        "reach": "Anni di conoscenza locale potrebbero aiutare ben oltre un solo paese."
       },
       "events": {
         "name": "Eventi",
         "short": "Eventi",
-        "text": "Inseriti una sola volta da chi li organizza, poi mostrati a chi parla quella lingua, nel proprio fuso orario."
+        "text": "Inseriti una sola volta da chi li organizza, poi mostrati a chi parla quella lingua, nel proprio fuso orario.",
+        "reach": "Una serata a Leeds potrebbe accogliere chi ascolta da Lagos."
       },
       "resources": {
         "name": "Articoli e guide",
         "short": "Guide",
-        "text": "Restano sul sito di chi li pubblica. La piattaforma aiuta a trovarli e porta lì i lettori."
+        "text": "Restano sul sito di chi li pubblica. La piattaforma aiuta a trovarli e porta lì i lettori.",
+        "reach": "Una guida scritta una volta sola potrebbe essere trovata in molte lingue."
       },
       "services": {
         "name": "Servizi di sostegno",
         "short": "Sostegno",
-        "text": "Ogni organizzazione decide cosa offrire e se accettare richieste. Nulla viene condiviso senza consenso."
+        "text": "Ogni organizzazione decide cosa offrire e se accettare richieste. Nulla viene condiviso senza consenso.",
+        "reach": "Chi ha bisogno di aiuto potrebbe trovare chi lo offre, ovunque viva."
       },
       "people": {
         "name": "Persone che balbettano",
         "short": "Persone",
-        "text": "Cercano ciò che desiderano, nella lingua che preferiscono, senza bisogno di un account."
+        "text": "Cercano ciò che desiderano, nella lingua che preferiscono, senza bisogno di un account.",
+        "reach": "Nessuno deve cercare da solo, né in una lingua che non è la sua."
       },
       "families": {
         "name": "Famiglie",
         "short": "Famiglie",
-        "text": "Trovano informazioni chiare e altri genitori che si sono fatti le stesse domande."
+        "text": "Trovano informazioni chiare e altri genitori che si sono fatti le stesse domande.",
+        "reach": "La domanda di un genitore potrebbe aiutarne molti altri."
       },
       "peers": {
         "name": "Contatti tra pari",
         "short": "Pari",
-        "text": "Persone con un’esperienza da condividere e persone che vorrebbero ascoltarla, in contatto solo se entrambe sono d’accordo."
+        "text": "Persone con un’esperienza da condividere e persone che vorrebbero ascoltarla, in contatto solo se entrambe sono d’accordo.",
+        "reach": "Chi ti capisce forse vive in un altro continente."
       }
     }
   },
@@ -245,7 +256,7 @@
   },
   "languagesHome": {
     "title": "Non tradotta dopo. Multilingue fin dall’inizio.",
-    "text": "Scegli una lingua e leggi la stessa promessa. Il sito e l’app funzionano in quindici lingue, e se ne possono aggiungere altre.",
+    "text": "Scegli una lingua e leggi la stessa promessa. Il sito e l’app funzionano in ventuno lingue, e se ne possono aggiungere altre.",
     "choose": "Mostra in",
     "note": "Queste traduzioni sono bozze da far rivedere a chi parla ciascuna lingua. Le informazioni cliniche, sul consenso e sulla tutela sarebbero sempre controllate da una persona prima della pubblicazione."
   },
@@ -463,7 +474,6 @@
     "note": "Fotografia illustrativa",
     "laugh": "Due persone sedute sul pavimento ridono insieme mentre una terza legge dietro di loro",
     "dawn": "Quattro amici abbracciati guardano l’alba",
-    "table": "Mani che condividono un pasto a una tavola con la parola benvenuto scritta in più lingue",
     "hands": "Due persone sedute vicine in conversazione, con le mani giunte",
     "friends": "Tre amici ridono su un muretto di pietra, con un bosco nella nebbia alle spalle"
   },

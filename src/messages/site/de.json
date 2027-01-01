@@ -19,8 +19,7 @@
     "cta": "Gründungspartner werden",
     "open": "Menü öffnen",
     "close": "Menü schließen",
-    "language": "Sprache",
-    "theme": "Hell oder dunkel"
+    "language": "Sprache"
   },
   "footer": {
     "nav": "Fußzeile",
@@ -90,45 +89,57 @@
     }
   },
   "model": {
-    "title": "Alle behalten ihren Platz. Wir bauen <a>den Tisch.</a>",
+    "seat": "Alle behalten ihren Platz.",
+    "table": "Wir bauen <a>den Tisch.</a>",
     "text": "Wenn wir bestehende Organisationen zusammenbringen, wird ihre gemeinsame Arbeit leichter zu entdecken, zugänglicher und besser verbunden.",
-    "centre": "Ein gemeinsamer Ort, um gefunden zu werden",
     "alt": "Ein runder Tisch von oben. Darum sitzen Organisationen, Termine, Materialien, Angebote, Menschen, die stottern, Familien und Gleichgesinnte. Die gemeinsame Plattform ist der Tisch in der Mitte.",
+    "invite": "An diesem Tisch ist ein Platz für Ihre Organisation.",
+    "hint": "Wählen Sie einen Platz und sehen Sie, was er beiträgt.",
+    "list": "Als Liste lesen",
+    "previous": "Vorheriger Platz",
+    "next": "Nächster Platz",
     "seats": {
       "organisations": {
         "name": "Vereine und Organisationen",
         "short": "Vereine",
-        "text": "Sie bringen Wissen, Vertrauen und jahrelange Arbeit mit. Name, Unabhängigkeit, Website und Gemeinschaft bleiben ihre eigenen."
+        "text": "Sie bringen Wissen, Vertrauen und jahrelange Arbeit mit. Name, Unabhängigkeit, Website und Gemeinschaft bleiben ihre eigenen.",
+        "reach": "Jahrelanges Wissen vor Ort könnte weit über ein Land hinaus helfen."
       },
       "events": {
         "name": "Termine",
         "short": "Termine",
-        "text": "Einmal eingetragen, dann sichtbar für alle, die diese Sprache sprechen, in ihrer eigenen Zeitzone."
+        "text": "Einmal eingetragen, dann sichtbar für alle, die diese Sprache sprechen, in ihrer eigenen Zeitzone.",
+        "reach": "Ein Abend in Leeds könnte jemanden willkommen heißen, der in Lagos zuhört."
       },
       "resources": {
         "name": "Artikel und Ratgeber",
         "short": "Ratgeber",
-        "text": "Sie bleiben auf der Website des Herausgebers. Die Plattform hilft, sie zu finden, und schickt Lesende dorthin."
+        "text": "Sie bleiben auf der Website des Herausgebers. Die Plattform hilft, sie zu finden, und schickt Lesende dorthin.",
+        "reach": "Ein einmal geschriebener Ratgeber könnte in vielen Sprachen gefunden werden."
       },
       "services": {
         "name": "Unterstützungsangebote",
         "short": "Hilfe",
-        "text": "Jede Organisation entscheidet, was sie anbietet und ob sie Anfragen annimmt. Ohne Einwilligung wird nichts geteilt."
+        "text": "Jede Organisation entscheidet, was sie anbietet und ob sie Anfragen annimmt. Ohne Einwilligung wird nichts geteilt.",
+        "reach": "Wer Hilfe braucht, könnte überall Menschen finden, die sie anbieten."
       },
       "people": {
         "name": "Menschen, die stottern",
         "short": "Menschen",
-        "text": "Sie suchen, was sie möchten, in ihrer Sprache und ohne Konto."
+        "text": "Sie suchen, was sie möchten, in ihrer Sprache und ohne Konto.",
+        "reach": "Niemand muss allein suchen oder in einer fremden Sprache."
       },
       "families": {
         "name": "Familien",
         "short": "Familien",
-        "text": "Sie finden klare Informationen und andere Eltern mit denselben Fragen."
+        "text": "Sie finden klare Informationen und andere Eltern mit denselben Fragen.",
+        "reach": "Die Frage eines Elternteils könnte vielen anderen helfen."
       },
       "peers": {
         "name": "Verbindungen untereinander",
         "short": "Peers",
-        "text": "Menschen mit Erfahrung und Menschen, die davon hören möchten, verbunden nur, wenn beide es wollen."
+        "text": "Menschen mit Erfahrung und Menschen, die davon hören möchten, verbunden nur, wenn beide es wollen.",
+        "reach": "Ein Mensch, der versteht, lebt vielleicht auf einem anderen Kontinent."
       }
     }
   },
@@ -245,7 +256,7 @@
   },
   "languagesHome": {
     "title": "Nicht nachträglich übersetzt. Von Anfang an mehrsprachig.",
-    "text": "Wählen Sie eine Sprache und lesen Sie dasselbe Versprechen. Website und App gibt es in fünfzehn Sprachen, weitere können folgen.",
+    "text": "Wählen Sie eine Sprache und lesen Sie dasselbe Versprechen. Website und App gibt es in einundzwanzig Sprachen, weitere können folgen.",
     "choose": "Anzeigen auf",
     "note": "Diese Übersetzungen sind Entwürfe und müssen von Menschen geprüft werden, die die jeweilige Sprache sprechen. Klinische Inhalte sowie Texte zu Einwilligung und Schutz würden vor der Veröffentlichung immer von einem Menschen geprüft."
   },
@@ -463,7 +474,6 @@
     "note": "Symbolfoto",
     "laugh": "Zwei Menschen sitzen auf dem Boden und lachen, hinter ihnen liest eine dritte Person",
     "dawn": "Vier Freunde stehen Arm in Arm und sehen den Sonnenaufgang",
-    "table": "Hände teilen eine Mahlzeit an einem Tisch, auf dem in mehreren Sprachen Willkommen steht",
     "hands": "Zwei Menschen sitzen nah beieinander im Gespräch, die Hände gefaltet",
     "friends": "Drei Freunde lachen auf einer Steinmauer, dahinter ein Wald im Nebel"
   },

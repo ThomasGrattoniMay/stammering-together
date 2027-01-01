@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useMemo, useState, useSyncExternalStore } from "react";
+import hausa from "@/i18n/hausa-names.json";
 
 const noop = () => () => {};
 /** False during static rendering and hydration, true afterwards. */
@@ -34,6 +35,8 @@ export function useNearViewport<T extends Element>(margin = "400px") {
 
 export function useNames(tag: string) {
   return useMemo(() => {
+    /* Some browsers do not carry Hausa names, so they come with the page. */
+    if (tag === "ha") return { country: (code: string) => (hausa.region as Record<string, string>)[code] ?? code, language: (code: string) => (hausa.language as Record<string, string>)[code] ?? code };
     const region = new Intl.DisplayNames([tag], { type: "region" });
     const language = new Intl.DisplayNames([tag], { type: "language" });
     const safe = (d: Intl.DisplayNames) => (code: string) => { try { return d.of(code) ?? code; } catch { return code; } };

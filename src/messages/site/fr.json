@@ -19,8 +19,7 @@
     "cta": "Devenir partenaire fondateur",
     "open": "Ouvrir le menu",
     "close": "Fermer le menu",
-    "language": "Langue",
-    "theme": "Clair ou sombre"
+    "language": "Langue"
   },
   "footer": {
     "nav": "Pied de page",
@@ -90,45 +89,57 @@
     }
   },
   "model": {
-    "title": "Chacun garde sa place. Nous construisons <a>la table.</a>",
+    "seat": "Chacun garde sa place.",
+    "table": "Nous construisons <a>la table.</a>",
     "text": "En rapprochant les organisations existantes, nous pouvons rendre leur travail commun plus facile à découvrir, plus accessible et mieux relié.",
-    "centre": "Un lieu commun pour être trouvé",
     "alt": "Une table ronde vue d’en haut. Autour sont assis les organisations, les événements, les ressources, les services, les personnes qui bégaient, les familles et les pairs. La plateforme commune est la table au centre.",
+    "invite": "Une place attend votre organisation à cette table.",
+    "hint": "Choisissez un siège pour voir ce qu’il apporte.",
+    "list": "Lire sous forme de liste",
+    "previous": "Siège précédent",
+    "next": "Siège suivant",
     "seats": {
       "organisations": {
         "name": "Associations et organisations",
         "short": "Associations",
-        "text": "Elles apportent leur savoir, la confiance et des années de travail. Elles gardent leur nom, leur indépendance, leur site et leur communauté."
+        "text": "Elles apportent leur savoir, la confiance et des années de travail. Elles gardent leur nom, leur indépendance, leur site et leur communauté.",
+        "reach": "Des années de savoir local pourraient aider bien au-delà d’un seul pays."
       },
       "events": {
         "name": "Événements",
         "short": "Événements",
-        "text": "Annoncés une fois par l’organisateur, puis montrés aux personnes qui parlent cette langue, à leur heure."
+        "text": "Annoncés une fois par l’organisateur, puis montrés aux personnes qui parlent cette langue, à leur heure.",
+        "reach": "Une soirée à Leeds pourrait accueillir quelqu’un qui écoute depuis Lagos."
       },
       "resources": {
         "name": "Articles et guides",
         "short": "Guides",
-        "text": "Ils restent sur le site de leur éditeur. La plateforme aide à les trouver et y envoie les lecteurs."
+        "text": "Ils restent sur le site de leur éditeur. La plateforme aide à les trouver et y envoie les lecteurs.",
+        "reach": "Un guide écrit une seule fois pourrait être trouvé dans de nombreuses langues."
       },
       "services": {
         "name": "Services de soutien",
         "short": "Soutien",
-        "text": "Chaque organisation décide de ce qu’elle propose et si elle accepte des demandes. Rien n’est partagé sans accord."
+        "text": "Chaque organisation décide de ce qu’elle propose et si elle accepte des demandes. Rien n’est partagé sans accord.",
+        "reach": "Une personne qui cherche de l’aide pourrait trouver qui en propose, où qu’elle vive."
       },
       "people": {
         "name": "Personnes qui bégaient",
         "short": "Personnes",
-        "text": "Elles cherchent ce qu’elles veulent, dans leur langue, sans avoir besoin d’un compte."
+        "text": "Elles cherchent ce qu’elles veulent, dans leur langue, sans avoir besoin d’un compte.",
+        "reach": "Personne n’a à chercher seul, ni dans une langue qui n’est pas la sienne."
       },
       "families": {
         "name": "Familles",
         "short": "Familles",
-        "text": "Elles trouvent des informations claires et d’autres parents qui se sont posé les mêmes questions."
+        "text": "Elles trouvent des informations claires et d’autres parents qui se sont posé les mêmes questions.",
+        "reach": "La question d’un parent pourrait en aider beaucoup d’autres."
       },
       "peers": {
         "name": "Liens entre pairs",
         "short": "Pairs",
-        "text": "Des personnes qui ont une expérience à partager et d’autres qui aimeraient l’entendre, mises en relation seulement si les deux le veulent."
+        "text": "Des personnes qui ont une expérience à partager et d’autres qui aimeraient l’entendre, mises en relation seulement si les deux le veulent.",
+        "reach": "Quelqu’un qui comprend vit peut-être sur un autre continent."
       }
     }
   },
@@ -245,7 +256,7 @@
   },
   "languagesHome": {
     "title": "Pas traduit après coup. Multilingue dès le départ.",
-    "text": "Choisissez une langue et lisez la même promesse. Le site et l’application fonctionnent en quinze langues, et d’autres peuvent s’ajouter.",
+    "text": "Choisissez une langue et lisez la même promesse. Le site et l’application fonctionnent en vingt et une langues, et d’autres peuvent s’ajouter.",
     "choose": "Afficher en",
     "note": "Ces traductions sont des ébauches à faire relire par des personnes qui parlent chaque langue. Les informations cliniques, de consentement et de protection seraient toujours relues par une personne avant publication."
   },
@@ -463,7 +474,6 @@
     "note": "Photographie d’illustration",
     "laugh": "Deux personnes assises par terre rient ensemble, une troisième lit derrière elles",
     "dawn": "Quatre amis se tiennent par les épaules face au lever du soleil",
-    "table": "Des mains partagent un repas à une table où « bienvenue » est écrit en plusieurs langues",
     "hands": "Deux personnes assises côte à côte en conversation, les mains jointes",
     "friends": "Trois amis rient sur un muret, devant une forêt dans la brume"
   },

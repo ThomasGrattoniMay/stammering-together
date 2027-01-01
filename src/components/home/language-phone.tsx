@@ -5,7 +5,7 @@ import { useDemo } from "@/prototype/store";
 import { DeviceFrame } from "../phone";
 import { Mark } from "../brand";
 
-const greetings: [Locale, string][] = [["en", "Hello"], ["fr", "Bonjour"], ["es", "Hola"], ["pt", "Olá"], ["de", "Hallo"], ["it", "Ciao"], ["nl", "Hallo"], ["pl", "Cześć"], ["tr", "Merhaba"], ["ar", "مرحبًا"], ["ur", "السلام علیکم"], ["hi", "नमस्ते"], ["bn", "নমস্কার"], ["zh", "你好"], ["ja", "こんにちは"]];
+const greetings: [Locale, string][] = [["en", "Hello"], ["fr", "Bonjour"], ["es", "Hola"], ["pt", "Olá"], ["de", "Hallo"], ["it", "Ciao"], ["nl", "Hallo"], ["sv", "Hej"], ["pl", "Cześć"], ["tr", "Merhaba"], ["sw", "Habari"], ["ha", "Sannu"], ["ar", "مرحبًا"], ["ur", "السلام علیکم"], ["hi", "नमस्ते"], ["bn", "নমস্কার"], ["id", "Halo"], ["vi", "Xin chào"], ["zh", "你好"], ["ja", "こんにちは"], ["ko", "안녕하세요"]];
 
 /** The second handset chooses the language of the first one. */
 export function LanguagePhone() {

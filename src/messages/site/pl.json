@@ -19,8 +19,7 @@
     "cta": "Zostań partnerem założycielem",
     "open": "Otwórz menu",
     "close": "Zamknij menu",
-    "language": "Język",
-    "theme": "Jasny lub ciemny"
+    "language": "Język"
   },
   "footer": {
     "nav": "Stopka",
@@ -90,45 +89,57 @@
     }
   },
   "model": {
-    "title": "Każdy zachowuje swoje miejsce. My budujemy <a>stół.</a>",
+    "seat": "Każdy zachowuje swoje miejsce.",
+    "table": "My budujemy <a>stół.</a>",
     "text": "Łącząc istniejące organizacje, możemy sprawić, że ich wspólna praca będzie łatwiejsza do znalezienia, bardziej dostępna i lepiej połączona.",
-    "centre": "Jedno wspólne miejsce, w którym można was znaleźć",
     "alt": "Okrągły stół widziany z góry. Wokół niego siedzą organizacje, wydarzenia, materiały, usługi, osoby jąkające się, rodziny i osoby z podobnym doświadczeniem. Wspólna platforma to stół pośrodku.",
+    "invite": "Przy tym stole jest miejsce dla Waszej organizacji.",
+    "hint": "Wybierz miejsce i zobacz, co wnosi.",
+    "list": "Czytaj jako listę",
+    "previous": "Poprzednie miejsce",
+    "next": "Następne miejsce",
     "seats": {
       "organisations": {
         "name": "Fundacje i organizacje",
         "short": "Organizacje",
-        "text": "Wnoszą wiedzę, zaufanie i lata pracy. Zachowują nazwę, niezależność, stronę i społeczność."
+        "text": "Wnoszą wiedzę, zaufanie i lata pracy. Zachowują nazwę, niezależność, stronę i społeczność.",
+        "reach": "Lata lokalnej wiedzy mogłyby pomagać daleko poza jednym krajem."
       },
       "events": {
         "name": "Wydarzenia",
         "short": "Wydarzenia",
-        "text": "Organizator dodaje je raz, a widzą je osoby mówiące w danym języku, we własnej strefie czasowej."
+        "text": "Organizator dodaje je raz, a widzą je osoby mówiące w danym języku, we własnej strefie czasowej.",
+        "reach": "Wieczór w Leeds mógłby powitać kogoś, kto słucha z Lagos."
       },
       "resources": {
         "name": "Artykuły i poradniki",
         "short": "Poradniki",
-        "text": "Pozostają na stronie wydawcy. Platforma pomaga je znaleźć i kieruje tam czytelników."
+        "text": "Pozostają na stronie wydawcy. Platforma pomaga je znaleźć i kieruje tam czytelników.",
+        "reach": "Raz napisany poradnik można by znaleźć w wielu językach."
       },
       "services": {
         "name": "Usługi wsparcia",
         "short": "Wsparcie",
-        "text": "Każda organizacja decyduje, co oferuje i czy przyjmuje zapytania. Nic nie jest udostępniane bez zgody."
+        "text": "Każda organizacja decyduje, co oferuje i czy przyjmuje zapytania. Nic nie jest udostępniane bez zgody.",
+        "reach": "Osoba szukająca pomocy mogłaby znaleźć tych, którzy ją oferują, gdziekolwiek mieszka."
       },
       "people": {
         "name": "Osoby jąkające się",
         "short": "Ludzie",
-        "text": "Szukają tego, czego chcą, w wybranym języku, bez potrzeby zakładania konta."
+        "text": "Szukają tego, czego chcą, w wybranym języku, bez potrzeby zakładania konta.",
+        "reach": "Nikt nie musi szukać w pojedynkę ani w obcym języku."
       },
       "families": {
         "name": "Rodziny",
         "short": "Rodziny",
-        "text": "Znajdują jasne informacje i innych rodziców z tymi samymi pytaniami."
+        "text": "Znajdują jasne informacje i innych rodziców z tymi samymi pytaniami.",
+        "reach": "Pytanie jednego rodzica mogłoby pomóc wielu innym."
       },
       "peers": {
         "name": "Kontakty koleżeńskie",
         "short": "Kontakty",
-        "text": "Osoby, które chcą podzielić się doświadczeniem, i osoby, które chcą go wysłuchać, połączone tylko za zgodą obu stron."
+        "text": "Osoby, które chcą podzielić się doświadczeniem, i osoby, które chcą go wysłuchać, połączone tylko za zgodą obu stron.",
+        "reach": "Ktoś, kto rozumie, mieszka może na innym kontynencie."
       }
     }
   },
@@ -245,7 +256,7 @@
   },
   "languagesHome": {
     "title": "Nie tłumaczona później. Wielojęzyczna od początku.",
-    "text": "Wybierz język i przeczytaj tę samą obietnicę. Strona i aplikacja działają w piętnastu językach, a można dodać kolejne.",
+    "text": "Wybierz język i przeczytaj tę samą obietnicę. Strona i aplikacja działają w dwudziestu jeden językach, a można dodać kolejne.",
     "choose": "Pokaż po",
     "note": "Te tłumaczenia są wersjami roboczymi i wymagają sprawdzenia przez osoby mówiące danym językiem. Informacje kliniczne, o zgodzie i o ochronie zawsze sprawdzałby człowiek przed publikacją."
   },
@@ -463,7 +474,6 @@
     "note": "Zdjęcie ilustracyjne",
     "laugh": "Dwie osoby siedzą na podłodze i razem się śmieją, a trzecia czyta za nimi",
     "dawn": "Czworo przyjaciół w objęciach patrzy na wschód słońca",
-    "table": "Dłonie przy wspólnym posiłku na stole ze słowem witajcie w kilku językach",
     "hands": "Dwie osoby rozmawiają, siedząc blisko, ze splecionymi dłońmi",
     "friends": "Troje przyjaciół śmieje się na kamiennym murku, za nimi las we mgle"
   },

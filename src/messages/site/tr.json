@@ -19,8 +19,7 @@
     "cta": "Kurucu ortak olun",
     "open": "Menüyü aç",
     "close": "Menüyü kapat",
-    "language": "Dil",
-    "theme": "Açık veya koyu"
+    "language": "Dil"
   },
   "footer": {
     "nav": "Alt bilgi",
@@ -90,45 +89,57 @@
     }
   },
   "model": {
-    "title": "Herkes kendi yerini korur. Biz <a>masayı kurarız.</a>",
+    "seat": "Herkes kendi yerini korur.",
+    "table": "Biz <a>masayı kurarız.</a>",
     "text": "Var olan kuruluşları bir araya getirerek ortak çalışmalarını daha kolay bulunur, daha erişilebilir ve daha bağlantılı kılabiliriz.",
-    "centre": "Bulunabileceğiniz ortak bir yer",
     "alt": "Yukarıdan görülen yuvarlak bir masa. Çevresinde kuruluşlar, etkinlikler, kaynaklar, hizmetler, kekeleyen kişiler, aileler ve akranlar oturuyor. Ortadaki masa ortak platform.",
+    "invite": "Bu masada kuruluşunuz için bir yer var.",
+    "hint": "Ne kattığını görmek için bir sandalye seçin.",
+    "list": "Liste olarak oku",
+    "previous": "Önceki sandalye",
+    "next": "Sonraki sandalye",
     "seats": {
       "organisations": {
         "name": "Dernekler ve kuruluşlar",
         "short": "Dernekler",
-        "text": "Uzmanlık, güven ve yılların emeğini getirirler. Adlarını, bağımsızlıklarını, sitelerini ve topluluklarını korurlar."
+        "text": "Uzmanlık, güven ve yılların emeğini getirirler. Adlarını, bağımsızlıklarını, sitelerini ve topluluklarını korurlar.",
+        "reach": "Yılların yerel bilgisi, tek bir ülkenin çok ötesindeki insanlara yardımcı olabilir."
       },
       "events": {
         "name": "Etkinlikler",
         "short": "Etkinlik",
-        "text": "Düzenleyen bir kez ekler; o dili konuşanlar kendi saat dilimlerinde görür."
+        "text": "Düzenleyen bir kez ekler; o dili konuşanlar kendi saat dilimlerinde görür.",
+        "reach": "Leeds’teki bir akşam, Lagos’tan dinleyen birini ağırlayabilir."
       },
       "resources": {
         "name": "Yazılar ve rehberler",
         "short": "Rehberler",
-        "text": "Yayımlayanın kendi sitesinde kalır. Platform bulunmalarına yardım eder ve okurları oraya gönderir."
+        "text": "Yayımlayanın kendi sitesinde kalır. Platform bulunmalarına yardım eder ve okurları oraya gönderir.",
+        "reach": "Bir kez yazılan bir rehber birçok dilde bulunabilir."
       },
       "services": {
         "name": "Destek hizmetleri",
         "short": "Destek",
-        "text": "Ne sunacağına ve başvuru alıp almayacağına her kuruluş kendisi karar verir. Onay olmadan hiçbir şey paylaşılmaz."
+        "text": "Ne sunacağına ve başvuru alıp almayacağına her kuruluş kendisi karar verir. Onay olmadan hiçbir şey paylaşılmaz.",
+        "reach": "Yardıma ihtiyacı olan biri, nerede yaşarsa yaşasın, yardım sunanları bulabilir."
       },
       "people": {
         "name": "Kekeleyen kişiler",
         "short": "Kişiler",
-        "text": "İstediklerini, tercih ettikleri dilde, hesap açmadan ararlar."
+        "text": "İstediklerini, tercih ettikleri dilde, hesap açmadan ararlar.",
+        "reach": "Kimse tek başına ya da kendi dili olmayan bir dilde aramak zorunda değil."
       },
       "families": {
         "name": "Aileler",
         "short": "Aileler",
-        "text": "Açık bilgiler ve aynı soruları sormuş başka ebeveynler bulurlar."
+        "text": "Açık bilgiler ve aynı soruları sormuş başka ebeveynler bulurlar.",
+        "reach": "Bir ebeveynin sorusu birçok kişiye yardımcı olabilir."
       },
       "peers": {
         "name": "Akran bağlantıları",
         "short": "Akranlar",
-        "text": "Paylaşacak deneyimi olanlar ve onu dinlemek isteyenler, yalnızca ikisi de kabul ederse buluşur."
+        "text": "Paylaşacak deneyimi olanlar ve onu dinlemek isteyenler, yalnızca ikisi de kabul ederse buluşur.",
+        "reach": "Sizi anlayan biri başka bir kıtada yaşıyor olabilir."
       }
     }
   },
@@ -245,7 +256,7 @@
   },
   "languagesHome": {
     "title": "Sonradan çevrilmedi. Baştan beri çok dilli.",
-    "text": "Bir dil seçin ve aynı sözü okuyun. Site de uygulama da on beş dilde çalışıyor ve yenileri eklenebilir.",
+    "text": "Bir dil seçin ve aynı sözü okuyun. Site de uygulama da yirmi bir dilde çalışıyor ve yenileri eklenebilir.",
     "choose": "Şu dilde göster",
     "note": "Bu çeviriler taslaktır ve her dili konuşan kişilerce gözden geçirilmelidir. Klinik, onay ve koruma bilgileri yayımlanmadan önce her zaman bir insan tarafından incelenirdi."
   },
@@ -463,7 +474,6 @@
     "note": "Temsilî fotoğraf",
     "laugh": "Yerde oturup birlikte gülen iki kişi, arkalarında kitap okuyan bir üçüncü",
     "dawn": "Birbirine sarılmış gün doğumunu izleyen dört arkadaş",
-    "table": "Birkaç dilde hoş geldiniz yazan bir masada yemeği paylaşan eller",
     "hands": "Yakın oturup konuşan iki kişi, elleri kavuşmuş",
     "friends": "Taş duvarın üstünde gülen üç arkadaş, arkalarında sisli bir orman"
   },

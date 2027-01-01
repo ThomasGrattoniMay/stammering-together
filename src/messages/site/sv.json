@@ -1,0 +1,501 @@
+{
+  "common": {
+    "skip": "Hoppa till innehållet",
+    "englishOnly": "Den här delen finns än så länge bara på engelska.",
+    "seeInApp": "Visa i appen"
+  },
+  "nav": {
+    "main": "Huvudmeny",
+    "vision": "Vår vision",
+    "app": "Utforska appen",
+    "network": "Globalt nätverk",
+    "charities": "För organisationer",
+    "about": "Om oss",
+    "events": "Evenemang och bibliotek",
+    "faq": "Frågor",
+    "contact": "Kontakt",
+    "involved": "Engagera dig",
+    "demo": "Om den här demonstrationen",
+    "cta": "Bli grundande partner",
+    "open": "Öppna menyn",
+    "close": "Stäng menyn",
+    "language": "Språk"
+  },
+  "footer": {
+    "nav": "Sidfot",
+    "line": "En plattform. Många organisationer. En global gemenskap.",
+    "notice": "Den här webbplatsen presenterar en föreslagen plattform. Den är inte en registrerad välgörenhetsorganisation, ingen organisation har gått med ännu och appen är inte i drift. Personer, meddelanden, evenemang och siffror i demonstrationen är påhittade. Verkliga organisationer listas enbart utifrån offentlig information."
+  },
+  "phone": {
+    "label": "Fungerande demonstration av appen",
+    "demo": "Demonstration, exempeldata",
+    "reset": "Börja om",
+    "expand": "Öppna i helskärm",
+    "close": "Stäng appen"
+  },
+  "hero": {
+    "label": "Ett initiativ för den globala stamningsgemenskapen",
+    "title": "Vi binder samman <a>stamningens</a> värld",
+    "text": "Tänk dig en plats där människor som stammar kan hitta stöd, möta andra och upptäcka arbetet hos organisationer världen över. Vi bygger en plattform för att göra det möjligt.",
+    "cta": "Bli grundande partner",
+    "cta2": "Utforska appen",
+    "note": "Ett oberoende initiativ som söker grundande organisationer.",
+    "languages": "Välj appens språk",
+    "languagesHint": "Tryck på en hälsning. Appen byter språk."
+  },
+  "mission": {
+    "statement": "Var du bor, vilket språk du talar och hur ditt liv ser ut ska inte avgöra om du kan få stöd eller hitta andra.",
+    "one": "Organisationer och självhjälpsgrupper gör redan det här arbetet, med omsorg, över hela världen. Mycket av det är svårt att hitta utifrån.",
+    "two": "Vi vill samla det på en flerspråkig plattform, så att fler kan upptäcka det som finns."
+  },
+  "challenge": {
+    "title": "Stödet finns. Det borde vara lättare att hitta.",
+    "text": "En grupp här, en broschyr där, en video som delades en gång i en chatt. Användbar information är spridd över många webbplatser, språk och länder, och de flesta ser bara en liten del.",
+    "evidence": "Stamning är vanligt. <link>Brittiska NHS uppskattar</link> att omkring 1 av 50 vuxna stammar och att omkring 1 av 12 små barn går igenom en period av stamning.",
+    "toggle": "Jämför",
+    "today": "I dag",
+    "together": "Tillsammans",
+    "todayNote": "Ett exempel på var en person kan behöva leta.",
+    "togetherNote": "Samma sju saker, var och en fortfarande skapad av organisationen som gjorde den.",
+    "slips": {
+      "group": {
+        "what": "Kvällsgrupp, andra tisdagen",
+        "where": "På en organisations webbplats"
+      },
+      "leaflet": {
+        "what": "Broschyr för lärare",
+        "where": "I ett väntrum på en klinik"
+      },
+      "post": {
+        "what": "Workshop om anställningsintervjuer",
+        "where": "I ett inlägg på sociala medier"
+      },
+      "newsletter": {
+        "what": "Familjehelg, sista platserna",
+        "where": "I ett medlemsblad"
+      },
+      "chat": {
+        "what": "”Är det någon som vet en grupp på arabiska?”",
+        "where": "I en privat gruppchatt"
+      },
+      "pdf": {
+        "what": "Guide för föräldrar, på franska",
+        "where": "I en pdf, sidan 14"
+      },
+      "talk": {
+        "what": "Samtal med studenter som stammar",
+        "where": "På en videokanal"
+      }
+    }
+  },
+  "model": {
+    "seat": "Alla behåller sin egen plats.",
+    "table": "Vi bygger <a>bordet.</a>",
+    "text": "Genom att samla befintliga organisationer kan vi göra deras gemensamma arbete lättare att hitta, mer tillgängligt och bättre sammankopplat.",
+    "alt": "Ett runt bord sett uppifrån. Runt det sitter organisationer, evenemang, resurser, tjänster, människor som stammar, familjer och likasinnade. Den gemensamma plattformen är bordet i mitten.",
+    "invite": "Det finns en plats för er organisation vid det här bordet.",
+    "hint": "Välj en stol och se vad den bidrar med.",
+    "list": "Läs som lista",
+    "previous": "Föregående stol",
+    "next": "Nästa stol",
+    "seats": {
+      "organisations": {
+        "name": "Välgörenhet och organisationer",
+        "short": "Föreningar",
+        "text": "Bidrar med kunskap, förtroende och många års arbete. De behåller sitt namn, sitt oberoende, sin webbplats och sin gemenskap.",
+        "reach": "Många års lokal kunskap skulle kunna hjälpa människor långt utanför ett enda land."
+      },
+      "events": {
+        "name": "Evenemang",
+        "short": "Evenemang",
+        "text": "Läggs in en gång av arrangören och visas sedan för dem som talar språket, i deras egen tidszon.",
+        "reach": "En kväll i Leeds skulle kunna välkomna någon som lyssnar från Lagos."
+      },
+      "resources": {
+        "name": "Artiklar och guider",
+        "short": "Guider",
+        "text": "Ligger kvar på utgivarens egen webbplats. Plattformen hjälper människor att hitta dem och skickar läsarna dit.",
+        "reach": "En guide som skrivs en gång skulle kunna hittas på många språk."
+      },
+      "services": {
+        "name": "Stödtjänster",
+        "short": "Stöd",
+        "text": "Varje organisation bestämmer vad den erbjuder och om den tar emot förfrågningar. Inget delas utan samtycke.",
+        "reach": "Den som behöver hjälp skulle kunna hitta den som erbjuder det, var de än bor."
+      },
+      "people": {
+        "name": "Människor som stammar",
+        "short": "Människor",
+        "text": "Söker det de vill ha, på det språk de föredrar, utan att behöva ett konto för att titta runt.",
+        "reach": "Ingen behöver leta ensam, eller på ett språk som inte är ens eget."
+      },
+      "families": {
+        "name": "Familjer",
+        "short": "Familjer",
+        "text": "Hittar tydlig information och andra föräldrar som har ställt samma frågor.",
+        "reach": "En förälders fråga skulle kunna hjälpa många andra."
+      },
+      "peers": {
+        "name": "Kontakt med andra",
+        "short": "Andra",
+        "text": "Människor med erfarenheter att dela och människor som gärna vill höra dem, i kontakt bara när båda säger ja.",
+        "reach": "Den som förstår bor kanske på en annan kontinent."
+      }
+    }
+  },
+  "map": {
+    "title": "Bra arbete pågår på <a>alla kontinenter.</a>",
+    "text": "Ambitionen är att länka samman organisationer över länder, språk och gemenskaper. Kartan börjar med det som redan är offentligt och visar hur ett mer komplett nätverk skulle kunna se ut.",
+    "search": "Sök på namn, stad eller land",
+    "count": "{count, plural, =0 {Inga organisationer} one {# organisation} other {# organisationer}}",
+    "results": "Organisationer",
+    "view": "Visning",
+    "back": "Alla organisationer",
+    "where": "Var",
+    "country": "Land",
+    "status": "Uppgift",
+    "type": "Typ av organisation",
+    "meeting": "Hur de träffas",
+    "google": "Öppna i Google Maps",
+    "legend": {
+      "confirmed": "Har skriftligt gått med på att delta. Ingen ännu.",
+      "listed": "En verklig organisation, visad utifrån offentlig information. Inte en partner, och inget stöd är underförstått.",
+      "illustrative": "Påhittad, för att visa hur en fullständig profil skulle kunna se ut."
+    },
+    "more": "Öppna hela katalogen",
+    "pick": "Välj en organisation för att se den i Google Maps"
+  },
+  "tour": {
+    "title": "Ta en rundtur i appen",
+    "text": "Allt i telefonen fungerar. Utforska på egen hand, eller låt rundturen visa sex ställen att börja på.",
+    "play": "Starta rundturen",
+    "pause": "Pausa",
+    "steps": {
+      "discover": {
+        "name": "Hitta organisationer",
+        "text": "Sök på land, språk eller typ av stöd, i en lista eller på en karta."
+      },
+      "events": {
+        "name": "Utforska evenemang",
+        "text": "Se arrangörens tid och din egen, kostnad och tillgänglighet."
+      },
+      "library": {
+        "name": "Hitta information",
+        "text": "Samlingar för föräldrar, studenter och yrkesverksamma, med länkar till originalet."
+      },
+      "community": {
+        "name": "Gå med i gemenskapen",
+        "text": "Samtal utan följarantal eller popularitetspoäng."
+      },
+      "support": {
+        "name": "Be om stöd",
+        "text": "Sju korta frågor, tydliga skäl bakom varje förslag och ditt samtycke innan något delas."
+      },
+      "languages": {
+        "name": "Mötas över språkgränser",
+        "text": "Läs ett inlägg på det språk det skrevs på, eller be om en översättning."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "En kalender, skött av <a>många händer.</a>",
+    "text": "Slipp leta på ett dussin webbplatser och i nyhetsbrev. Varje organisation lägger in sina egna evenemang, och alla kan hitta dem.",
+    "fictional": "Exempelevenemang från påhittade organisationer.",
+    "all": "Alla evenemang och kalendern",
+    "libraryTitle": "Ett bibliotek som leder till källan",
+    "libraryText": "Länkarna är äkta. Var och en leder till organisationen som skrev texten, för deras arbete förtjänar att läsas med deras egna ord."
+  },
+  "communityHome": {
+    "title": "Att bli förstådd utan att behöva förklara",
+    "text": "Människor berättar om en vanlig dag, frågar varandra och tycker olika på ett vänligt sätt. Vissa går i terapi, andra gör det inte. Båda hör hemma här.",
+    "fictional": "Ett påhittat samtal, skrivet för den här demonstrationen.",
+    "peerTitle": "Alltid tydligt vem du pratar med",
+    "peerText": "Stödpersoner delar sina egna erfarenheter. De är inte terapeuter, och appen låter aldrig de två blandas ihop.",
+    "roles": {
+      "member": "Alla som deltar",
+      "peer": "Delar egna erfarenheter",
+      "mentor": "Har gått en utbildning hos en organisation",
+      "charity": "Talar för en organisation",
+      "professional": "Har relevanta kvalifikationer"
+    }
+  },
+  "supportHome": {
+    "title": "Från att leta till att få stöd",
+    "text": "Några frågor i lugn takt leder till organisationer som passar, med skälen bakom varje förslag. Du väljer en, eller ingen alls.",
+    "cta": "Prova stödvägen",
+    "choose": "Du bestämmer vad som delas",
+    "receipt": "Organisationen skulle se",
+    "nothing": "Ingenting alls",
+    "withdraw": "I en riktig tjänst skulle du kunna ändra dig när som helst.",
+    "share": {
+      "need": {
+        "label": "Vad skulle hjälpa",
+        "value": "Att gå med i en grupp"
+      },
+      "language": {
+        "label": "Språk",
+        "value": "Portugisiska"
+      },
+      "region": {
+        "label": "Ungefärligt område",
+        "value": "Sydamerika"
+      },
+      "age": {
+        "label": "Åldersgrupp",
+        "value": "Vuxna"
+      },
+      "contact": {
+        "label": "Hur man svarar",
+        "value": "Via textmeddelande"
+      },
+      "name": {
+        "label": "Namn",
+        "value": "Exempelnamn"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Inte översatt i efterhand. Flerspråkig från början.",
+    "text": "Välj ett språk och läs samma löfte. Både webbplatsen och appen fungerar på tjugoen språk, och fler kan läggas till.",
+    "choose": "Visa på det här språket",
+    "note": "Översättningarna är utkast och behöver granskas av någon som talar varje språk. Information om vård, samtycke och säkerhet skulle alltid kontrolleras av en människa före publicering."
+  },
+  "benefits": {
+    "title": "Ert arbete. Större räckvidd. En starkare <a>global gemenskap.</a>",
+    "text": "Organisationer för stamning världen över erbjuder redan ovärderligt stöd, material och möjligheter. Vår ambition är att samla arbetet på en tillgänglig plattform, så att fler kan upptäcka det stöd som finns.",
+    "gainTitle": "Vad deltagande kan ge",
+    "gain": {
+      "visible": {
+        "name": "Att bli hittad",
+        "text": "Någon som söker på ert språk eller i närheten kan hitta er utan att redan känna till namnet."
+      },
+      "events": {
+        "name": "Att fylla en lokal",
+        "text": "Evenemang läggs in en gång och syns i den gemensamma kalendern, hos följare och i sökningar."
+      },
+      "reach": {
+        "name": "Att bli läst",
+        "text": "Era guider ligger kvar på er webbplats och når läsare som ert nyhetsbrev inte når."
+      },
+      "enquiries": {
+        "name": "Bättre förberedda förfrågningar",
+        "text": "Människor kommer med kunskap om vad ni erbjuder, och har valt att dela sin fråga."
+      },
+      "learn": {
+        "name": "Samarbete med andra",
+        "text": "Hitta organisationer som arbetar med samma frågor, och planera kampanjer eller evenemang tillsammans."
+      }
+    },
+    "notTitle": "Vad det inte innebär",
+    "not": {
+      "independence": "Att ge upp sitt oberoende eller sin identitet",
+      "website": "Att ersätta er webbplats",
+      "ownership": "Att förlora äganderätten till ert material",
+      "services": "Att lämna över kontrollen över era tjänster",
+      "data": "Att dela konfidentiella uppgifter automatiskt",
+      "money": "Att ta på sig ett ekonomiskt åtagande"
+    },
+    "honest": "Vi kan inte lova fler människor, mer pengar eller ett visst antal förfrågningar, och vi tänker inte låtsas att vi kan."
+  },
+  "dashboard": {
+    "title": "Er organisation, i era händer",
+    "text": "En fungerande demonstration av vad en deltagande organisation skulle kunna sköta. Skapa ett evenemang så syns det i telefonen på den här sidan.",
+    "englishOnly": "Demonstrationen finns än så länge bara på engelska.",
+    "cta": "Prova panelen"
+  },
+  "invitation": {
+    "title": "Var med och forma framtidens globala stöd vid stamning.",
+    "text": "Ingen grundande partner är bekräftad ännu. Det är poängen med inbjudan: att forma plattformen med de organisationer som känner gemenskapen bäst.",
+    "cta": "Anmäl intresse",
+    "cta2": "Vad det innebär för organisationer",
+    "can": {
+      "feedback": "Ge synpunkter på förslaget",
+      "needs": "Berätta om behov som inte möts",
+      "safety": "Ge råd om tillgänglighet och säkerhet",
+      "tools": "Hjälp till att forma verktygen organisationer skulle använda",
+      "pilot": "Gå med i ett framtida pilotprojekt om båda parter är överens"
+    },
+    "none": "Att utforska detta tillsammans innebär inget åtagande."
+  },
+  "founder": {
+    "title": "Det började med en enkel fråga",
+    "role": "Grundare",
+    "photo": "Foto kommer",
+    "more": "Mer om grundaren"
+  },
+  "faq": {
+    "title": "Rimliga frågor",
+    "text": "När något inte är bestämt ännu säger vi det.",
+    "open": "Inte bestämt ännu",
+    "all": "Läs alla frågor"
+  },
+  "form": {
+    "title": "Börja ett samtal",
+    "text": "Berätta vem du är och vad som intresserar dig. Det tar omkring två minuter och förbinder dig inte till något.",
+    "after": {
+      "one": "Vi läser det du skickar och svarar personligen.",
+      "two": "Vi pratas vid, skriftligt eller i samtal, som det passar dig bäst.",
+      "three": "Du bestämmer om det är värt att gå vidare."
+    },
+    "or": "Eller skriv till",
+    "demoNotice": "Formuläret är en demonstration. Inget du skriver skickas eller sparas.",
+    "organisation": "Organisation",
+    "country": "Land",
+    "website": "Webbplats",
+    "contactName": "Ditt namn",
+    "role": "Din roll",
+    "email": "E-postadress",
+    "language": "Önskat språk",
+    "interests": "Vad vill du prata om?",
+    "interest": {
+      "listing": "Lista vår organisation",
+      "events": "Sprida evenemang",
+      "resources": "Dela resurser",
+      "enquiries": "Ta emot förfrågningar om stöd",
+      "community": "Samarbeta med gemenskapen",
+      "pilot": "Delta i ett pilotprojekt",
+      "feedback": "Ge synpunkter",
+      "international": "Internationella partnerskap"
+    },
+    "message": "Något du vill tillägga",
+    "optional": "Frivilligt",
+    "consent": "Jag godkänner att uppgifterna används för att svara på denna intresseanmälan.",
+    "privacyDemo": "I demonstrationen stannar uppgifterna i den här webbläsarfliken och försvinner när du stänger den.",
+    "privacyLive": "Dina uppgifter används bara för att svara dig. De lämnas inte vidare, och du kan be oss radera dem.",
+    "submit": "Skicka",
+    "submitDemo": "Slutför demonstrationen",
+    "error": {
+      "organisation": "Ange organisationens namn.",
+      "country": "Ange ett land.",
+      "website": "Ange en webbadress som example.org, eller lämna fältet tomt.",
+      "contactName": "Ange ditt namn.",
+      "role": "Ange din roll.",
+      "email": "Ange en e-postadress som name@example.org.",
+      "interests": "Välj minst en sak.",
+      "consent": "Kryssa i rutan så att vi kan svara."
+    },
+    "demoTitle": "Inget har skickats",
+    "demoText": "Formuläret fungerar, men är inte kopplat till någon inkorg ännu. Du kan spara en kopia av det du skrev.",
+    "sentTitle": "Tack. Ditt meddelande har skickats.",
+    "sentText": "Vi svarar till e-postadressen du angav.",
+    "failedTitle": "Ditt meddelande gick inte iväg",
+    "failedText": "Något gick fel på vägen. Spara en kopia nedan och försök igen.",
+    "download": "Ladda ner en kopia",
+    "byEmail": "Skicka med e-post",
+    "again": "Tillbaka till formuläret",
+    "subject": "Intresseanmälan"
+  },
+  "eventsPage": {
+    "title": "Evenemang och bibliotek",
+    "text": "Allt på ett ställe, vem som än arrangerar. Tider visas i din egen tidszon.",
+    "type": "Typ av evenemang",
+    "near": "Land",
+    "date": "När",
+    "week": "Närmaste 7 dagarna",
+    "fortnight": "Närmaste 14 dagarna",
+    "month": "Närmaste 30 dagarna",
+    "fictional": "Alla evenemang här är påhittade exempel från påhittade organisationer.",
+    "count": "{count, plural, =0 {Inga evenemang} one {# evenemang} other {# evenemang}}",
+    "previous": "Föregående månad",
+    "next": "Nästa månad",
+    "close": "Stäng",
+    "libraryTitle": "Bibliotek",
+    "libraryText": "Texter med länk leder till originalet på utgivarens webbplats. Exempel är märkta.",
+    "collections": "Samlingar"
+  },
+  "vision": {
+    "title": "En värld där ingen som stammar är ensam.",
+    "text": "Vårt uppdrag är att förena den globala stamningsgemenskapen genom en flerspråkig plattform som gör information, evenemang, kontakter och stöd lättare att nå, var människor än bor.",
+    "principlesTitle": "Våra principer",
+    "principles": {
+      "collaboration": {
+        "name": "Samarbete före konkurrens",
+        "text": "Vi samlar befintliga organisationer och ger deras arbete erkännande."
+      },
+      "connection": {
+        "name": "Länka samman, inte ersätta",
+        "text": "Organisationer behåller sin identitet, sina tjänster och sina relationer."
+      },
+      "borders": {
+        "name": "Inga gränser",
+        "text": "En onlinegrupp på en annan kontinent kan vara den rätta."
+      },
+      "respect": {
+        "name": "Alla erfarenheter räknas",
+        "text": "Det finns inte ett enda sätt att stamma, eller att känna inför det. Ingen här behöver lagas."
+      },
+      "languages": {
+        "name": "Alla språk räknas",
+        "text": "Lokala språk och kulturer kommer först, och översättning är bron."
+      },
+      "judgement": {
+        "name": "Stöd utan att döma",
+        "text": "Människor väljer vad de vill ha, även om det är ingenting alls."
+      }
+    },
+    "dayTitle": "En dag i gemenskapen",
+    "dayText": "Fem påhittade situationer. De är inte vittnesmål, och personerna är inte verkliga."
+  },
+  "appPage": {
+    "safeTitle": "Trygghet först",
+    "safeText": "En aktiv gemenskap skulle kunna samla människor i många åldrar. Det här är krav på en framtida tjänst. De är ännu inte byggda eller godkända.",
+    "safeLink": "Vad som är verkligt och vad som är exempel",
+    "safe": {
+      "age": "Åldersanpassade upplevelser, med lämplig ålderskontroll",
+      "moderation": "Utbildade moderatorer, och möjlighet att anmäla och blockera i varje samtal",
+      "messaging": "Meddelanden bara med samtycke, och aldrig mellan vuxna och barn",
+      "location": "Aldrig en exakt plats",
+      "peers": "Utbildning och handledning för varje stödperson",
+      "escalation": "Tydliga steg för att ta upp oro kring säkerhet och få akut hjälp"
+    }
+  },
+  "networkPage": {
+    "correct": "Om du företräder en organisation som visas här och vill ändra eller ta bort något, hör av dig till oss."
+  },
+  "charitiesPage": {
+    "phoneTitle": "Och det här skulle människor se",
+    "phoneText": "Telefonen och panelen delar samma exempeldata. Publicera ett evenemang ovan och leta sedan upp det under Evenemang här."
+  },
+  "contactPage": {
+    "title": "Kontakta oss",
+    "text": "Det här är ett litet, oberoende initiativ. Meddelanden läses av grundaren.",
+    "charity": "Du arbetar för en organisation",
+    "charityText": "Intresseformuläret är det bästa stället att börja på.",
+    "charityCta": "Anmäl intresse",
+    "write": "Du vill hellre skriva",
+    "noEmail": "En e-postadress publiceras här inom kort.",
+    "support": "Du söker stöd",
+    "supportText": "Plattformen är inte i drift ännu, så vi kan inte själva erbjuda stöd. Katalogen listar organisationer som kanske kan.",
+    "supportCta": "Se katalogen",
+    "urgent": "Det är akut",
+    "urgentText": "Den här webbplatsen är inte en larmtjänst. Vid en nödsituation, ring larmnumret där du befinner dig."
+  },
+  "photos": {
+    "note": "Illustrativt fotografi",
+    "laugh": "Två personer på golvet skrattar tillsammans medan en tredje läser bakom dem",
+    "dawn": "Fyra vänner med armarna om varandra ser solen gå upp",
+    "hands": "Två personer sitter nära varandra och pratar med knäppta händer",
+    "friends": "Tre vänner sitter på en stenmur och skrattar, med dimhöljd skog bakom"
+  },
+  "directory": {
+    "title": "Hitta stöd, <a>land för land.</a>",
+    "text": "Välj ett land för att se organisationerna där och hur du når dem.",
+    "search": "Sök land eller organisation",
+    "all": "Alla länder",
+    "profile": "Visa profil",
+    "contact": "Kontakt",
+    "email": "E-post",
+    "phone": "Telefon",
+    "helpline": "Hjälplinje",
+    "address": "Adress",
+    "form": "Kontaktformulär",
+    "openForm": "Öppna formuläret",
+    "about": "I korthet",
+    "noContact": "Inga kontaktuppgifter som vi kunnat bekräfta från organisationen själv.",
+    "checked": "Offentlig information, kontrollerad i januari 2027.",
+    "more": "Mer i {place}",
+    "none": "Inget matchar sökningen.",
+    "correctLink": "Begär en rättelse",
+    "map": "Visa på kartan"
+  }
+}

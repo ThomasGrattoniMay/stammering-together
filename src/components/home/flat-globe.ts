@@ -27,16 +27,15 @@ export function flatGlobe(canvas: HTMLCanvasElement, still: boolean) {
     let spin = -18 * rad, size = 0, frame = 0, last = 0, visible = false, drag: number | null = null;
 
     const draw = (now: number) => {
-      const light = document.documentElement.dataset.theme === "light";
-      const rgb = light ? "20,43,58" : "150,178,200", warm = light ? "178,128,20" : "246,221,130", line = light ? "23,92,96" : "127,209,192";
+      const rgb = "150,178,200", warm = "246,221,130", line = "127,209,192";
       const cs = Math.cos(spin), ss = Math.sin(spin), R = size * 0.455, c = size / 2;
       const turn = ([x, y, z]: Vec): Vec => { const x1 = x * cs + z * ss, z1 = z * cs - x * ss; return [c + x1 * R, c - (y * ct - z1 * st) * R, y * st + z1 * ct]; };
       g.clearRect(0, 0, size, size);
       const fill = g.createRadialGradient(c, c - R * 0.7, R * 0.1, c, c, R);
-      if (light) { fill.addColorStop(0, "#ffffff"); fill.addColorStop(1, "#e9eee9"); } else { fill.addColorStop(0, "#1a2a38"); fill.addColorStop(1, "#0a1018"); }
+      fill.addColorStop(0, "#1a2a38"); fill.addColorStop(1, "#0a1018");
       g.fillStyle = fill; g.beginPath(); g.arc(c, c, R, 0, 7); g.fill();
       const air = g.createRadialGradient(c, c, R * 0.97, c, c, size / 2);
-      air.addColorStop(0, `rgba(${line},${light ? 0.16 : 0.3})`); air.addColorStop(1, `rgba(${line},0)`);
+      air.addColorStop(0, `rgba(${line},${0.3})`); air.addColorStop(1, `rgba(${line},0)`);
       g.fillStyle = air; g.beginPath(); g.arc(c, c, size / 2, 0, 2 * Math.PI); g.moveTo(c + R, c); g.arc(c, c, R, 0, 2 * Math.PI, true); g.fill();
       g.beginPath(); g.arc(c, c, R, 0, 2 * Math.PI);
       g.strokeStyle = `rgba(${rgb},.28)`; g.lineWidth = 1; g.stroke();
@@ -70,8 +69,7 @@ export function flatGlobe(canvas: HTMLCanvasElement, still: boolean) {
     const up = () => { drag = null; };
     const resize = new ResizeObserver(fit);
     const seen = new IntersectionObserver(([e]) => { visible = e!.isIntersecting; if (visible) wake(); });
-    const theme = new MutationObserver(wake);
-    resize.observe(canvas); seen.observe(canvas); theme.observe(document.documentElement, { attributeFilter: ["data-theme"] });
+    resize.observe(canvas); seen.observe(canvas);
     canvas.addEventListener("pointerdown", down); canvas.addEventListener("pointermove", move); canvas.addEventListener("pointerup", up); canvas.addEventListener("pointercancel", up);
-    return () => { cancelAnimationFrame(frame); resize.disconnect(); seen.disconnect(); theme.disconnect(); canvas.removeEventListener("pointerdown", down); canvas.removeEventListener("pointermove", move); canvas.removeEventListener("pointerup", up); canvas.removeEventListener("pointercancel", up); };
+    return () => { cancelAnimationFrame(frame); resize.disconnect(); seen.disconnect(); canvas.removeEventListener("pointerdown", down); canvas.removeEventListener("pointermove", move); canvas.removeEventListener("pointerup", up); canvas.removeEventListener("pointercancel", up); };
 }

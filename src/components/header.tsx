@@ -5,7 +5,6 @@ import { Dialog } from "radix-ui";
 import { Menu, X } from "lucide-react";
 import { Link, usePathname } from "@/i18n/routing";
 import { Wordmark } from "./brand";
-import { ThemeToggle } from "./theme-toggle";
 import { LanguageMenu } from "./language-menu";
 
 export const mainNav = [["/vision", "vision"], ["/app", "app"], ["/network", "network"], ["/for-charities", "charities"], ["/founder", "about"]] as const;
@@ -35,7 +34,6 @@ export function Header() {
           </ul>
         </nav>
         <LanguageMenu className="max-sm:hidden" />
-        <ThemeToggle />
         <Link href="/get-involved" className="btn btn-ink !min-h-11 !px-4 !text-[15px] whitespace-nowrap max-md:!hidden">{t("cta")}</Link>
         <Dialog.Root open={open} onOpenChange={setOpen}>
           <Dialog.Trigger aria-label={t("open")} className="grid size-11 place-items-center rounded-lg hover:bg-sage xl:hidden"><Menu className="size-6" aria-hidden /></Dialog.Trigger>

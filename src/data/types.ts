@@ -36,6 +36,8 @@ export interface Organisation {
   city?: string;
   lat?: number;
   lng?: number;
+  /** The street address as a map should look it up. Left out when only a town or a post box is known. */
+  pin?: string;
   summary: string;
   mission?: string;
   languages: string[];
