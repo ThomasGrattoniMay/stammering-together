@@ -18,7 +18,7 @@ export function MapSection() {
 export function DashboardSection() {
   const t = useTranslations("dashboard");
   return (
-    <section id="dashboard" className="bg-sage py-20 lg:py-28"><div className="wrap"><div className="mb-10 max-w-2xl"><h2 className="h2">{t("title")}</h2><p className="lead mt-5">{t("text")}</p></div><Dashboard /></div></section>
+    <section id="dashboard" className="border-t border-line bg-paper py-20 lg:py-28"><div className="wrap"><div className="mb-10 max-w-2xl"><h2 className="h2">{t("title")}</h2><p className="lead mt-5">{t("text")}</p></div><Dashboard /></div></section>
   );
 }
 

@@ -1,4 +1,4 @@
-# Stammering Together (working title)
+# StamConnect
 
 A demonstration website for a proposed multilingual platform that connects stammering charities, people who stammer and their families around the world. It is made for conversations with charities that might become founding collaborators.
 
@@ -52,7 +52,7 @@ On GitHub Pages, add these under Settings > Secrets and variables > Actions > Va
 2. Create an API key. Under application restrictions choose **Websites** and add your site's address. Under API restrictions choose **Maps JavaScript API** only.
 3. Put the key in `NEXT_PUBLIC_GOOGLE_MAPS_API_KEY` and redeploy. Set a daily quota and a budget alert so that costs cannot surprise you.
 
-Without a key, or if Google refuses it, the site uses its own map (MapLibre with public domain outlines). Markers, filters and country selection work the same way in both.
+**Without a key** the site still shows Google Maps, in Google's own embeddable frame. Choosing an organisation or a country moves that map and drops a pin. The frame shows one place at a time and is not covered by Google's developer documentation, so **All pins** opens the site's own map (MapLibre with public domain outlines) with every organisation on it. **With a key**, every pin sits on Google's map and the switch disappears.
 
 ### Name, founder and partners
 

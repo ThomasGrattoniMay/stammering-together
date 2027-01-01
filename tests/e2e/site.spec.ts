@@ -27,7 +27,7 @@ test.describe("pages", () => {
     await page.emulateMedia({ reducedMotion: "reduce" });
     await page.goto(at("en", path));
     await expect(page.locator("h1")).toHaveCount(1);
-    await expect(page).toHaveTitle(/Stammering Together/);
+    await expect(page).toHaveTitle(/StamConnect/);
     await expect(page.locator('meta[name="description"]')).toHaveAttribute("content", /.{30,}/);
     await page.evaluate(async () => { for (let y = 0; y < document.body.scrollHeight; y += 700) { scrollTo(0, y); await new Promise((r) => setTimeout(r, 40)); } });
     await page.waitForTimeout(500);
@@ -157,12 +157,29 @@ test.describe("phone", () => {
   });
 });
 
+test.describe("theme", () => {
+  for (const path of ["", "network", "events", "get-involved"]) test(`light theme on /${path} is remembered and accessible`, async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto(at("en", path));
+    await expect(async () => { await page.getByRole("button", { name: "Light or dark" }).click(); await expect(page.locator("html")).toHaveAttribute("data-theme", "light", { timeout: 500 }); }).toPass();
+    await page.reload();
+    await expect(page.locator("html")).toHaveAttribute("data-theme", "light");
+    await page.waitForTimeout(500);
+    const { violations } = await new AxeBuilder({ page }).withTags(["wcag2a", "wcag2aa", "wcag21aa", "wcag22aa"]).analyze();
+    expect(violations.map((v) => `${v.id}: ${v.nodes.slice(0, 4).map((n) => `${n.target} ${n.any[0]?.message ?? ""}`).join(" | ")}`)).toEqual([]);
+  });
+});
+
 test.describe("map", () => {
   test("search, selection and keyboard", async ({ page }) => {
     await page.goto(at("en", "network"));
-    await expect(page.locator("[data-provider=open]")).toBeVisible();
+    const google = page.locator("iframe[data-provider=google-embed]");
+    await expect(google).toBeVisible();
     await page.getByRole("searchbox").fill("STAMMA");
     await page.locator("main li button").filter({ hasText: "STAMMA" }).first().click();
+    await expect(google).toHaveAttribute("src", /q=.*STAMMA/);
+    await page.getByRole("button", { name: "All pins" }).filter({ visible: true }).click();
+    await expect(page.locator("[data-provider=open]")).toBeVisible();
     await expect(page.getByText(/not a partner/i).first()).toBeVisible();
     await expect(page.getByRole("link", { name: /Google Maps/ })).toHaveAttribute("href", /google\.com\/maps/);
   });
@@ -199,6 +216,8 @@ test.describe("charity dashboard", () => {
   test("a published event appears in the phone", async ({ page }) => {
     await page.goto(at("en", "for-charities"));
     const board = page.getByTestId("dashboard");
+    /* The dashboard loads when its section comes near. */
+    await page.getByRole("heading", { name: /in your hands/ }).scrollIntoViewIfNeeded();
     await board.scrollIntoViewIfNeeded();
     await board.getByRole("navigation").getByRole("button", { name: "Events" }).click();
     await board.getByRole("button", { name: "Create an event" }).click();
@@ -214,6 +233,8 @@ test.describe("charity dashboard", () => {
   test("every section opens without accessibility violations", async ({ page }) => {
     await page.goto(at("en", "for-charities"));
     const board = page.getByTestId("dashboard");
+    /* The dashboard loads when its section comes near. */
+    await page.getByRole("heading", { name: /in your hands/ }).scrollIntoViewIfNeeded();
     await board.scrollIntoViewIfNeeded();
     const buttons = board.getByRole("navigation").getByRole("button");
     await expect(buttons).toHaveCount(9);

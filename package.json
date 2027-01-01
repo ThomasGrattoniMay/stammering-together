@@ -1,5 +1,5 @@
 {
-  "name": "stammering-together",
+  "name": "stamconnect",
   "version": "0.1.0",
   "private": true,
   "description": "Demonstration website for a proposed global stammering community platform",
@@ -43,6 +43,7 @@
     "@types/react-dom": "^19.3.0",
     "@types/supercluster": "^7.1.3",
     "@types/topojson-client": "^3.1.5",
+    "d3-geo": "^3.1.2",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
     "serve": "^14.2.8",

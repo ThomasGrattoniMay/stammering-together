@@ -5,6 +5,7 @@ import { Dialog } from "radix-ui";
 import { Menu, X } from "lucide-react";
 import { Link, usePathname } from "@/i18n/routing";
 import { Wordmark } from "./brand";
+import { ThemeToggle } from "./theme-toggle";
 import { LanguageMenu } from "./language-menu";
 
 export const mainNav = [["/vision", "vision"], ["/app", "app"], ["/network", "network"], ["/for-charities", "charities"], ["/founder", "about"]] as const;
@@ -22,23 +23,24 @@ export function Header() {
     return () => window.removeEventListener("scroll", on);
   }, []);
   return (
-    <header className={`sticky top-0 z-50 bg-ivory transition-[border-color] ${scrolled ? "border-b border-line" : "border-b border-transparent"}`}>
+    <header className={`sticky top-0 z-50 bg-ground/85 backdrop-blur-xl transition-[border-color] ${scrolled ? "border-b border-line" : "border-b border-transparent"}`}>
       <div className={`wrap flex items-center gap-3 transition-[height] duration-200 ${scrolled ? "h-16" : "h-20"}`}>
         <Link href="/" className="me-auto"><Wordmark /></Link>
         <nav aria-label={t("main")} className="hidden xl:block">
           <ul className="flex items-center gap-1">
             {mainNav.map(([href, key]) => {
               const on = pathname.startsWith(href);
-              return <li key={href}><Link href={href} aria-current={on ? "page" : undefined} className={`inline-flex min-h-11 items-center px-2.5 text-[15px] whitespace-nowrap font-medium underline-offset-[7px] hover:underline ${on ? "underline decoration-straw-deep decoration-[3px]" : ""}`}>{t(key)}</Link></li>;
+              return <li key={href}><Link href={href} aria-current={on ? "page" : undefined} className={`inline-flex min-h-11 items-center px-2.5 text-[14.5px] whitespace-nowrap font-medium hover:text-ink ${on ? "text-ink underline decoration-gold decoration-2 underline-offset-8" : "text-charcoal"}`}>{t(key)}</Link></li>;
             })}
           </ul>
         </nav>
         <LanguageMenu className="max-sm:hidden" />
+        <ThemeToggle />
         <Link href="/get-involved" className="btn btn-ink !min-h-11 !px-4 !text-[15px] whitespace-nowrap max-md:!hidden">{t("cta")}</Link>
         <Dialog.Root open={open} onOpenChange={setOpen}>
           <Dialog.Trigger aria-label={t("open")} className="grid size-11 place-items-center rounded-lg hover:bg-sage xl:hidden"><Menu className="size-6" aria-hidden /></Dialog.Trigger>
           <Dialog.Portal>
-            <Dialog.Content aria-describedby={undefined} className="fixed inset-0 z-[70] flex flex-col overflow-y-auto bg-ivory outline-none">
+            <Dialog.Content aria-describedby={undefined} className="fixed inset-0 z-[70] flex flex-col overflow-y-auto bg-ground outline-none">
               <div className="wrap flex h-20 shrink-0 items-center"><Dialog.Title className="me-auto"><Wordmark /></Dialog.Title><Dialog.Close aria-label={t("close")} className="grid size-11 place-items-center rounded-lg hover:bg-sage"><X className="size-6" aria-hidden /></Dialog.Close></div>
               <nav aria-label={t("main")} className="wrap flex-1 pt-4">
                 <ul>{[...mainNav, ...more].map(([href, key]) => <li key={href} className="border-b border-line"><Link href={href} onClick={() => setOpen(false)} aria-current={pathname.startsWith(href) ? "page" : undefined} className="flex min-h-15 items-center text-[1.55rem] font-medium tracking-[-0.025em]">{t(key)}</Link></li>)}</ul>

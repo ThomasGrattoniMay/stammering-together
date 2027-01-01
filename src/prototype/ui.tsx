@@ -108,7 +108,7 @@ export function Monogram({ name, size = 40, round }: { name: string; size?: numb
   const words = name.replace(/\(.*?\)|\b(the|for|of|des|das|und|who|association|member)\b/gi, "").split(/[\s,]+/).filter(Boolean);
   const initials = ((words[0]?.[0] ?? "") + (words[1]?.[0] ?? "")).toUpperCase();
   const hash = [...name].reduce((n, ch) => n + ch.charCodeAt(0), 0);
-  return <span aria-hidden className={cx("grid shrink-0 place-items-center font-semibold", round ? "rounded-full" : "rounded-[10px]", tints[hash % tints.length])} style={{ width: size, height: size, fontSize: size * 0.36 }}>{initials}</span>;
+  return <span aria-hidden className={cx("light grid shrink-0 place-items-center font-semibold", round ? "rounded-full" : "rounded-[10px]", tints[hash % tints.length])} style={{ width: size, height: size, fontSize: size * 0.36 }}>{initials}</span>;
 }
 
 export function DateBlock({ date, tag }: { date: Date | null; tag: string }) {

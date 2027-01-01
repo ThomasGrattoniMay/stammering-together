@@ -11,6 +11,8 @@ import { filterOrganisations, type OrganisationFilter } from "@/lib/filters";
 import { useNames, useNearViewport } from "@/lib/hooks";
 import { Monogram } from "@/prototype/ui";
 import { Select } from "./select";
+import { GoogleEmbed } from "@/map/google-embed";
+import { siteConfig } from "@/config/site";
 
 const WorldMap = dynamic(() => import("@/map/world-map").then((m) => m.WorldMap), { ssr: false, loading: () => <div className="h-full bg-sage" /> });
 
@@ -26,13 +28,22 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
   const [filter, setFilter] = useState<OrganisationFilter>({});
   const [selected, setSelected] = useState<string | null>(null);
   const [view, setView] = useState<"map" | "list">("map");
+  /* With a Google key the full map, pins included, is Google's. Without one, Google's frame and the pin map sit side by side. */
+  const keyed = Boolean(siteConfig.maps.googleApiKey);
+  const [google, setGoogle] = useState(!keyed);
   const [ref, near] = useNearViewport<HTMLDivElement>("600px");
   const patch = (p: OrganisationFilter) => { setFilter((f) => ({ ...f, ...p })); setSelected(null); };
   const list = useMemo(() => filterOrganisations(organisations, filter, names.country), [filter, names]);
   const current = selected ? organisationById.get(selected) : null;
   const any = { value: "", label: a("common.any") };
+  const countryName = (code?: string | null) => (code ? names.country(code) : null);
   const active = Object.values(filter).some(Boolean);
 
+  const views: [string, boolean, () => void][] = [
+    ...(keyed ? [] : [["Google Maps", view === "map" && google, () => { setView("map"); setGoogle(true); }] as [string, boolean, () => void]]),
+    [keyed ? a("discover.map") : t("pins"), view === "map" && !google, () => { setView("map"); setGoogle(false); }],
+    [a("discover.list"), view === "list", () => setView("list")],
+  ];
   return (
     <div ref={ref}>
       {detailed && (
@@ -43,10 +54,10 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
           <Select label={t("type")} value={filter.type ?? ""} onChange={(v) => patch({ type: v as OrganisationType })} options={[any, ...(["charity", "self-help", "clinical", "umbrella", "online"] as const).map((x) => ({ value: x, label: a(`orgType.${x}`) }))]} />
         </div>
       )}
-      <div className="mb-3 flex rounded-xl border border-ink/25 p-1 lg:hidden" role="group" aria-label={t("view")}>
-        {(["map", "list"] as const).map((v) => <button key={v} type="button" aria-pressed={view === v} onClick={() => setView(v)} className={`min-h-11 flex-1 rounded-lg text-[15px] font-semibold ${view === v ? "bg-ink text-white" : ""}`}>{a(`discover.${v}`)}</button>)}
+      <div className="mb-3 flex rounded-full border border-line p-1 lg:hidden" role="group" aria-label={t("view")}>
+        {views.map(([label, on, choose]) => <button key={label} type="button" aria-pressed={on} onClick={choose} className={`min-h-11 flex-1 rounded-full px-2 text-[15px] font-semibold ${on ? "bg-solid text-on-solid" : ""}`}>{label}</button>)}
       </div>
-      <div className="grid overflow-hidden rounded-2xl border border-line bg-white lg:h-[680px] lg:grid-cols-[370px_minmax(0,1fr)]">
+      <div className="grid overflow-hidden rounded-3xl border border-line bg-paper lg:h-[700px] lg:grid-cols-[370px_minmax(0,1fr)]">
         <div className="flex min-h-0 flex-col border-line max-lg:border-b lg:border-e">
           <div className="space-y-3 border-b border-line p-4">
             <div className="relative">
@@ -61,7 +72,7 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
             </div>
             <p className="flex min-h-6 items-center justify-between text-[14px] text-muted" aria-live="polite"><span>{t("count", { count: list.length })}{filter.country && <> · <strong className="font-semibold text-ink">{names.country(filter.country)}</strong></>}</span>{active && <button type="button" onClick={() => { setFilter({}); setSelected(null); }} className="link -my-2 py-2 text-[14px]">{a("common.clear")}</button>}</p>
           </div>
-          <div className={`min-h-0 flex-1 overflow-y-auto ${view === "map" && !current ? "max-lg:hidden" : "max-lg:max-h-[30rem]"}`} tabIndex={0} role="region" aria-label={t("results")}>
+          <div className={`min-h-0 flex-1 overflow-y-auto ${view === "map" && !current && !google ? "max-lg:hidden" : "max-lg:max-h-[30rem]"}`} tabIndex={0} role="region" aria-label={t("results")}>
             {current ? (
               <article className="p-5">
                 <button type="button" onClick={() => setSelected(null)} className="-ms-1 inline-flex min-h-10 items-center gap-1.5 text-[14px] font-medium text-teal"><ArrowLeft className="size-4 rtl:-scale-x-100" aria-hidden />{t("back")}</button>
@@ -92,7 +103,14 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
           </div>
         </div>
         <div className={`relative min-h-[440px] max-lg:h-[62vh] ${view === "list" ? "max-lg:hidden" : ""} max-lg:order-first`}>
-          {near && <WorldMap organisations={list} selectedId={selected} selectedCountry={current?.country ?? (filter.country || null)} language={localeInfo[locale].tag} className="h-full"
+          {near && google && <GoogleEmbed organisation={current} country={countryName(current?.country ?? filter.country)} language={localeInfo[locale].tag} title={`Google Maps: ${current?.name ?? a("map.label")}`} className="absolute inset-0 size-full" />}
+          {!keyed && (
+            <div className="light absolute start-1/2 top-3 z-10 hidden lg:flex -translate-x-1/2 rounded-full bg-white p-1 text-ink shadow-[0_6px_20px_rgb(0_0_0/0.25)] rtl:translate-x-1/2" role="group" aria-label={a("discover.map")}>
+              {[true, false].map((g) => <button key={String(g)} type="button" aria-pressed={google === g} onClick={() => setGoogle(g)} className={`min-h-10 rounded-full px-4 text-[14px] font-semibold whitespace-nowrap ${google === g ? "bg-solid text-on-solid" : "hover:bg-sage"}`}>{g ? "Google Maps" : t("pins")}</button>)}
+            </div>
+          )}
+          {google && !current && !filter.country && <p className="light pointer-events-none absolute inset-x-4 bottom-10 z-10 mx-auto w-fit max-w-[80%] rounded-2xl bg-white px-4 py-2.5 text-center text-[14px] font-medium text-ink shadow-[0_6px_20px_rgb(0_0_0/0.25)]">{t("pick")}</p>}
+          {near && !google && <WorldMap organisations={list} selectedId={selected} selectedCountry={current?.country ?? (filter.country || null)} language={localeInfo[locale].tag} className="h-full"
             onSelect={setSelected} onSelectCountry={(c) => { setFilter((f) => ({ ...f, country: f.country === c ? "" : c, region: "" })); setSelected(null); setView("map"); }}
             labels={{ zoomIn: a("map.zoomIn"), zoomOut: a("map.zoomOut"), world: a("map.world"), map: a("map.label"), failed: a("map.failed"), cluster: (n) => a("map.cluster", { count: n }) }} />}
         </div>

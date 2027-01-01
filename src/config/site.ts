@@ -7,7 +7,7 @@ const onVercel = process.env.NEXT_PUBLIC_VERCEL_PROJECT_PRODUCTION_URL;
  */
 export const siteConfig = {
   /** Working title only. Not an established or registered brand. */
-  name: "Stammering Together",
+  name: "StamConnect",
   nameIsProvisional: true,
   url: (process.env.NEXT_PUBLIC_SITE_URL || (onVercel ? `https://${onVercel}` : "http://localhost:3000")).replace(/\/$/, ""),
   basePath: process.env.NEXT_PUBLIC_BASE_PATH || "",

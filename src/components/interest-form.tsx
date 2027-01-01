@@ -58,7 +58,7 @@ export function InterestForm() {
   ].filter(Boolean).join("\n");
 
   if (result) return (
-    <div ref={panel} tabIndex={-1} role="status" className="border-2 border-ink bg-white p-7 outline-none sm:p-9">
+    <div ref={panel} tabIndex={-1} role="status" className="rounded-3xl border border-line bg-paper p-7 outline-none sm:p-9">
       <h3 className="h3">{t(`${result.state}Title`)}</h3>
       <p className="mt-3">{t(`${result.state}Text`)}</p>
       {result.state !== "sent" && <pre className="mt-5 max-h-64 overflow-auto bg-sage p-4 font-sans text-[14.5px] leading-relaxed whitespace-pre-wrap">{summary(result.data)}</pre>}
@@ -111,7 +111,7 @@ function Field({ id, label, optional, error, registration, ...rest }: { id: stri
 export function InterestSection({ headingLevel: H = "h2" }: { headingLevel?: "h1" | "h2" }) {
   const t = useTranslations("form");
   return (
-    <section id="interest" className="border-t border-line bg-white py-20 lg:py-28">
+    <section id="interest" className="border-t border-line bg-paper py-20 lg:py-28">
       <div className="wrap grid gap-12 lg:grid-cols-[5fr_7fr] lg:gap-20">
         <div><H className={H === "h1" ? "h1" : "h2"}>{t("title")}</H><p className="lead mt-6">{t("text")}</p>
           <ol className="mt-8 border-t border-line">{(["one", "two", "three"] as const).map((k, i) => <li key={k} className="flex gap-4 border-b border-line py-4"><span className="font-serif text-[1.2rem] text-teal">{i + 1}</span>{t(`after.${k}`)}</li>)}</ol>

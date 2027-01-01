@@ -26,9 +26,9 @@ function Clock() {
 /** The handset: frame, status bar and camera cut-out around whatever is on screen. */
 export function DeviceFrame({ children, className, screenClassName = "bg-app text-ink" }: { children: React.ReactNode; className?: string; screenClassName?: string }) {
   return (
-    <div className={`relative w-[328px] max-w-[calc(100vw-2.5rem)] shrink-0 rounded-[54px] bg-[#1b2a33] p-[10px] shadow-[0_0_0_1.5px_#5f6d73,0_0_0_3px_#1b2a33,0_30px_50px_-22px_rgb(20_43_58/0.45)] ${className ?? ""}`}>
+    <div className={`relative w-[328px] max-w-[calc(100vw-2.5rem)] shrink-0 rounded-[54px] bg-[#0d1319] p-[10px] shadow-[0_0_0_1.5px_#6b7883,0_0_0_3px_#1a222b,0_44px_80px_-28px_rgb(0_0_0/0.75)] ${className ?? ""}`}>
       <span aria-hidden className="absolute -start-[5px] top-[132px] h-14 w-[3px] rounded-s bg-[#3c4a51]" /><span aria-hidden className="absolute -start-[5px] top-[200px] h-14 w-[3px] rounded-s bg-[#3c4a51]" /><span aria-hidden className="absolute -end-[5px] top-[164px] h-20 w-[3px] rounded-e bg-[#3c4a51]" />
-      <div className={`flex h-[672px] flex-col overflow-hidden rounded-[44px] ${screenClassName}`}>
+      <div className={`light flex h-[672px] flex-col overflow-hidden rounded-[44px] ${screenClassName}`}>
         <div aria-hidden dir="ltr" className="relative flex h-11 shrink-0 items-center justify-between ps-7 pe-6 text-[13.5px] leading-none font-semibold">
           <Clock />
           <span className="absolute start-1/2 top-[9px] h-[25px] w-[88px] -translate-x-1/2 rounded-full bg-[#0d151a]" />
@@ -59,7 +59,7 @@ export function Phone({ className, start }: { className?: string; start?: Screen
           <DeviceFrame>
             <div className="h-full" inert={small} data-testid="phone">{near && !full ? <PrototypeApp /> : <Splash />}</div>
           </DeviceFrame>
-          <Dialog.Trigger className="absolute inset-0 rounded-[54px] sm:hidden"><span className="absolute inset-x-8 bottom-24 flex min-h-13 items-center justify-center gap-2 rounded-2xl bg-ink px-4 text-[15px] font-semibold text-white shadow-lg"><Maximize2 className="size-4" aria-hidden />{t("expand")}</span></Dialog.Trigger>
+          <Dialog.Trigger className="absolute inset-0 rounded-[54px] sm:hidden"><span className="light absolute inset-x-8 bottom-24 flex min-h-13 items-center justify-center gap-2 rounded-full bg-ink px-4 text-[15px] font-semibold text-white shadow-lg"><Maximize2 className="size-4" aria-hidden />{t("expand")}</span></Dialog.Trigger>
         </div>
         <div className="mt-4 flex items-center gap-4 text-[14px] text-muted">
           <span>{t("demo")}</span>
@@ -69,7 +69,7 @@ export function Phone({ className, start }: { className?: string; start?: Screen
       </div>
       <Dialog.Portal>
         <Dialog.Overlay className="fixed inset-0 z-[80] bg-ink" />
-        <Dialog.Content aria-describedby={undefined} className="fixed inset-0 z-[81] mx-auto flex max-w-[30rem] flex-col bg-app outline-none">
+        <Dialog.Content aria-describedby={undefined} className="light fixed inset-0 z-[81] text-ink mx-auto flex max-w-[30rem] flex-col bg-app outline-none">
           <div className="on-dark flex h-12 shrink-0 items-center gap-2 bg-ink ps-4 pe-1 text-white">
             <Dialog.Title className="flex-1 truncate text-[14px] font-medium">{t("demo")}</Dialog.Title>
             <button type="button" onClick={reset} aria-label={t("reset")} className="grid size-11 place-items-center"><RotateCcw className="size-4" aria-hidden /></button>

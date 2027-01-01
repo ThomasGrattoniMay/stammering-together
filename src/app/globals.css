@@ -1,7 +1,43 @@
 @import "tailwindcss";
 
-/* ------------------------------------------------------------- Tokens --- */
+/* ------------------------------------------------------------- Tokens ---
+   The site is dark unless someone chooses the light theme. The ".light" class
+   keeps the phone, the dashboard and the yellow panel light in both. */
 :root {
+  --ground: #080c12;
+  --paper: #10161f;
+  --ink: #f3f6f8;
+  --charcoal: #c6d0d9;
+  --muted: #93a1ae;
+  --solid: #f3f6f8;
+  --on-solid: #0b1118;
+  --solid-hover: #f4df8f;
+  --gold: #f4df8f;
+  --accent-ink: #f4df8f;
+  --teal: #86d6c6;
+  --teal-2: #4fa898;
+  --sage: #161f2a;
+  --sage-deep: #223040;
+  --straw: #f4df8f;
+  --straw-deep: #ecd06b;
+  --straw-soft: #17191c;
+  --clay: #d98e72;
+  --clay-soft: #3a251d;
+  --clay-ink: #f2a88f;
+  --line: #222d3a;
+  --field-line: #5b6a79;
+  --field: #0c121a;
+}
+:root { --ivory: #faf8f3; }
+:root[data-theme="light"], .light {
+  --ground: var(--ivory);
+  --solid: #142b3a;
+  --on-solid: #ffffff;
+  --solid-hover: #175c60;
+  --gold: #f4df8f;
+  --accent-ink: #175c60;
+  --field-line: #85877e;
+  --field: #ffffff;
   --ivory: #faf8f3;
   --paper: #ffffff;
   --ink: #142b3a;
@@ -27,6 +63,12 @@
   --color-transparent: transparent;
   --color-current: currentColor;
   --color-app: #fdfcf9;
+  --color-ground: var(--ground);
+  --color-paper: var(--paper);
+  --color-solid: var(--solid);
+  --color-on-solid: var(--on-solid);
+  --color-gold: var(--gold);
+  --color-accent-ink: var(--accent-ink);
   --color-ivory: var(--ivory);
   --color-ink: var(--ink);
   --color-charcoal: var(--charcoal);
@@ -42,14 +84,15 @@
   --color-clay-soft: var(--clay-soft);
   --color-clay-ink: var(--clay-ink);
   --color-line: var(--line);
-  --font-sans: var(--font-grotesk), var(--font-arabic), var(--font-devanagari), "PingFang SC", "Hiragino Sans", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-sans: var(--font-geist), var(--font-arabic), var(--font-devanagari), "PingFang SC", "Hiragino Sans", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif;
   --font-serif: var(--font-news), var(--font-arabic), var(--font-devanagari), "Songti SC", "Hiragino Mincho ProN", "Noto Serif CJK SC", serif;
 }
 
 /* ---------------------------------------------------------------- Base --- */
 @layer base {
-  html { background: var(--ivory); color: var(--ink); scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
+  html { background: var(--ground); color: var(--ink); color-scheme: dark; scroll-padding-top: 6rem; -webkit-text-size-adjust: 100%; }
   body { font-family: var(--font-sans); font-size: 1.0625rem; line-height: 1.6; -webkit-font-smoothing: antialiased; overflow-x: clip; }
+  :root[data-theme="light"], .light { color-scheme: light; }
   button, select, input, textarea { font: inherit; color: inherit; }
   button:not(:disabled), select, summary { cursor: pointer; }
   :focus-visible { outline: 2.5px solid var(--teal); outline-offset: 2px; }
@@ -59,16 +102,18 @@
 }
 
 /* Scripts without a true italic keep their upright form. */
-.accent { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.02em; }
+.accent { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.025em; color: var(--accent-ink); }
+.theme-moon, :root[data-theme="light"] .theme-sun { display: none; }
+:root[data-theme="light"] .theme-moon { display: block; }
 :is(:lang(ar), :lang(hi), :lang(zh), :lang(ja)) .accent { font-style: normal; font-weight: inherit; letter-spacing: 0; }
 :lang(en) .accent { font-style: italic; }
 
 /* ---------------------------------------------------------------- Type --- */
 @layer components {
-  .wrap { width: 100%; max-width: 82rem; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 3.5rem); }
-  .display { font-size: clamp(2.7rem, 1.35rem + 4.9vw, 5.6rem); line-height: 0.98; letter-spacing: -0.045em; font-weight: 560; text-wrap: balance; }
-  .h1 { font-size: clamp(2.3rem, 1.4rem + 3.4vw, 4.25rem); line-height: 1.02; letter-spacing: -0.038em; font-weight: 560; text-wrap: balance; }
-  .h2 { font-size: clamp(1.9rem, 1.35rem + 2.1vw, 3.1rem); line-height: 1.06; letter-spacing: -0.032em; font-weight: 560; text-wrap: balance; }
+  .wrap { width: 100%; max-width: 80rem; margin-inline: auto; padding-inline: clamp(1.25rem, 4vw, 3.5rem); }
+  .display { font-size: clamp(2.7rem, 1.35rem + 4.9vw, 5.6rem); line-height: 0.98; letter-spacing: -0.045em; font-weight: 500; text-wrap: balance; }
+  .h1 { font-size: clamp(2.3rem, 1.4rem + 3.4vw, 4.25rem); line-height: 1.02; letter-spacing: -0.04em; font-weight: 500; text-wrap: balance; }
+  .h2 { font-size: clamp(1.9rem, 1.35rem + 2.1vw, 3.1rem); line-height: 1.06; letter-spacing: -0.035em; font-weight: 500; text-wrap: balance; }
   .h3 { font-size: clamp(1.25rem, 1.1rem + 0.5vw, 1.5rem); line-height: 1.22; letter-spacing: -0.018em; font-weight: 600; }
   .lead { font-size: clamp(1.1rem, 1.02rem + 0.35vw, 1.3rem); line-height: 1.55; color: var(--charcoal); text-wrap: pretty; }
   .prose-serif { font-family: var(--font-serif); font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem); line-height: 1.5; text-wrap: pretty; }
@@ -79,9 +124,9 @@
   :is(:lang(zh), :lang(ja)) .display { font-size: clamp(2.3rem, 1.3rem + 3.6vw, 4.4rem); }
   :is(:lang(de), :lang(fr), :lang(es), :lang(pt)) .display { font-size: clamp(2.45rem, 1.3rem + 4.1vw, 4.8rem); }
 
-  .btn { display: inline-flex; min-height: 3.25rem; align-items: center; justify-content: center; gap: 0.6rem; border-radius: 0.85rem; padding: 0.7rem 1.4rem; font-size: 1rem; line-height: 1.2; font-weight: 600; transition: background-color 0.18s, border-color 0.18s, color 0.18s; }
-  .btn-ink { background: var(--ink); color: #fff; }
-  .btn-ink:hover { background: var(--teal); }
+  .btn { display: inline-flex; min-height: 3.25rem; align-items: center; justify-content: center; gap: 0.6rem; border-radius: 999px; padding: 0.7rem 1.6rem; font-size: 1rem; line-height: 1.2; font-weight: 600; transition: background-color 0.18s, border-color 0.18s, color 0.18s; }
+  .btn-ink { background: var(--solid); color: var(--on-solid); }
+  .btn-ink:hover { background: var(--solid-hover); }
   .btn-straw { background: var(--straw); color: var(--ink); }
   .btn-straw:hover { background: var(--straw-deep); }
   .btn-line { border: 1.5px solid color-mix(in srgb, currentColor 32%, transparent); }
@@ -90,7 +135,7 @@
   .link:hover { text-decoration-color: currentColor; }
   .on-dark .link { color: var(--straw); text-decoration-color: color-mix(in srgb, var(--straw) 45%, transparent); }
 
-  .field { border: 1px solid #b9b9ae; border-radius: 0.65rem; background: #fff; color: var(--ink); }
+  .field { border: 1px solid var(--field-line); border-radius: 0.75rem; background: var(--field); color: var(--ink); }
   .field:hover { border-color: var(--teal-2); }
   .field::placeholder { color: var(--muted); opacity: 1; }
   .field[aria-invalid="true"] { border-color: var(--clay-ink); box-shadow: inset 0 0 0 1px var(--clay-ink); }
@@ -121,6 +166,16 @@
 .map-cluster:hover { background: var(--teal); }
 .map-marker:focus-visible, .map-cluster:focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 .map-marker:focus-visible { border-radius: 50%; }
+
+/* -------------------------------------------------------------- Panels --- */
+.panel { border: 1px solid var(--line); border-radius: 1.5rem; background: var(--paper); }
+/* Sections lift gently into place as they are scrolled to. Nothing is ever hidden. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    main > section > .wrap { animation: lift linear both; animation-timeline: view(); animation-range: entry 0% entry 45%; }
+    @keyframes lift { from { translate: 0 44px; } }
+  }
+}
 
 /* -------------------------------------------------------------- Motion --- */
 .rise { animation: rise 0.7s cubic-bezier(0.2, 0.7, 0.2, 1) both; }

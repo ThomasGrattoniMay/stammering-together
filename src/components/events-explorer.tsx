@@ -52,7 +52,7 @@ export function EventsExplorer() {
 
   return (
     <div>
-      <div role="group" aria-label={a("events.title")} className="scroll-row flex gap-1 border-b-2 border-ink">{views.map((v) => <button key={v} type="button" aria-pressed={view === v} onClick={() => setView(v)} className={`min-h-12 shrink-0 rounded-t-lg px-4 font-semibold ${view === v ? "bg-ink text-white" : "hover:bg-sage"}`}>{a(`events.${v}`)}</button>)}</div>
+      <div role="group" aria-label={a("events.title")} className="scroll-row flex gap-1 border-b border-line pb-3">{views.map((v) => <button key={v} type="button" aria-pressed={view === v} onClick={() => setView(v)} className={`min-h-12 shrink-0 rounded-full px-5 font-semibold ${view === v ? "bg-solid text-on-solid" : "hover:bg-sage"}`}>{a(`events.${v}`)}</button>)}</div>
       <div className="mt-8 grid gap-10 lg:grid-cols-[260px_minmax(0,1fr)] lg:gap-16">
         <details className="group lg:open:block" open>
           <summary className="flex min-h-11 items-center font-semibold lg:pointer-events-none lg:list-none">{a("common.filters")}</summary>
@@ -71,7 +71,7 @@ export function EventsExplorer() {
         <div>
           <p className="mb-4 text-[14.5px] text-muted">{t("fictional")}</p>
           {view === "calendar" && month && today && selectedDay && (
-            <div className="mb-8 max-w-md rounded-2xl border border-line bg-white p-4">
+            <div className="mb-8 max-w-md rounded-2xl border border-line bg-paper p-4">
               <div className="mb-2 flex items-center justify-between"><button type="button" aria-label={t("previous")} onClick={() => setOffset(offset - 1)} className="grid size-11 place-items-center rounded-full hover:bg-sage"><ChevronLeft className="size-5 rtl:-scale-x-100" aria-hidden /></button><p aria-live="polite" className="font-semibold">{new Intl.DateTimeFormat(tag, { month: "long", year: "numeric" }).format(month)}</p><button type="button" aria-label={t("next")} onClick={() => setOffset(offset + 1)} className="grid size-11 place-items-center rounded-full hover:bg-sage"><ChevronRight className="size-5 rtl:-scale-x-100" aria-hidden /></button></div>
               <MonthGrid month={month} selected={selectedDay} onSelect={setDay} hasEvent={(d) => onDay(d).length} tag={tag} />
             </div>
@@ -96,7 +96,7 @@ export function EventsExplorer() {
         </div>
       </div>
       <Dialog.Root open={Boolean(current)} onOpenChange={(o) => { if (!o) close(); }}>
-        <Dialog.Portal><Dialog.Overlay className="fixed inset-0 z-[80] bg-ink/60" /><Dialog.Content aria-describedby={undefined} className="fixed inset-x-0 bottom-0 z-[81] mx-auto max-h-[92dvh] overflow-y-auto rounded-t-2xl bg-ivory p-6 outline-none sm:top-1/2 sm:bottom-auto sm:max-w-2xl sm:-translate-y-1/2 sm:rounded-2xl sm:p-10">{current && today && <EventDetail event={current} today={today} />}</Dialog.Content></Dialog.Portal>
+        <Dialog.Portal><Dialog.Overlay className="fixed inset-0 z-[80] bg-black/70" /><Dialog.Content aria-describedby={undefined} className="fixed inset-x-0 bottom-0 z-[81] mx-auto max-h-[92dvh] overflow-y-auto rounded-t-2xl bg-ground p-6 outline-none sm:top-1/2 sm:bottom-auto sm:max-w-2xl sm:-translate-y-1/2 sm:rounded-2xl sm:p-10">{current && today && <EventDetail event={current} today={today} />}</Dialog.Content></Dialog.Portal>
       </Dialog.Root>
     </div>
   );
@@ -145,10 +145,10 @@ export function LibraryExplorer() {
   const list = filterResources(resources, { query, topic, language, collection });
   return (
     <div>
-      <div role="group" aria-label={t("collections")} className="flex flex-wrap gap-2">{collections.map((c) => <button key={c} type="button" aria-pressed={collection === c} onClick={() => setCollection(collection === c ? "" : c)} className={`min-h-11 rounded-lg border px-4 text-[15px] font-medium ${collection === c ? "border-ink bg-ink text-white" : "border-ink/25 hover:border-ink"}`}>{a(`collection.${c}`)}</button>)}</div>
+      <div role="group" aria-label={t("collections")} className="flex flex-wrap gap-2">{collections.map((c) => <button key={c} type="button" aria-pressed={collection === c} onClick={() => setCollection(collection === c ? "" : c)} className={`min-h-11 rounded-lg border px-4 text-[15px] font-medium ${collection === c ? "border-ink bg-solid text-on-solid" : "border-ink/25 hover:border-ink"}`}>{a(`collection.${c}`)}</button>)}</div>
       <div className="mt-5 grid gap-4 sm:grid-cols-3"><div><label htmlFor="library-search" className="mb-1 block text-[13.5px] font-medium">{a("common.search")}</label><input id="library-search" type="search" className="field h-11 w-full px-3 text-[15px]" value={query} onChange={(e) => setQuery(e.target.value)} /></div>
         <Select small label={a("library.topic")} value={topic} onChange={(v) => setTopic(v as ResourceTopic)} options={[any, ...unique(resources.map((r) => r.topic)).map((x) => ({ value: x, label: a(`topic.${x}`) }))]} /><Select small label={a("common.language")} value={language} onChange={setLanguage} options={[any, ...unique(resources.map((r) => r.language)).map((l) => ({ value: l, label: names.language(l) }))]} /></div>
-      <ul className="mt-8 grid gap-x-16 border-t-2 border-ink md:grid-cols-2" data-testid="library-list">{list.map((r) => <li key={r.id} className="border-b border-line py-6"><h3 lang={r.language} dir="auto" className="font-serif text-[1.55rem] leading-snug">{r.title}</h3><p className="mt-1 text-[14.5px] text-muted"><bdi>{r.source}</bdi>{r.published && <> · <bdi>{r.published}</bdi></>} · {names.language(r.language)}</p><p lang={r.language} dir="auto" className="mt-2">{r.summary}</p>{r.url ? <a className="link mt-2 inline-flex min-h-10 items-center" href={r.url} target="_blank" rel="noreferrer" aria-label={`${a("library.original")}: ${r.title}`}>{a("library.original")}</a> : <p className="mt-3 text-[14.5px] text-muted">{a("library.sampleNote")}</p>}</li>)}{list.length === 0 && <li className="py-8 text-muted">{a("common.none")}</li>}</ul>
+      <ul className="mt-8 grid gap-x-16 border-t border-line md:grid-cols-2" data-testid="library-list">{list.map((r) => <li key={r.id} className="border-b border-line py-6"><h3 lang={r.language} dir="auto" className="font-serif text-[1.55rem] leading-snug">{r.title}</h3><p className="mt-1 text-[14.5px] text-muted"><bdi>{r.source}</bdi>{r.published && <> · <bdi>{r.published}</bdi></>} · {names.language(r.language)}</p><p lang={r.language} dir="auto" className="mt-2">{r.summary}</p>{r.url ? <a className="link mt-2 inline-flex min-h-10 items-center" href={r.url} target="_blank" rel="noreferrer" aria-label={`${a("library.original")}: ${r.title}`}>{a("library.original")}</a> : <p className="mt-3 text-[14.5px] text-muted">{a("library.sampleNote")}</p>}</li>)}{list.length === 0 && <li className="py-8 text-muted">{a("common.none")}</li>}</ul>
     </div>
   );
 }

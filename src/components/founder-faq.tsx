@@ -15,10 +15,10 @@ export function EnglishOnly({ show }: { show: boolean }) {
 
 export function FounderPortrait() {
   const t = useTranslations("founder");
-  if (siteConfig.founder.photo) return <img src={withBase(siteConfig.founder.photo)} alt={siteConfig.founder.name} className="aspect-[4/5] w-full object-cover" />; // eslint-disable-line @next/next/no-img-element
+  if (siteConfig.founder.photo) return <img src={withBase(siteConfig.founder.photo)} alt={siteConfig.founder.name} className="aspect-[4/5] w-full rounded-3xl object-cover" />; // eslint-disable-line @next/next/no-img-element
   return (
-    <div className="flex aspect-[4/5] w-full flex-col justify-between bg-sage p-6">
-      <span aria-hidden className="font-serif text-[clamp(5rem,11vw,9rem)] leading-none tracking-[-0.06em] text-teal italic">TG</span>
+    <div className="flex aspect-[4/5] w-full flex-col justify-between rounded-3xl border border-line bg-paper p-7">
+      <span aria-hidden className="font-serif text-[clamp(5rem,11vw,9rem)] leading-none tracking-[-0.06em] text-accent-ink italic">TG</span>
       <span className="text-[14px] text-charcoal">{t("photo")}</span>
     </div>
   );
@@ -51,16 +51,16 @@ export function Faq({ limit, headingLevel: H = "h2" }: { limit?: number; heading
   const locale = useLocale() as Locale;
   const { content: { faq }, lang } = getContent(locale);
   return (
-    <section className="border-t border-line py-20 lg:py-28">
+    <section className="py-20 lg:py-28">
       <div className="wrap grid gap-10 lg:grid-cols-[4fr_8fr] lg:gap-20">
         <div><H className={H === "h1" ? "h1" : "h2"}>{t("title")}</H><p className="lead mt-5">{t("text")}</p></div>
         <div>
           <EnglishOnly show={lang !== locale} />
-          <div lang={lang} dir={lang === "en" ? "ltr" : undefined}><Accordion.Root type="multiple" defaultValue={limit ? [] : ["0"]} className="border-t-2 border-ink">
+          <div lang={lang} dir={lang === "en" ? "ltr" : undefined}><Accordion.Root type="multiple" defaultValue={limit ? [] : ["0"]} className="border-t border-line">
             {faq.slice(0, limit).map((f, i) => (
               <Accordion.Item key={f.question} value={String(i)} className="border-b border-line">
                 <Accordion.Header asChild>{H === "h1" ? <h2><FaqTrigger question={f.question} /></h2> : <h3><FaqTrigger question={f.question} /></h3>}</Accordion.Header>
-                <Accordion.Content forceMount hidden={undefined} className="data-[state=closed]:hidden"><div className="accordion-body max-w-2xl pb-6"><p>{f.answer}</p>{!f.decided && <p className="mt-3 inline-block bg-straw-soft px-3 py-1 text-[14px] font-medium">{t("open")}</p>}</div></Accordion.Content>
+                <Accordion.Content forceMount hidden={undefined} className="data-[state=closed]:hidden"><div className="accordion-body max-w-2xl pb-6"><p>{f.answer}</p>{!f.decided && <p className="mt-3 inline-block rounded-full border border-line px-3 py-1 text-[14px] font-medium">{t("open")}</p>}</div></Accordion.Content>
               </Accordion.Item>
             ))}
           </Accordion.Root></div>

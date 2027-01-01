@@ -1,460 +1,463 @@
 {
- "common": {
-  "skip": "Zum Inhalt",
-  "englishOnly": "Dieser Teil ist vorerst nur auf Englisch verfügbar.",
-  "seeInApp": "In der App ansehen"
- },
- "nav": {
-  "main": "Hauptmenü",
-  "vision": "Unsere Vision",
-  "app": "Die App",
-  "network": "Netzwerk",
-  "charities": "Für Vereine",
-  "about": "Über uns",
-  "events": "Termine und Bibliothek",
-  "faq": "Fragen",
-  "contact": "Kontakt",
-  "involved": "Mitmachen",
-  "demo": "Über diese Demonstration",
-  "cta": "Gründungspartner werden",
-  "open": "Menü öffnen",
-  "close": "Menü schließen",
-  "language": "Sprache"
- },
- "footer": {
-  "nav": "Fußzeile",
-  "line": "Eine Plattform. Viele Organisationen. Eine weltweite Gemeinschaft.",
-  "notice": "{name} ist ein Arbeitstitel. Diese Website zeigt eine geplante Plattform. Sie ist keine eingetragene Organisation, bisher ist niemand beigetreten, und die App ist nicht in Betrieb. Personen, Nachrichten, Termine und Zahlen in den Demonstrationen sind erfunden. Echte Organisationen werden nur nach öffentlichen Informationen aufgeführt."
- },
- "phone": {
-  "label": "Interaktive App-Demonstration",
-  "demo": "Demonstration, Beispieldaten",
-  "reset": "Zurücksetzen",
-  "expand": "Vollbild öffnen",
-  "close": "App schließen"
- },
- "hero": {
-  "label": "Eine Initiative für die weltweite Stotter-Gemeinschaft",
-  "title": "Wir verbinden die Welt des <a>Stotterns.</a>",
-  "text": "Stellen Sie sich einen Ort vor, an dem Menschen, die stottern, Unterstützung finden, andere kennenlernen und die Arbeit von Vereinen aus aller Welt entdecken. Wir bauen eine Plattform, die das möglich macht.",
-  "cta": "Gründungspartner werden",
-  "cta2": "Die App erkunden",
-  "note": "Eine unabhängige Initiative auf der Suche nach Gründungsvereinen.",
-  "languages": "Sprache der App wählen",
-  "languagesHint": "Tippen Sie auf einen Gruß. Die App wechselt die Sprache."
- },
- "mission": {
-  "statement": "Wo Sie leben, welche Sprache Sie sprechen und wie Ihre Umstände sind, sollte nicht darüber entscheiden, ob Sie Unterstützung finden oder einander.",
-  "one": "Überall auf der Welt leisten Vereine und Selbsthilfegruppen diese Arbeit längst mit großer Sorgfalt. Vieles davon ist von außen schwer zu finden.",
-  "two": "Wir möchten diese Arbeit auf einer mehrsprachigen Plattform zusammenbringen, damit mehr Menschen entdecken, was es schon gibt."
- },
- "challenge": {
-  "title": "Unterstützung gibt es. Sie zu finden, sollte leichter sein.",
-  "text": "Hier eine Gruppe, dort ein Faltblatt, ein Video, das einmal in einem Chat geteilt wurde. Nützliche Informationen sind über viele Websites, Sprachen und Länder verstreut, und die meisten sehen nur einen kleinen Teil.",
-  "evidence": "Stottern ist häufig. Der britische <link>NHS schätzt</link>, dass etwa 1 von 50 Erwachsenen stottert und dass etwa 1 von 12 kleinen Kindern eine Phase des Stotterns durchläuft.",
-  "toggle": "Vergleichen",
-  "today": "Heute",
-  "together": "Gemeinsam",
-  "todayNote": "Eine Veranschaulichung, wo ein einzelner Mensch suchen müsste.",
-  "togetherNote": "Dieselben sieben Dinge, und jedes gehört weiterhin der Organisation, die es geschaffen hat.",
-  "slips": {
-   "group": {
-    "what": "Abendgruppe, zweiter Dienstag",
-    "where": "Auf der Website eines Vereins"
-   },
-   "leaflet": {
-    "what": "Faltblatt für Lehrkräfte",
-    "where": "Im Wartezimmer einer Praxis"
-   },
-   "post": {
-    "what": "Workshop zum Vorstellungsgespräch",
-    "where": "In einem Social-Media-Beitrag"
-   },
-   "newsletter": {
-    "what": "Familienwochenende, letzte Plätze",
-    "where": "In einem Mitgliederbrief"
-   },
-   "chat": {
-    "what": "„Kennt jemand eine Gruppe auf Arabisch?“",
-    "where": "In einem privaten Chat"
-   },
-   "pdf": {
-    "what": "Ratgeber für Eltern, auf Französisch",
-    "where": "In einem PDF, Seite 14"
-   },
-   "talk": {
-    "what": "Vortrag von Studierenden, die stottern",
-    "where": "Auf einem Videokanal"
-   }
+  "common": {
+    "skip": "Zum Inhalt",
+    "englishOnly": "Dieser Teil ist vorerst nur auf Englisch verfügbar.",
+    "seeInApp": "In der App ansehen"
+  },
+  "nav": {
+    "main": "Hauptmenü",
+    "vision": "Unsere Vision",
+    "app": "Die App",
+    "network": "Netzwerk",
+    "charities": "Für Vereine",
+    "about": "Über uns",
+    "events": "Termine und Bibliothek",
+    "faq": "Fragen",
+    "contact": "Kontakt",
+    "involved": "Mitmachen",
+    "demo": "Über diese Demonstration",
+    "cta": "Gründungspartner werden",
+    "open": "Menü öffnen",
+    "close": "Menü schließen",
+    "language": "Sprache",
+    "theme": "Hell oder dunkel"
+  },
+  "footer": {
+    "nav": "Fußzeile",
+    "line": "Eine Plattform. Viele Organisationen. Eine weltweite Gemeinschaft.",
+    "notice": "Diese Website zeigt eine geplante Plattform. Sie ist keine eingetragene Organisation, bisher ist niemand beigetreten, und die App ist nicht in Betrieb. Personen, Nachrichten, Termine und Zahlen in den Demonstrationen sind erfunden. Echte Organisationen werden nur nach öffentlichen Informationen aufgeführt."
+  },
+  "phone": {
+    "label": "Interaktive App-Demonstration",
+    "demo": "Demonstration, Beispieldaten",
+    "reset": "Zurücksetzen",
+    "expand": "Vollbild öffnen",
+    "close": "App schließen"
+  },
+  "hero": {
+    "label": "Eine Initiative für die weltweite Stotter-Gemeinschaft",
+    "title": "Wir verbinden die Welt des <a>Stotterns.</a>",
+    "text": "Stellen Sie sich einen Ort vor, an dem Menschen, die stottern, Unterstützung finden, andere kennenlernen und die Arbeit von Vereinen aus aller Welt entdecken. Wir bauen eine Plattform, die das möglich macht.",
+    "cta": "Gründungspartner werden",
+    "cta2": "Die App erkunden",
+    "note": "Eine unabhängige Initiative auf der Suche nach Gründungsvereinen.",
+    "languages": "Sprache der App wählen",
+    "languagesHint": "Tippen Sie auf einen Gruß. Die App wechselt die Sprache."
+  },
+  "mission": {
+    "statement": "Wo Sie leben, welche Sprache Sie sprechen und wie Ihre Umstände sind, sollte nicht darüber entscheiden, ob Sie Unterstützung finden oder einander.",
+    "one": "Überall auf der Welt leisten Vereine und Selbsthilfegruppen diese Arbeit längst mit großer Sorgfalt. Vieles davon ist von außen schwer zu finden.",
+    "two": "Wir möchten diese Arbeit auf einer mehrsprachigen Plattform zusammenbringen, damit mehr Menschen entdecken, was es schon gibt."
+  },
+  "challenge": {
+    "title": "Unterstützung gibt es. Sie zu finden, sollte leichter sein.",
+    "text": "Hier eine Gruppe, dort ein Faltblatt, ein Video, das einmal in einem Chat geteilt wurde. Nützliche Informationen sind über viele Websites, Sprachen und Länder verstreut, und die meisten sehen nur einen kleinen Teil.",
+    "evidence": "Stottern ist häufig. Der britische <link>NHS schätzt</link>, dass etwa 1 von 50 Erwachsenen stottert und dass etwa 1 von 12 kleinen Kindern eine Phase des Stotterns durchläuft.",
+    "toggle": "Vergleichen",
+    "today": "Heute",
+    "together": "Gemeinsam",
+    "todayNote": "Eine Veranschaulichung, wo ein einzelner Mensch suchen müsste.",
+    "togetherNote": "Dieselben sieben Dinge, und jedes gehört weiterhin der Organisation, die es geschaffen hat.",
+    "slips": {
+      "group": {
+        "what": "Abendgruppe, zweiter Dienstag",
+        "where": "Auf der Website eines Vereins"
+      },
+      "leaflet": {
+        "what": "Faltblatt für Lehrkräfte",
+        "where": "Im Wartezimmer einer Praxis"
+      },
+      "post": {
+        "what": "Workshop zum Vorstellungsgespräch",
+        "where": "In einem Social-Media-Beitrag"
+      },
+      "newsletter": {
+        "what": "Familienwochenende, letzte Plätze",
+        "where": "In einem Mitgliederbrief"
+      },
+      "chat": {
+        "what": "„Kennt jemand eine Gruppe auf Arabisch?“",
+        "where": "In einem privaten Chat"
+      },
+      "pdf": {
+        "what": "Ratgeber für Eltern, auf Französisch",
+        "where": "In einem PDF, Seite 14"
+      },
+      "talk": {
+        "what": "Vortrag von Studierenden, die stottern",
+        "where": "Auf einem Videokanal"
+      }
+    }
+  },
+  "model": {
+    "title": "Alle behalten ihren Platz. Wir bauen <a>den Tisch.</a>",
+    "text": "Wenn wir bestehende Organisationen zusammenbringen, wird ihre gemeinsame Arbeit leichter zu entdecken, zugänglicher und besser verbunden.",
+    "centre": "Ein gemeinsamer Ort, um gefunden zu werden",
+    "alt": "Ein runder Tisch von oben. Darum sitzen Organisationen, Termine, Materialien, Angebote, Menschen, die stottern, Familien und Gleichgesinnte. Die gemeinsame Plattform ist der Tisch in der Mitte.",
+    "seats": {
+      "organisations": {
+        "name": "Vereine und Organisationen",
+        "short": "Vereine",
+        "text": "Sie bringen Wissen, Vertrauen und jahrelange Arbeit mit. Name, Unabhängigkeit, Website und Gemeinschaft bleiben ihre eigenen."
+      },
+      "events": {
+        "name": "Termine",
+        "short": "Termine",
+        "text": "Einmal eingetragen, dann sichtbar für alle, die diese Sprache sprechen, in ihrer eigenen Zeitzone."
+      },
+      "resources": {
+        "name": "Artikel und Ratgeber",
+        "short": "Ratgeber",
+        "text": "Sie bleiben auf der Website des Herausgebers. Die Plattform hilft, sie zu finden, und schickt Lesende dorthin."
+      },
+      "services": {
+        "name": "Unterstützungsangebote",
+        "short": "Hilfe",
+        "text": "Jede Organisation entscheidet, was sie anbietet und ob sie Anfragen annimmt. Ohne Einwilligung wird nichts geteilt."
+      },
+      "people": {
+        "name": "Menschen, die stottern",
+        "short": "Menschen",
+        "text": "Sie suchen, was sie möchten, in ihrer Sprache und ohne Konto."
+      },
+      "families": {
+        "name": "Familien",
+        "short": "Familien",
+        "text": "Sie finden klare Informationen und andere Eltern mit denselben Fragen."
+      },
+      "peers": {
+        "name": "Verbindungen untereinander",
+        "short": "Peers",
+        "text": "Menschen mit Erfahrung und Menschen, die davon hören möchten, verbunden nur, wenn beide es wollen."
+      }
+    }
+  },
+  "map": {
+    "title": "Gute Arbeit geschieht auf <a>jedem Kontinent.</a>",
+    "text": "Ziel ist es, Organisationen über Länder, Sprachen und Gemeinschaften hinweg zu verbinden. Diese Karte beginnt mit dem, was öffentlich bekannt ist, und zeigt, wie ein volleres Netzwerk aussehen könnte.",
+    "search": "Name, Stadt oder Land",
+    "count": "{count, plural, =0 {Keine Organisation} one {# Organisation} other {# Organisationen}}",
+    "results": "Organisationen",
+    "view": "Ansicht",
+    "back": "Alle Organisationen",
+    "where": "Wo",
+    "country": "Land",
+    "status": "Eintrag",
+    "type": "Art der Organisation",
+    "meeting": "Art der Treffen",
+    "google": "In Google Maps öffnen",
+    "legend": {
+      "confirmed": "Hat der Teilnahme schriftlich zugestimmt. Bisher gibt es keine.",
+      "listed": "Eine echte Organisation, nach öffentlichen Informationen dargestellt. Kein Partner, keine Befürwortung.",
+      "illustrative": "Erfunden, um zu zeigen, wie ein vollständiges Profil aussehen könnte."
+    },
+    "more": "Gesamtes Verzeichnis öffnen",
+    "pins": "Alle Markierungen",
+    "pick": "Wählen Sie eine Organisation, um sie auf Google Maps zu sehen"
+  },
+  "tour": {
+    "title": "Ein Rundgang durch die App",
+    "text": "Alles auf dem Telefon funktioniert. Erkunden Sie es selbst oder lassen Sie sich sechs Stellen zum Einstieg zeigen.",
+    "play": "Rundgang starten",
+    "pause": "Pause",
+    "steps": {
+      "discover": {
+        "name": "Vereine entdecken",
+        "text": "Suchen Sie nach Land, Sprache oder Art der Hilfe, als Liste oder auf der Karte."
+      },
+      "events": {
+        "name": "Termine erkunden",
+        "text": "Sehen Sie die Ortszeit und Ihre eigene, die Kosten und die Barrierefreiheit."
+      },
+      "library": {
+        "name": "Informationen finden",
+        "text": "Sammlungen für Eltern, Studierende und Berufstätige, verlinkt mit der Quelle."
+      },
+      "community": {
+        "name": "Teil der Gemeinschaft werden",
+        "text": "Gespräche ohne Followerzahlen und Beliebtheitswerte."
+      },
+      "support": {
+        "name": "Nach Hilfe fragen",
+        "text": "Sieben kurze Fragen, klare Gründe und Ihre Einwilligung, bevor etwas geteilt wird."
+      },
+      "languages": {
+        "name": "Über Sprachen hinweg verbinden",
+        "text": "Lesen Sie einen Beitrag im Original oder lassen Sie ihn übersetzen."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Ein Kalender, von <a>vielen Händen</a> geführt.",
+    "text": "Kein Durchsuchen von einem Dutzend Websites und Rundbriefen mehr. Jede Organisation trägt ihre Termine ein, und alle können sie finden.",
+    "fictional": "Beispieltermine erfundener Organisationen.",
+    "all": "Alle Termine und der Kalender",
+    "libraryTitle": "Eine Bibliothek, die zur Quelle führt",
+    "libraryText": "Diese Links sind echt. Jeder führt zu der Organisation, die den Text geschrieben hat, denn ihre Arbeit sollte in ihren eigenen Worten gelesen werden."
+  },
+  "communityHome": {
+    "title": "Verstanden werden, ohne sich zu erklären",
+    "text": "Menschen erzählen von einem gewöhnlichen Tag, stellen einander Fragen und sind freundlich verschiedener Meinung. Manche machen Therapie, manche nicht. Alle gehören dazu.",
+    "fictional": "Ein erfundenes Gespräch für diese Demonstration.",
+    "peerTitle": "Immer klar, mit wem Sie sprechen",
+    "peerText": "Peer-Begleitende bringen gelebte Erfahrung mit. Sie sind keine Fachtherapeuten, und die App lässt daran nie Zweifel.",
+    "roles": {
+      "member": "Alle, die mitmachen",
+      "peer": "Teilt gelebte Erfahrung",
+      "mentor": "Hat eine Schulung bei einer Organisation abgeschlossen",
+      "charity": "Spricht für eine Organisation",
+      "professional": "Hat eine einschlägige Qualifikation"
+    }
+  },
+  "supportHome": {
+    "title": "Vom Finden zur Hilfe",
+    "text": "Ein paar Fragen ohne Eile führen zu passenden Organisationen, mit einer Begründung für jeden Vorschlag. Man wählt eine aus, oder keine.",
+    "cta": "Den Weg ausprobieren",
+    "choose": "Sie entscheiden, was geteilt wird",
+    "receipt": "Was die Organisation sehen würde",
+    "nothing": "Gar nichts",
+    "withdraw": "In einem echten Dienst könnten Sie das jederzeit zurückziehen.",
+    "share": {
+      "need": {
+        "label": "Was helfen würde",
+        "value": "Einer Gruppe beitreten"
+      },
+      "language": {
+        "label": "Sprache",
+        "value": "Portugiesisch"
+      },
+      "region": {
+        "label": "Ungefähre Region",
+        "value": "Südamerika"
+      },
+      "age": {
+        "label": "Altersgruppe",
+        "value": "Erwachsen"
+      },
+      "contact": {
+        "label": "Antwort per",
+        "value": "Textnachricht"
+      },
+      "name": {
+        "label": "Vorname",
+        "value": "Beispielname"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Nicht nachträglich übersetzt. Von Anfang an mehrsprachig.",
+    "text": "Wählen Sie eine Sprache und lesen Sie dasselbe Versprechen. Website und App gibt es in neun Sprachen, weitere können folgen.",
+    "choose": "Anzeigen auf",
+    "note": "Diese Übersetzungen sind Entwürfe und müssen von Menschen geprüft werden, die die jeweilige Sprache sprechen. Klinische Inhalte sowie Texte zu Einwilligung und Schutz würden vor der Veröffentlichung immer von einem Menschen geprüft."
+  },
+  "benefits": {
+    "title": "Ihre Arbeit. Mehr Reichweite. Eine stärkere <a>weltweite Gemeinschaft.</a>",
+    "text": "Organisationen in aller Welt bieten bereits wertvolle Unterstützung, Materialien und Möglichkeiten. Wir möchten diese Arbeit auf einer zugänglichen Plattform zusammenbringen, damit mehr Menschen entdecken, was es schon gibt.",
+    "gainTitle": "Was die Teilnahme bieten könnte",
+    "gain": {
+      "visible": {
+        "name": "Leichter gefunden werden",
+        "text": "Wer in Ihrer Sprache oder in Ihrer Nähe sucht, könnte Sie finden, ohne Ihren Namen zu kennen."
+      },
+      "events": {
+        "name": "Den Raum füllen",
+        "text": "Ein Termin, einmal eingetragen, erscheint im gemeinsamen Kalender, bei allen, die Ihnen folgen, und in der Suche."
+      },
+      "reach": {
+        "name": "Mehr gelesen werden",
+        "text": "Ihre Ratgeber bleiben auf Ihrer Website und erreichen Menschen, die Ihr Rundbrief nicht erreicht."
+      },
+      "enquiries": {
+        "name": "Besser vorbereitete Anfragen erhalten",
+        "text": "Die Menschen wissen, was Sie anbieten, und haben zugestimmt, ihre Frage mit Ihnen zu teilen."
+      },
+      "learn": {
+        "name": "Mit anderen arbeiten",
+        "text": "Lernen Sie Organisationen mit denselben Fragen kennen und planen Sie gemeinsam Kampagnen oder Veranstaltungen."
+      }
+    },
+    "notTitle": "Was es nicht bedeuten würde",
+    "not": {
+      "independence": "Unabhängigkeit oder Identität aufzugeben",
+      "website": "Ihre Website zu ersetzen",
+      "ownership": "Das Eigentum an Ihren Materialien zu verlieren",
+      "services": "Die Kontrolle über Ihre Angebote abzugeben",
+      "data": "Vertrauliche Informationen automatisch zu teilen",
+      "money": "Eine finanzielle Verpflichtung einzugehen"
+    },
+    "honest": "Wir können weder mehr Publikum noch Fördermittel oder eine Zahl von Anfragen versprechen, und wir tun auch nicht so."
+  },
+  "dashboard": {
+    "title": "Ihre Organisation, in Ihren Händen",
+    "text": "Eine funktionierende Demonstration dessen, was ein teilnehmender Verein verwalten könnte. Legen Sie einen Termin an, und er erscheint auf dem Telefon auf dieser Seite.",
+    "englishOnly": "Diese Demonstration ist vorerst nur auf Englisch verfügbar.",
+    "cta": "Die Verwaltung ausprobieren"
+  },
+  "invitation": {
+    "title": "Gestalten Sie die Zukunft der weltweiten Stotter-Hilfe mit.",
+    "text": "Noch sind keine Gründungspartner bestätigt. Genau darum geht es bei dieser Einladung: die Plattform mit den Organisationen zu gestalten, die diese Gemeinschaft am besten kennen.",
+    "cta": "Interesse bekunden",
+    "cta2": "Was es für Vereine bedeutet",
+    "can": {
+      "feedback": "Rückmeldung zum Vorschlag geben",
+      "needs": "Auf ungedeckten Bedarf hinweisen",
+      "safety": "Zu Barrierefreiheit und Schutz beraten",
+      "tools": "Werkzeuge für Organisationen mitgestalten",
+      "pilot": "An einem späteren Pilotprojekt teilnehmen, wenn beide Seiten es wollen"
+    },
+    "none": "Das gemeinsame Erkunden verpflichtet Sie zu nichts."
+  },
+  "founder": {
+    "title": "Am Anfang stand eine einfache Frage",
+    "role": "Gründer",
+    "photo": "Foto folgt",
+    "more": "Mehr über den Gründer"
+  },
+  "faq": {
+    "title": "Berechtigte Fragen",
+    "text": "Wo etwas nicht entschieden ist, sagen wir es.",
+    "open": "Noch nicht entschieden",
+    "all": "Alle Fragen lesen"
+  },
+  "form": {
+    "title": "Kommen wir ins Gespräch",
+    "text": "Erzählen Sie uns, wer Sie sind und was Sie interessiert. Es dauert etwa zwei Minuten und verpflichtet zu nichts.",
+    "after": {
+      "one": "Wir lesen Ihre Nachricht und antworten persönlich.",
+      "two": "Wir sprechen uns schriftlich oder per Anruf, ganz wie Sie möchten.",
+      "three": "Sie entscheiden, ob es weitergeht."
+    },
+    "or": "Oder schreiben Sie an",
+    "demoNotice": "Dieses Formular ist eine Demonstration. Nichts, was Sie eingeben, wird gesendet oder gespeichert.",
+    "organisation": "Organisation",
+    "country": "Land",
+    "website": "Website",
+    "contactName": "Ihr Name",
+    "role": "Ihre Funktion",
+    "email": "E-Mail-Adresse",
+    "language": "Bevorzugte Sprache",
+    "interests": "Worüber möchten Sie sprechen?",
+    "interest": {
+      "listing": "Unsere Organisation eintragen",
+      "events": "Termine bekannt machen",
+      "resources": "Materialien teilen",
+      "enquiries": "Anfragen erhalten",
+      "community": "Zusammenarbeit in der Gemeinschaft",
+      "pilot": "An einem Pilotprojekt teilnehmen",
+      "feedback": "Rückmeldung geben",
+      "international": "Internationale Partnerschaften"
+    },
+    "message": "Möchten Sie noch etwas ergänzen?",
+    "optional": "freiwillig",
+    "consent": "Ich bin einverstanden, dass diese Angaben zur Beantwortung meiner Interessenbekundung verwendet werden.",
+    "privacyDemo": "Im Demonstrationsmodus bleiben die Angaben in diesem Browser-Tab und verschwinden, wenn Sie ihn schließen.",
+    "privacyLive": "Ihre Angaben dienen nur dazu, Ihnen zu antworten. Sie werden nicht weitergegeben, und Sie können ihre Löschung verlangen.",
+    "submit": "Senden",
+    "submitDemo": "Demonstration abschließen",
+    "error": {
+      "organisation": "Geben Sie den Namen Ihrer Organisation ein.",
+      "country": "Geben Sie ein Land ein.",
+      "website": "Geben Sie eine Adresse wie example.org ein oder lassen Sie das Feld leer.",
+      "contactName": "Geben Sie Ihren Namen ein.",
+      "role": "Geben Sie Ihre Funktion ein.",
+      "email": "Geben Sie eine Adresse wie name@example.org ein.",
+      "interests": "Wählen Sie mindestens ein Thema.",
+      "consent": "Setzen Sie das Häkchen, damit wir antworten dürfen."
+    },
+    "demoTitle": "Es wurde nichts gesendet",
+    "demoText": "Das Formular funktioniert, ist aber noch mit keinem Postfach verbunden. Sie können eine Kopie Ihres Textes behalten.",
+    "sentTitle": "Danke. Ihre Nachricht wurde gesendet.",
+    "sentText": "Wir antworten an die angegebene Adresse.",
+    "failedTitle": "Ihre Nachricht wurde nicht gesendet",
+    "failedText": "Etwas ist schiefgegangen. Behalten Sie unten eine Kopie und versuchen Sie es erneut.",
+    "download": "Kopie herunterladen",
+    "byEmail": "Per E-Mail senden",
+    "again": "Zurück zum Formular",
+    "subject": "Interessenbekundung"
+  },
+  "eventsPage": {
+    "title": "Termine und Bibliothek",
+    "text": "Alles an einem Ort, egal wer es veranstaltet. Die Zeiten erscheinen in Ihrer Zeitzone.",
+    "type": "Art des Termins",
+    "near": "Land",
+    "date": "Wann",
+    "week": "Nächste 7 Tage",
+    "fortnight": "Nächste 14 Tage",
+    "month": "Nächste 30 Tage",
+    "fictional": "Alle Termine hier sind erfundene Beispiele erfundener Organisationen.",
+    "count": "{count, plural, =0 {Keine Termine} one {# Termin} other {# Termine}}",
+    "previous": "Voriger Monat",
+    "next": "Nächster Monat",
+    "close": "Schließen",
+    "libraryTitle": "Die Bibliothek",
+    "libraryText": "Einträge mit Link führen zum Original auf der Website des Herausgebers. Beispiele sind gekennzeichnet.",
+    "collections": "Sammlungen"
+  },
+  "vision": {
+    "title": "Eine Welt, in der niemand, der stottert, allein bleibt.",
+    "text": "Unser Auftrag ist es, die weltweite Stotter-Gemeinschaft auf einer mehrsprachigen Plattform zu vereinen, die Informationen, Termine, Kontakte und Unterstützung überall leichter erreichbar macht.",
+    "principlesTitle": "Woran wir festhalten",
+    "principles": {
+      "collaboration": {
+        "name": "Zusammenarbeit statt Wettbewerb",
+        "text": "Wir bringen bestehende Organisationen zusammen und würdigen ihre Arbeit."
+      },
+      "connection": {
+        "name": "Verbinden statt ersetzen",
+        "text": "Vereine behalten ihre Identität, ihre Angebote und ihre Beziehungen."
+      },
+      "borders": {
+        "name": "Keine Grenzen",
+        "text": "Eine Online-Gruppe auf einem anderen Kontinent kann genau die richtige sein."
+      },
+      "respect": {
+        "name": "Jede Erfahrung zählt",
+        "text": "Es gibt nicht die eine Art zu stottern und nicht die eine Art, es zu erleben. Niemand hier muss repariert werden."
+      },
+      "languages": {
+        "name": "Jede Sprache zählt",
+        "text": "Lokale Sprachen und Kulturen zuerst, mit Übersetzung als Brücke."
+      },
+      "judgement": {
+        "name": "Unterstützung ohne Urteil",
+        "text": "Jeder Mensch wählt, was er möchte, auch gar nichts."
+      }
+    },
+    "dayTitle": "Ein Tag in der Gemeinschaft",
+    "dayText": "Fünf beispielhafte Szenen. Es sind keine Erfahrungsberichte, und die Personen sind nicht echt."
+  },
+  "appPage": {
+    "safeTitle": "Sicherheit kommt zuerst",
+    "safeText": "Zu einer echten Gemeinschaft könnten Menschen verschiedenen Alters gehören. Dies sind Anforderungen an einen künftigen Dienst. Sie sind noch nicht umgesetzt oder genehmigt.",
+    "safeLink": "Was echt ist und was simuliert",
+    "safe": {
+      "age": "Altersgerechte Angebote mit angemessener Altersprüfung",
+      "moderation": "Geschulte Moderation, mit Melden und Blockieren in jedem Gespräch",
+      "messaging": "Nachrichten nur mit Zustimmung und nie zwischen Erwachsenen und Kindern",
+      "location": "Niemals genaue Standorte",
+      "peers": "Schulung und Begleitung für alle Peer-Begleitenden",
+      "escalation": "Klare Schritte, um eine Sorge zu melden und dringende Hilfe zu erreichen"
+    }
+  },
+  "networkPage": {
+    "correct": "Wenn Sie eine hier aufgeführte Organisation vertreten und etwas berichtigen oder entfernen möchten, melden Sie sich bitte."
+  },
+  "charitiesPage": {
+    "phoneTitle": "Und das würden die Menschen sehen",
+    "phoneText": "Telefon und Verwaltung nutzen dieselben Beispieldaten. Veröffentlichen Sie oben einen Termin und finden Sie ihn hier unter Termine."
+  },
+  "contactPage": {
+    "title": "Kontakt",
+    "text": "Dies ist eine kleine, unabhängige Initiative. Nachrichten liest der Gründer.",
+    "charity": "Sie arbeiten für einen Verein",
+    "charityText": "Das Formular zur Interessenbekundung ist der beste Anfang.",
+    "charityCta": "Interesse bekunden",
+    "write": "Sie schreiben lieber",
+    "noEmail": "Eine E-Mail-Adresse wird hier bald veröffentlicht.",
+    "support": "Sie suchen Unterstützung",
+    "supportText": "Die Plattform ist noch nicht in Betrieb, deshalb können wir selbst keine Hilfe anbieten. Das Verzeichnis nennt Organisationen, die vielleicht helfen können.",
+    "supportCta": "Zum Verzeichnis",
+    "urgent": "Es ist dringend",
+    "urgentText": "Diese Website ist kein Notdienst. Wählen Sie im Notfall die Notrufnummer Ihres Landes."
   }
- },
- "model": {
-  "title": "Alle behalten ihren Platz. Wir bauen <a>den Tisch.</a>",
-  "text": "Wenn wir bestehende Organisationen zusammenbringen, wird ihre gemeinsame Arbeit leichter zu entdecken, zugänglicher und besser verbunden.",
-  "centre": "Ein gemeinsamer Ort, um gefunden zu werden",
-  "alt": "Ein runder Tisch von oben. Darum sitzen Organisationen, Termine, Materialien, Angebote, Menschen, die stottern, Familien und Gleichgesinnte. Die gemeinsame Plattform ist der Tisch in der Mitte.",
-  "seats": {
-   "organisations": {
-    "name": "Vereine und Organisationen",
-    "short": "Vereine",
-    "text": "Sie bringen Wissen, Vertrauen und jahrelange Arbeit mit. Name, Unabhängigkeit, Website und Gemeinschaft bleiben ihre eigenen."
-   },
-   "events": {
-    "name": "Termine",
-    "short": "Termine",
-    "text": "Einmal eingetragen, dann sichtbar für alle, die diese Sprache sprechen, in ihrer eigenen Zeitzone."
-   },
-   "resources": {
-    "name": "Artikel und Ratgeber",
-    "short": "Ratgeber",
-    "text": "Sie bleiben auf der Website des Herausgebers. Die Plattform hilft, sie zu finden, und schickt Lesende dorthin."
-   },
-   "services": {
-    "name": "Unterstützungsangebote",
-    "short": "Hilfe",
-    "text": "Jede Organisation entscheidet, was sie anbietet und ob sie Anfragen annimmt. Ohne Einwilligung wird nichts geteilt."
-   },
-   "people": {
-    "name": "Menschen, die stottern",
-    "short": "Menschen",
-    "text": "Sie suchen, was sie möchten, in ihrer Sprache und ohne Konto."
-   },
-   "families": {
-    "name": "Familien",
-    "short": "Familien",
-    "text": "Sie finden klare Informationen und andere Eltern mit denselben Fragen."
-   },
-   "peers": {
-    "name": "Verbindungen untereinander",
-    "short": "Peers",
-    "text": "Menschen mit Erfahrung und Menschen, die davon hören möchten, verbunden nur, wenn beide es wollen."
-   }
-  }
- },
- "map": {
-  "title": "Gute Arbeit geschieht auf <a>jedem Kontinent.</a>",
-  "text": "Ziel ist es, Organisationen über Länder, Sprachen und Gemeinschaften hinweg zu verbinden. Diese Karte beginnt mit dem, was öffentlich bekannt ist, und zeigt, wie ein volleres Netzwerk aussehen könnte.",
-  "search": "Name, Stadt oder Land",
-  "count": "{count, plural, =0 {Keine Organisation} one {# Organisation} other {# Organisationen}}",
-  "results": "Organisationen",
-  "view": "Ansicht",
-  "back": "Alle Organisationen",
-  "where": "Wo",
-  "country": "Land",
-  "status": "Eintrag",
-  "type": "Art der Organisation",
-  "meeting": "Art der Treffen",
-  "google": "In Google Maps öffnen",
-  "legend": {
-   "confirmed": "Hat der Teilnahme schriftlich zugestimmt. Bisher gibt es keine.",
-   "listed": "Eine echte Organisation, nach öffentlichen Informationen dargestellt. Kein Partner, keine Befürwortung.",
-   "illustrative": "Erfunden, um zu zeigen, wie ein vollständiges Profil aussehen könnte."
-  },
-  "more": "Gesamtes Verzeichnis öffnen"
- },
- "tour": {
-  "title": "Ein Rundgang durch die App",
-  "text": "Alles auf dem Telefon funktioniert. Erkunden Sie es selbst oder lassen Sie sich sechs Stellen zum Einstieg zeigen.",
-  "play": "Rundgang starten",
-  "pause": "Pause",
-  "steps": {
-   "discover": {
-    "name": "Vereine entdecken",
-    "text": "Suchen Sie nach Land, Sprache oder Art der Hilfe, als Liste oder auf der Karte."
-   },
-   "events": {
-    "name": "Termine erkunden",
-    "text": "Sehen Sie die Ortszeit und Ihre eigene, die Kosten und die Barrierefreiheit."
-   },
-   "library": {
-    "name": "Informationen finden",
-    "text": "Sammlungen für Eltern, Studierende und Berufstätige, verlinkt mit der Quelle."
-   },
-   "community": {
-    "name": "Teil der Gemeinschaft werden",
-    "text": "Gespräche ohne Followerzahlen und Beliebtheitswerte."
-   },
-   "support": {
-    "name": "Nach Hilfe fragen",
-    "text": "Sieben kurze Fragen, klare Gründe und Ihre Einwilligung, bevor etwas geteilt wird."
-   },
-   "languages": {
-    "name": "Über Sprachen hinweg verbinden",
-    "text": "Lesen Sie einen Beitrag im Original oder lassen Sie ihn übersetzen."
-   }
-  }
- },
- "eventsHome": {
-  "title": "Ein Kalender, von <a>vielen Händen</a> geführt.",
-  "text": "Kein Durchsuchen von einem Dutzend Websites und Rundbriefen mehr. Jede Organisation trägt ihre Termine ein, und alle können sie finden.",
-  "fictional": "Beispieltermine erfundener Organisationen.",
-  "all": "Alle Termine und der Kalender",
-  "libraryTitle": "Eine Bibliothek, die zur Quelle führt",
-  "libraryText": "Diese Links sind echt. Jeder führt zu der Organisation, die den Text geschrieben hat, denn ihre Arbeit sollte in ihren eigenen Worten gelesen werden."
- },
- "communityHome": {
-  "title": "Verstanden werden, ohne sich zu erklären",
-  "text": "Menschen erzählen von einem gewöhnlichen Tag, stellen einander Fragen und sind freundlich verschiedener Meinung. Manche machen Therapie, manche nicht. Alle gehören dazu.",
-  "fictional": "Ein erfundenes Gespräch für diese Demonstration.",
-  "peerTitle": "Immer klar, mit wem Sie sprechen",
-  "peerText": "Peer-Begleitende bringen gelebte Erfahrung mit. Sie sind keine Fachtherapeuten, und die App lässt daran nie Zweifel.",
-  "roles": {
-   "member": "Alle, die mitmachen",
-   "peer": "Teilt gelebte Erfahrung",
-   "mentor": "Hat eine Schulung bei einer Organisation abgeschlossen",
-   "charity": "Spricht für eine Organisation",
-   "professional": "Hat eine einschlägige Qualifikation"
-  }
- },
- "supportHome": {
-  "title": "Vom Finden zur Hilfe",
-  "text": "Ein paar Fragen ohne Eile führen zu passenden Organisationen, mit einer Begründung für jeden Vorschlag. Man wählt eine aus, oder keine.",
-  "cta": "Den Weg ausprobieren",
-  "choose": "Sie entscheiden, was geteilt wird",
-  "receipt": "Was die Organisation sehen würde",
-  "nothing": "Gar nichts",
-  "withdraw": "In einem echten Dienst könnten Sie das jederzeit zurückziehen.",
-  "share": {
-   "need": {
-    "label": "Was helfen würde",
-    "value": "Einer Gruppe beitreten"
-   },
-   "language": {
-    "label": "Sprache",
-    "value": "Portugiesisch"
-   },
-   "region": {
-    "label": "Ungefähre Region",
-    "value": "Südamerika"
-   },
-   "age": {
-    "label": "Altersgruppe",
-    "value": "Erwachsen"
-   },
-   "contact": {
-    "label": "Antwort per",
-    "value": "Textnachricht"
-   },
-   "name": {
-    "label": "Vorname",
-    "value": "Beispielname"
-   }
-  }
- },
- "languagesHome": {
-  "title": "Nicht nachträglich übersetzt. Von Anfang an mehrsprachig.",
-  "text": "Wählen Sie eine Sprache und lesen Sie dasselbe Versprechen. Website und App gibt es in neun Sprachen, weitere können folgen.",
-  "choose": "Anzeigen auf",
-  "note": "Diese Übersetzungen sind Entwürfe und müssen von Menschen geprüft werden, die die jeweilige Sprache sprechen. Klinische Inhalte sowie Texte zu Einwilligung und Schutz würden vor der Veröffentlichung immer von einem Menschen geprüft."
- },
- "benefits": {
-  "title": "Ihre Arbeit. Mehr Reichweite. Eine stärkere <a>weltweite Gemeinschaft.</a>",
-  "text": "Organisationen in aller Welt bieten bereits wertvolle Unterstützung, Materialien und Möglichkeiten. Wir möchten diese Arbeit auf einer zugänglichen Plattform zusammenbringen, damit mehr Menschen entdecken, was es schon gibt.",
-  "gainTitle": "Was die Teilnahme bieten könnte",
-  "gain": {
-   "visible": {
-    "name": "Leichter gefunden werden",
-    "text": "Wer in Ihrer Sprache oder in Ihrer Nähe sucht, könnte Sie finden, ohne Ihren Namen zu kennen."
-   },
-   "events": {
-    "name": "Den Raum füllen",
-    "text": "Ein Termin, einmal eingetragen, erscheint im gemeinsamen Kalender, bei allen, die Ihnen folgen, und in der Suche."
-   },
-   "reach": {
-    "name": "Mehr gelesen werden",
-    "text": "Ihre Ratgeber bleiben auf Ihrer Website und erreichen Menschen, die Ihr Rundbrief nicht erreicht."
-   },
-   "enquiries": {
-    "name": "Besser vorbereitete Anfragen erhalten",
-    "text": "Die Menschen wissen, was Sie anbieten, und haben zugestimmt, ihre Frage mit Ihnen zu teilen."
-   },
-   "learn": {
-    "name": "Mit anderen arbeiten",
-    "text": "Lernen Sie Organisationen mit denselben Fragen kennen und planen Sie gemeinsam Kampagnen oder Veranstaltungen."
-   }
-  },
-  "notTitle": "Was es nicht bedeuten würde",
-  "not": {
-   "independence": "Unabhängigkeit oder Identität aufzugeben",
-   "website": "Ihre Website zu ersetzen",
-   "ownership": "Das Eigentum an Ihren Materialien zu verlieren",
-   "services": "Die Kontrolle über Ihre Angebote abzugeben",
-   "data": "Vertrauliche Informationen automatisch zu teilen",
-   "money": "Eine finanzielle Verpflichtung einzugehen"
-  },
-  "honest": "Wir können weder mehr Publikum noch Fördermittel oder eine Zahl von Anfragen versprechen, und wir tun auch nicht so."
- },
- "dashboard": {
-  "title": "Ihre Organisation, in Ihren Händen",
-  "text": "Eine funktionierende Demonstration dessen, was ein teilnehmender Verein verwalten könnte. Legen Sie einen Termin an, und er erscheint auf dem Telefon auf dieser Seite.",
-  "englishOnly": "Diese Demonstration ist vorerst nur auf Englisch verfügbar.",
-  "cta": "Die Verwaltung ausprobieren"
- },
- "invitation": {
-  "title": "Gestalten Sie die Zukunft der weltweiten Stotter-Hilfe mit.",
-  "text": "Noch sind keine Gründungspartner bestätigt. Genau darum geht es bei dieser Einladung: die Plattform mit den Organisationen zu gestalten, die diese Gemeinschaft am besten kennen.",
-  "cta": "Interesse bekunden",
-  "cta2": "Was es für Vereine bedeutet",
-  "can": {
-   "feedback": "Rückmeldung zum Vorschlag geben",
-   "needs": "Auf ungedeckten Bedarf hinweisen",
-   "safety": "Zu Barrierefreiheit und Schutz beraten",
-   "tools": "Werkzeuge für Organisationen mitgestalten",
-   "pilot": "An einem späteren Pilotprojekt teilnehmen, wenn beide Seiten es wollen"
-  },
-  "none": "Das gemeinsame Erkunden verpflichtet Sie zu nichts."
- },
- "founder": {
-  "title": "Am Anfang stand eine einfache Frage",
-  "role": "Gründer",
-  "photo": "Foto folgt",
-  "more": "Mehr über den Gründer"
- },
- "faq": {
-  "title": "Berechtigte Fragen",
-  "text": "Wo etwas nicht entschieden ist, sagen wir es.",
-  "open": "Noch nicht entschieden",
-  "all": "Alle Fragen lesen"
- },
- "form": {
-  "title": "Kommen wir ins Gespräch",
-  "text": "Erzählen Sie uns, wer Sie sind und was Sie interessiert. Es dauert etwa zwei Minuten und verpflichtet zu nichts.",
-  "after": {
-   "one": "Wir lesen Ihre Nachricht und antworten persönlich.",
-   "two": "Wir sprechen uns schriftlich oder per Anruf, ganz wie Sie möchten.",
-   "three": "Sie entscheiden, ob es weitergeht."
-  },
-  "or": "Oder schreiben Sie an",
-  "demoNotice": "Dieses Formular ist eine Demonstration. Nichts, was Sie eingeben, wird gesendet oder gespeichert.",
-  "organisation": "Organisation",
-  "country": "Land",
-  "website": "Website",
-  "contactName": "Ihr Name",
-  "role": "Ihre Funktion",
-  "email": "E-Mail-Adresse",
-  "language": "Bevorzugte Sprache",
-  "interests": "Worüber möchten Sie sprechen?",
-  "interest": {
-   "listing": "Unsere Organisation eintragen",
-   "events": "Termine bekannt machen",
-   "resources": "Materialien teilen",
-   "enquiries": "Anfragen erhalten",
-   "community": "Zusammenarbeit in der Gemeinschaft",
-   "pilot": "An einem Pilotprojekt teilnehmen",
-   "feedback": "Rückmeldung geben",
-   "international": "Internationale Partnerschaften"
-  },
-  "message": "Möchten Sie noch etwas ergänzen?",
-  "optional": "freiwillig",
-  "consent": "Ich bin einverstanden, dass diese Angaben zur Beantwortung meiner Interessenbekundung verwendet werden.",
-  "privacyDemo": "Im Demonstrationsmodus bleiben die Angaben in diesem Browser-Tab und verschwinden, wenn Sie ihn schließen.",
-  "privacyLive": "Ihre Angaben dienen nur dazu, Ihnen zu antworten. Sie werden nicht weitergegeben, und Sie können ihre Löschung verlangen.",
-  "submit": "Senden",
-  "submitDemo": "Demonstration abschließen",
-  "error": {
-   "organisation": "Geben Sie den Namen Ihrer Organisation ein.",
-   "country": "Geben Sie ein Land ein.",
-   "website": "Geben Sie eine Adresse wie example.org ein oder lassen Sie das Feld leer.",
-   "contactName": "Geben Sie Ihren Namen ein.",
-   "role": "Geben Sie Ihre Funktion ein.",
-   "email": "Geben Sie eine Adresse wie name@example.org ein.",
-   "interests": "Wählen Sie mindestens ein Thema.",
-   "consent": "Setzen Sie das Häkchen, damit wir antworten dürfen."
-  },
-  "demoTitle": "Es wurde nichts gesendet",
-  "demoText": "Das Formular funktioniert, ist aber noch mit keinem Postfach verbunden. Sie können eine Kopie Ihres Textes behalten.",
-  "sentTitle": "Danke. Ihre Nachricht wurde gesendet.",
-  "sentText": "Wir antworten an die angegebene Adresse.",
-  "failedTitle": "Ihre Nachricht wurde nicht gesendet",
-  "failedText": "Etwas ist schiefgegangen. Behalten Sie unten eine Kopie und versuchen Sie es erneut.",
-  "download": "Kopie herunterladen",
-  "byEmail": "Per E-Mail senden",
-  "again": "Zurück zum Formular",
-  "subject": "Interessenbekundung"
- },
- "eventsPage": {
-  "title": "Termine und Bibliothek",
-  "text": "Alles an einem Ort, egal wer es veranstaltet. Die Zeiten erscheinen in Ihrer Zeitzone.",
-  "type": "Art des Termins",
-  "near": "Land",
-  "date": "Wann",
-  "week": "Nächste 7 Tage",
-  "fortnight": "Nächste 14 Tage",
-  "month": "Nächste 30 Tage",
-  "fictional": "Alle Termine hier sind erfundene Beispiele erfundener Organisationen.",
-  "count": "{count, plural, =0 {Keine Termine} one {# Termin} other {# Termine}}",
-  "previous": "Voriger Monat",
-  "next": "Nächster Monat",
-  "close": "Schließen",
-  "libraryTitle": "Die Bibliothek",
-  "libraryText": "Einträge mit Link führen zum Original auf der Website des Herausgebers. Beispiele sind gekennzeichnet.",
-  "collections": "Sammlungen"
- },
- "vision": {
-  "title": "Eine Welt, in der niemand, der stottert, allein bleibt.",
-  "text": "Unser Auftrag ist es, die weltweite Stotter-Gemeinschaft auf einer mehrsprachigen Plattform zu vereinen, die Informationen, Termine, Kontakte und Unterstützung überall leichter erreichbar macht.",
-  "principlesTitle": "Woran wir festhalten",
-  "principles": {
-   "collaboration": {
-    "name": "Zusammenarbeit statt Wettbewerb",
-    "text": "Wir bringen bestehende Organisationen zusammen und würdigen ihre Arbeit."
-   },
-   "connection": {
-    "name": "Verbinden statt ersetzen",
-    "text": "Vereine behalten ihre Identität, ihre Angebote und ihre Beziehungen."
-   },
-   "borders": {
-    "name": "Keine Grenzen",
-    "text": "Eine Online-Gruppe auf einem anderen Kontinent kann genau die richtige sein."
-   },
-   "respect": {
-    "name": "Jede Erfahrung zählt",
-    "text": "Es gibt nicht die eine Art zu stottern und nicht die eine Art, es zu erleben. Niemand hier muss repariert werden."
-   },
-   "languages": {
-    "name": "Jede Sprache zählt",
-    "text": "Lokale Sprachen und Kulturen zuerst, mit Übersetzung als Brücke."
-   },
-   "judgement": {
-    "name": "Unterstützung ohne Urteil",
-    "text": "Jeder Mensch wählt, was er möchte, auch gar nichts."
-   }
-  },
-  "dayTitle": "Ein Tag in der Gemeinschaft",
-  "dayText": "Fünf beispielhafte Szenen. Es sind keine Erfahrungsberichte, und die Personen sind nicht echt."
- },
- "appPage": {
-  "safeTitle": "Sicherheit kommt zuerst",
-  "safeText": "Zu einer echten Gemeinschaft könnten Menschen verschiedenen Alters gehören. Dies sind Anforderungen an einen künftigen Dienst. Sie sind noch nicht umgesetzt oder genehmigt.",
-  "safeLink": "Was echt ist und was simuliert",
-  "safe": {
-   "age": "Altersgerechte Angebote mit angemessener Altersprüfung",
-   "moderation": "Geschulte Moderation, mit Melden und Blockieren in jedem Gespräch",
-   "messaging": "Nachrichten nur mit Zustimmung und nie zwischen Erwachsenen und Kindern",
-   "location": "Niemals genaue Standorte",
-   "peers": "Schulung und Begleitung für alle Peer-Begleitenden",
-   "escalation": "Klare Schritte, um eine Sorge zu melden und dringende Hilfe zu erreichen"
-  }
- },
- "networkPage": {
-  "correct": "Wenn Sie eine hier aufgeführte Organisation vertreten und etwas berichtigen oder entfernen möchten, melden Sie sich bitte."
- },
- "charitiesPage": {
-  "phoneTitle": "Und das würden die Menschen sehen",
-  "phoneText": "Telefon und Verwaltung nutzen dieselben Beispieldaten. Veröffentlichen Sie oben einen Termin und finden Sie ihn hier unter Termine."
- },
- "contactPage": {
-  "title": "Kontakt",
-  "text": "Dies ist eine kleine, unabhängige Initiative. Nachrichten liest der Gründer.",
-  "charity": "Sie arbeiten für einen Verein",
-  "charityText": "Das Formular zur Interessenbekundung ist der beste Anfang.",
-  "charityCta": "Interesse bekunden",
-  "write": "Sie schreiben lieber",
-  "noEmail": "Eine E-Mail-Adresse wird hier bald veröffentlicht.",
-  "support": "Sie suchen Unterstützung",
-  "supportText": "Die Plattform ist noch nicht in Betrieb, deshalb können wir selbst keine Hilfe anbieten. Das Verzeichnis nennt Organisationen, die vielleicht helfen können.",
-  "supportCta": "Zum Verzeichnis",
-  "urgent": "Es ist dringend",
-  "urgentText": "Diese Website ist kein Notdienst. Wählen Sie im Notfall die Notrufnummer Ihres Landes."
- }
 }

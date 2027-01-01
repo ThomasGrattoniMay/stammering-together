@@ -114,7 +114,7 @@ export function WorldMap({ organisations, selectedId, selectedCountry, onSelect,
   };
 
   return (
-    <div role="region" aria-label={labels.map} className={`relative isolate overflow-hidden bg-sage ${className ?? ""}`} data-provider={engine?.provider} dir="ltr">
+    <div role="region" aria-label={labels.map} className={`light relative isolate overflow-hidden bg-sage ${className ?? ""}`} data-provider={engine?.provider} dir="ltr">
       <div ref={container} className="absolute inset-0" />
       {failed && <p role="alert" className="absolute inset-0 grid place-items-center p-8 text-center text-sm">{labels.failed}</p>}
       <div className="absolute end-3 bottom-8 z-10 flex flex-col overflow-hidden rounded-xl border border-line bg-white">

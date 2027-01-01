@@ -1,542 +1,545 @@
 {
- "common": {
-  "skip": "Skip to content",
-  "englishOnly": "This part is only available in English for now.",
-  "seeInApp": "See it in the app"
- },
- "nav": {
-  "main": "Main",
-  "vision": "Our vision",
-  "app": "Explore the app",
-  "network": "Global network",
-  "charities": "For charities",
-  "about": "About",
-  "events": "Events and library",
-  "faq": "Questions",
-  "contact": "Contact",
-  "involved": "Get involved",
-  "demo": "About this demonstration",
-  "cta": "Become a founding partner",
-  "open": "Open menu",
-  "close": "Close menu",
-  "language": "Language"
- },
- "footer": {
-  "nav": "Footer",
-  "line": "One platform. Many organisations. One global community.",
-  "notice": "{name} is a working title. This website demonstrates a proposed platform. It is not a registered charity, no organisation has joined yet, and the app is not in operation. People, messages, events and figures shown inside the demonstrations are fictional. Real organisations are listed from public information only."
- },
- "phone": {
-  "label": "Interactive app demonstration",
-  "demo": "Demonstration, sample data",
-  "reset": "Reset",
-  "expand": "Open full screen",
-  "close": "Close the app"
- },
- "hero": {
-  "label": "An initiative for the global stammering community",
-  "title": "Connecting the world of <a>stammering.</a>",
-  "text": "Imagine one place where people who stammer can discover support, connect with others and explore the work of charities around the world. We are building a platform to make that vision possible.",
-  "cta": "Become a founding partner",
-  "cta2": "Explore the app",
-  "note": "An independent initiative seeking founding charity collaborators.",
-  "languages": "Choose the language of the app",
-  "languagesHint": "Tap a greeting. The app changes language."
- },
- "mission": {
-  "statement": "Where you live, the language you speak and your circumstances should not decide whether you can find support, or find each other.",
-  "one": "Around the world, charities and self-help groups already do this work with great care. Much of it is hard to find from outside.",
-  "two": "We want to unite that work on one multilingual platform, so that more people discover what already exists."
- },
- "challenge": {
-  "title": "Support exists. Finding it should be easier.",
-  "text": "A group here, a leaflet there, a video shared once in a chat. Useful information is spread across many websites, languages and countries, and most people only ever see a small part of it.",
-  "evidence": "Stammering is common. The <link>NHS estimates</link> that it affects about 1 in 50 adults, and that about 1 in 12 young children go through a phase of it.",
-  "toggle": "Compare",
-  "today": "Today",
-  "together": "Together",
-  "todayNote": "An illustration of where one person might have to look.",
-  "togetherNote": "The same seven things, each still belonging to the organisation that made it.",
-  "slips": {
-   "group": {
-    "what": "Evening group, second Tuesday",
-    "where": "On a charity’s website"
-   },
-   "leaflet": {
-    "what": "Leaflet for teachers",
-    "where": "In a clinic waiting room"
-   },
-   "post": {
-    "what": "Workshop on job interviews",
-    "where": "In a social media post"
-   },
-   "newsletter": {
-    "what": "Family weekend, last places",
-    "where": "In a members’ newsletter"
-   },
-   "chat": {
-    "what": "“Does anyone know a group in Arabic?”",
-    "where": "In a private group chat"
-   },
-   "pdf": {
-    "what": "Guide for parents, in French",
-    "where": "In a PDF, page 14"
-   },
-   "talk": {
-    "what": "Talk by students who stammer",
-    "where": "On a video channel"
-   }
-  }
- },
- "model": {
-  "title": "Everyone keeps their own seat. We build <a>the table.</a>",
-  "text": "By bringing existing organisations together, we can make their collective work easier to discover, more accessible and more connected.",
-  "centre": "One shared place to be found",
-  "alt": "A round table seen from above. Around it sit organisations, events, resources, services, people who stammer, families and peers. The shared platform is the table in the middle.",
-  "seats": {
-   "organisations": {
-    "name": "Charities and organisations",
-    "short": "Charities",
-    "text": "Bring expertise, trust and years of work. They keep their name, independence, website and community."
-   },
-   "events": {
-    "name": "Events",
-    "short": "Events",
-    "text": "Listed once by the organiser, then shown to people who speak that language, in their own time zone."
-   },
-   "resources": {
-    "name": "Articles and guides",
-    "short": "Guides",
-    "text": "Stay on the publisher’s own website. The platform helps people find them and sends readers there."
-   },
-   "services": {
-    "name": "Support services",
-    "short": "Support",
-    "text": "Each organisation decides what it offers and whether it takes enquiries. Nothing is shared without consent."
-   },
-   "people": {
-    "name": "People who stammer",
-    "short": "People",
-    "text": "Look for what they want, in the language they prefer, without needing an account to browse."
-   },
-   "families": {
-    "name": "Families",
-    "short": "Families",
-    "text": "Find clear information and other parents who have asked the same questions."
-   },
-   "peers": {
-    "name": "Peer connections",
-    "short": "Peers",
-    "text": "People with experience to share, and people who would like to hear it, connected only when both agree."
-   }
-  }
- },
- "map": {
-  "title": "Good work is happening on <a>every continent.</a>",
-  "text": "The ambition is to connect organisations across countries, languages and communities. This map starts with what is already public, and shows how a fuller network could look.",
-  "search": "Search by name, city or country",
-  "count": "{count, plural, =0 {No organisations} one {# organisation} other {# organisations}}",
-  "results": "Organisations",
-  "view": "View",
-  "back": "All organisations",
-  "where": "Where",
-  "country": "Country",
-  "status": "Listing",
-  "type": "Kind of organisation",
-  "meeting": "How they meet",
-  "google": "Open in Google Maps",
-  "legend": {
-   "confirmed": "Has agreed in writing to take part. There are none yet.",
-   "listed": "A real organisation, shown from public information. Not a partner, and no endorsement is implied.",
-   "illustrative": "Fictional, to show what a complete profile could look like."
+  "common": {
+    "skip": "Skip to content",
+    "englishOnly": "This part is only available in English for now.",
+    "seeInApp": "See it in the app"
   },
-  "more": "Open the full directory"
- },
- "tour": {
-  "title": "Take the app for a walk",
-  "text": "Everything on the phone works. Explore it yourself, or let the tour show you six places to start.",
-  "play": "Play the tour",
-  "pause": "Pause",
-  "steps": {
-   "discover": {
-    "name": "Discover charities",
-    "text": "Search by country, language or kind of support, as a list or on a map."
-   },
-   "events": {
-    "name": "Explore events",
-    "text": "See the organiser’s time and your own, what it costs and how accessible it is."
-   },
-   "library": {
-    "name": "Find information",
-    "text": "Collections for parents, students and people at work, linked to the original source."
-   },
-   "community": {
-    "name": "Join the community",
-    "text": "Conversations without follower counts or popularity scores."
-   },
-   "support": {
-    "name": "Ask for support",
-    "text": "Seven short questions, clear reasons for each suggestion, and consent before anything is shared."
-   },
-   "languages": {
-    "name": "Connect across languages",
-    "text": "Read a post in the language it was written in, or ask for a translation."
-   }
-  }
- },
- "eventsHome": {
-  "title": "One calendar, kept by <a>many hands.</a>",
-  "text": "No more checking a dozen websites and newsletters. Each organisation adds its own events, and everyone can find them.",
-  "fictional": "Sample events by fictional organisations.",
-  "all": "All events and the calendar",
-  "libraryTitle": "A library that points home",
-  "libraryText": "These links are real. Each one leads to the organisation that wrote it, because their work should be read in their own words."
- },
- "communityHome": {
-  "title": "Being understood, without explaining",
-  "text": "People share what an ordinary day is like, ask each other things and disagree kindly. Some are in therapy and some are not. Both belong.",
-  "fictional": "A fictional conversation written for this demonstration.",
-  "peerTitle": "Always clear who you are talking to",
-  "peerText": "Peer supporters offer lived experience. They are not therapists, and the app never lets the two be confused.",
-  "roles": {
-   "member": "Anyone taking part",
-   "peer": "Shares lived experience",
-   "mentor": "Has completed training with an organisation",
-   "charity": "Speaks for an organisation",
-   "professional": "Holds a relevant qualification"
-  }
- },
- "supportHome": {
-  "title": "From finding to being helped",
-  "text": "A few unhurried questions lead to organisations that fit, with the reason for each suggestion. The person chooses one, or none.",
-  "cta": "Try the support journey",
-  "choose": "You decide what is shared",
-  "receipt": "What the organisation would see",
-  "nothing": "Nothing at all",
-  "withdraw": "In a live service you could withdraw this at any time.",
-  "share": {
-   "need": {
-    "label": "What would help",
-    "value": "Joining a group"
-   },
-   "language": {
-    "label": "Language",
-    "value": "Portuguese"
-   },
-   "region": {
-    "label": "Broad region",
-    "value": "South America"
-   },
-   "age": {
-    "label": "Age group",
-    "value": "Adult"
-   },
-   "contact": {
-    "label": "How to reply",
-    "value": "By text message"
-   },
-   "name": {
-    "label": "First name",
-    "value": "Sample name"
-   }
-  }
- },
- "languagesHome": {
-  "title": "Not translated afterwards. Multilingual from the start.",
-  "text": "Choose a language and read the same promise. The website and the app both work in nine languages, and more can be added.",
-  "choose": "Show in",
-  "note": "These translations are drafts that need review by people who speak each language. Clinical, consent and safeguarding information would always be reviewed by a person before publication."
- },
- "benefits": {
-  "title": "Your work. A wider reach. A stronger <a>global community.</a>",
-  "text": "Stammering organisations around the world already provide invaluable support, resources and opportunities. Our ambition is to bring that work together in one accessible platform, helping more people discover the support that already exists.",
-  "gainTitle": "What taking part could offer",
-  "gain": {
-   "visible": {
-    "name": "Be easier to find",
-    "text": "Someone searching in your language, or near you, could find your organisation without already knowing its name."
-   },
-   "events": {
-    "name": "Fill the room",
-    "text": "Add an event once and it appears in the shared calendar, in followers’ feeds and in search."
-   },
-   "reach": {
-    "name": "Be read more widely",
-    "text": "Your guides stay on your website, and reach readers in places your newsletter does not."
-   },
-   "enquiries": {
-    "name": "Receive better-prepared enquiries",
-    "text": "People arrive knowing what you offer and having agreed to share their question with you."
-   },
-   "learn": {
-    "name": "Work with others",
-    "text": "Meet organisations facing the same questions, and plan campaigns or events together."
-   }
+  "nav": {
+    "main": "Main",
+    "vision": "Our vision",
+    "app": "Explore the app",
+    "network": "Global network",
+    "charities": "For charities",
+    "about": "About",
+    "events": "Events and library",
+    "faq": "Questions",
+    "contact": "Contact",
+    "involved": "Get involved",
+    "demo": "About this demonstration",
+    "cta": "Become a founding partner",
+    "open": "Open menu",
+    "close": "Close menu",
+    "language": "Language",
+    "theme": "Light or dark"
   },
-  "notTitle": "What it would not mean",
-  "not": {
-   "independence": "Giving up your independence or identity",
-   "website": "Replacing your website",
-   "ownership": "Losing ownership of your resources",
-   "services": "Handing over control of your services",
-   "data": "Sharing confidential information automatically",
-   "money": "Entering a financial commitment"
+  "footer": {
+    "nav": "Footer",
+    "line": "One platform. Many organisations. One global community.",
+    "notice": "This website demonstrates a proposed platform. It is not a registered charity, no organisation has joined yet, and the app is not in operation. People, messages, events and figures shown inside the demonstrations are fictional. Real organisations are listed from public information only."
   },
-  "honest": "We cannot promise audience growth, funding or a number of enquiries, and we will not pretend to."
- },
- "dashboard": {
-  "title": "Your organisation, in your hands",
-  "text": "This is a working demonstration of what a participating charity could manage. Create an event and it appears in the phone on this page.",
-  "englishOnly": "This demonstration is only available in English for now.",
-  "cta": "Try the dashboard"
- },
- "invitation": {
-  "title": "Help shape the future of global stammering support.",
-  "text": "No founding partners have been confirmed yet. That is the point of this invitation: to design the platform with the organisations who know this community best.",
-  "cta": "Express an interest",
-  "cta2": "What it means for charities",
-  "can": {
-   "feedback": "Give feedback on the proposal",
-   "needs": "Point out needs that are not being met",
-   "safety": "Advise on accessibility and safeguarding",
-   "tools": "Shape the tools organisations would use",
-   "pilot": "Join a future pilot, if both sides agree"
+  "phone": {
+    "label": "Interactive app demonstration",
+    "demo": "Demonstration, sample data",
+    "reset": "Reset",
+    "expand": "Open full screen",
+    "close": "Close the app"
   },
-  "none": "Exploring this together does not commit you to anything."
- },
- "founder": {
-  "title": "It began with a simple question",
-  "role": "Founder",
-  "photo": "Photograph to follow",
-  "more": "More about the founder"
- },
- "faq": {
-  "title": "Fair questions",
-  "text": "Where something has not been decided, we say so.",
-  "open": "Not decided yet",
-  "all": "Read all the questions"
- },
- "form": {
-  "title": "Start a conversation",
-  "text": "Tell us who you are and what interests you. It takes about two minutes and commits you to nothing.",
-  "after": {
-   "one": "We read what you send and reply personally.",
-   "two": "We talk, in writing or on a call, whichever you prefer.",
-   "three": "You decide whether to go further."
+  "hero": {
+    "label": "An initiative for the global stammering community",
+    "title": "Connecting the world of <a>stammering.</a>",
+    "text": "Imagine one place where people who stammer can discover support, connect with others and explore the work of charities around the world. We are building a platform to make that vision possible.",
+    "cta": "Become a founding partner",
+    "cta2": "Explore the app",
+    "note": "An independent initiative seeking founding charity collaborators.",
+    "languages": "Choose the language of the app",
+    "languagesHint": "Tap a greeting. The app changes language."
   },
-  "or": "Or write to",
-  "demoNotice": "This form is a demonstration. Nothing you type is sent or stored.",
-  "organisation": "Organisation",
-  "country": "Country",
-  "website": "Website",
-  "contactName": "Your name",
-  "role": "Your role",
-  "email": "Email address",
-  "language": "Preferred language",
-  "interests": "What would you like to talk about?",
-  "interest": {
-   "listing": "Listing our organisation",
-   "events": "Promoting events",
-   "resources": "Sharing resources",
-   "enquiries": "Receiving support enquiries",
-   "community": "Community collaboration",
-   "pilot": "Taking part in a pilot",
-   "feedback": "Giving feedback",
-   "international": "International partnerships"
+  "mission": {
+    "statement": "Where you live, the language you speak and your circumstances should not decide whether you can find support, or find each other.",
+    "one": "Around the world, charities and self-help groups already do this work with great care. Much of it is hard to find from outside.",
+    "two": "We want to unite that work on one multilingual platform, so that more people discover what already exists."
   },
-  "message": "Anything you would like to add",
-  "optional": "optional",
-  "consent": "I agree that these details may be used to reply to this expression of interest.",
-  "privacyDemo": "In demonstration mode the details stay in this browser tab and disappear when you close it.",
-  "privacyLive": "Your details are used only to reply to you. They are not shared, and you can ask for them to be deleted.",
-  "submit": "Send",
-  "submitDemo": "Complete the demonstration",
-  "error": {
-   "organisation": "Enter the name of your organisation.",
-   "country": "Enter a country.",
-   "website": "Enter a web address such as example.org, or leave this empty.",
-   "contactName": "Enter your name.",
-   "role": "Enter your role.",
-   "email": "Enter an email address such as name@example.org.",
-   "interests": "Choose at least one topic.",
-   "consent": "Tick the box so that we may reply."
+  "challenge": {
+    "title": "Support exists. Finding it should be easier.",
+    "text": "A group here, a leaflet there, a video shared once in a chat. Useful information is spread across many websites, languages and countries, and most people only ever see a small part of it.",
+    "evidence": "Stammering is common. The <link>NHS estimates</link> that it affects about 1 in 50 adults, and that about 1 in 12 young children go through a phase of it.",
+    "toggle": "Compare",
+    "today": "Today",
+    "together": "Together",
+    "todayNote": "An illustration of where one person might have to look.",
+    "togetherNote": "The same seven things, each still belonging to the organisation that made it.",
+    "slips": {
+      "group": {
+        "what": "Evening group, second Tuesday",
+        "where": "On a charity’s website"
+      },
+      "leaflet": {
+        "what": "Leaflet for teachers",
+        "where": "In a clinic waiting room"
+      },
+      "post": {
+        "what": "Workshop on job interviews",
+        "where": "In a social media post"
+      },
+      "newsletter": {
+        "what": "Family weekend, last places",
+        "where": "In a members’ newsletter"
+      },
+      "chat": {
+        "what": "“Does anyone know a group in Arabic?”",
+        "where": "In a private group chat"
+      },
+      "pdf": {
+        "what": "Guide for parents, in French",
+        "where": "In a PDF, page 14"
+      },
+      "talk": {
+        "what": "Talk by students who stammer",
+        "where": "On a video channel"
+      }
+    }
   },
-  "demoTitle": "Nothing has been sent",
-  "demoText": "The form works, but it is not connected to an inbox yet. You can keep a copy of what you wrote.",
-  "sentTitle": "Thank you. Your message has been sent.",
-  "sentText": "We will reply to the email address you gave.",
-  "failedTitle": "Your message was not sent",
-  "failedText": "Something went wrong on the way. Keep a copy below and please try again.",
-  "download": "Download a copy",
-  "byEmail": "Send it by email",
-  "again": "Back to the form",
-  "subject": "Expression of interest"
- },
- "eventsPage": {
-  "title": "Events and library",
-  "text": "Everything in one place, whoever organises it. Times are shown in your own time zone.",
-  "type": "Type of event",
-  "near": "Country",
-  "date": "When",
-  "week": "Next 7 days",
-  "fortnight": "Next 14 days",
-  "month": "Next 30 days",
-  "fictional": "All events here are fictional samples by fictional organisations.",
-  "count": "{count, plural, =0 {No events} one {# event} other {# events}}",
-  "previous": "Previous month",
-  "next": "Next month",
-  "close": "Close",
-  "libraryTitle": "The library",
-  "libraryText": "Entries with a link lead to the original on its publisher’s website. Samples are marked.",
-  "collections": "Collections"
- },
- "pages": {
-  "home": {
-   "title": "Connecting the world of stammering",
-   "description": "A proposed multilingual platform that connects stammering charities, people who stammer and their families around the world. Explore the interactive demonstration."
+  "model": {
+    "title": "Everyone keeps their own seat. We build <a>the table.</a>",
+    "text": "By bringing existing organisations together, we can make their collective work easier to discover, more accessible and more connected.",
+    "centre": "One shared place to be found",
+    "alt": "A round table seen from above. Around it sit organisations, events, resources, services, people who stammer, families and peers. The shared platform is the table in the middle.",
+    "seats": {
+      "organisations": {
+        "name": "Charities and organisations",
+        "short": "Charities",
+        "text": "Bring expertise, trust and years of work. They keep their name, independence, website and community."
+      },
+      "events": {
+        "name": "Events",
+        "short": "Events",
+        "text": "Listed once by the organiser, then shown to people who speak that language, in their own time zone."
+      },
+      "resources": {
+        "name": "Articles and guides",
+        "short": "Guides",
+        "text": "Stay on the publisher’s own website. The platform helps people find them and sends readers there."
+      },
+      "services": {
+        "name": "Support services",
+        "short": "Support",
+        "text": "Each organisation decides what it offers and whether it takes enquiries. Nothing is shared without consent."
+      },
+      "people": {
+        "name": "People who stammer",
+        "short": "People",
+        "text": "Look for what they want, in the language they prefer, without needing an account to browse."
+      },
+      "families": {
+        "name": "Families",
+        "short": "Families",
+        "text": "Find clear information and other parents who have asked the same questions."
+      },
+      "peers": {
+        "name": "Peer connections",
+        "short": "Peers",
+        "text": "People with experience to share, and people who would like to hear it, connected only when both agree."
+      }
+    }
   },
-  "vision": {
-   "title": "Our vision",
-   "description": "Why we want to bring the world’s stammering organisations together on one multilingual platform, and the principles behind it."
+  "map": {
+    "title": "Good work is happening on <a>every continent.</a>",
+    "text": "The ambition is to connect organisations across countries, languages and communities. This map starts with what is already public, and shows how a fuller network could look.",
+    "search": "Search by name, city or country",
+    "count": "{count, plural, =0 {No organisations} one {# organisation} other {# organisations}}",
+    "results": "Organisations",
+    "view": "View",
+    "back": "All organisations",
+    "where": "Where",
+    "country": "Country",
+    "status": "Listing",
+    "type": "Kind of organisation",
+    "meeting": "How they meet",
+    "google": "Open in Google Maps",
+    "legend": {
+      "confirmed": "Has agreed in writing to take part. There are none yet.",
+      "listed": "A real organisation, shown from public information. Not a partner, and no endorsement is implied.",
+      "illustrative": "Fictional, to show what a complete profile could look like."
+    },
+    "more": "Open the full directory",
+    "pins": "All pins",
+    "pick": "Choose an organisation to see it on Google Maps"
   },
-  "app": {
-   "title": "Explore the app",
-   "description": "Try the interactive demonstration: find charities, events, information, community and support in nine languages."
+  "tour": {
+    "title": "Take the app for a walk",
+    "text": "Everything on the phone works. Explore it yourself, or let the tour show you six places to start.",
+    "play": "Play the tour",
+    "pause": "Pause",
+    "steps": {
+      "discover": {
+        "name": "Discover charities",
+        "text": "Search by country, language or kind of support, as a list or on a map."
+      },
+      "events": {
+        "name": "Explore events",
+        "text": "See the organiser’s time and your own, what it costs and how accessible it is."
+      },
+      "library": {
+        "name": "Find information",
+        "text": "Collections for parents, students and people at work, linked to the original source."
+      },
+      "community": {
+        "name": "Join the community",
+        "text": "Conversations without follower counts or popularity scores."
+      },
+      "support": {
+        "name": "Ask for support",
+        "text": "Seven short questions, clear reasons for each suggestion, and consent before anything is shared."
+      },
+      "languages": {
+        "name": "Connect across languages",
+        "text": "Read a post in the language it was written in, or ask for a translation."
+      }
+    }
   },
-  "network": {
-   "title": "Global network",
-   "description": "A map and directory of stammering organisations around the world, from public information, with sample profiles."
+  "eventsHome": {
+    "title": "One calendar, kept by <a>many hands.</a>",
+    "text": "No more checking a dozen websites and newsletters. Each organisation adds its own events, and everyone can find them.",
+    "fictional": "Sample events by fictional organisations.",
+    "all": "All events and the calendar",
+    "libraryTitle": "A library that points home",
+    "libraryText": "These links are real. Each one leads to the organisation that wrote it, because their work should be read in their own words."
   },
-  "events": {
-   "title": "Events and library",
-   "description": "See how events and resources from many stammering organisations could be found in one place."
+  "communityHome": {
+    "title": "Being understood, without explaining",
+    "text": "People share what an ordinary day is like, ask each other things and disagree kindly. Some are in therapy and some are not. Both belong.",
+    "fictional": "A fictional conversation written for this demonstration.",
+    "peerTitle": "Always clear who you are talking to",
+    "peerText": "Peer supporters offer lived experience. They are not therapists, and the app never lets the two be confused.",
+    "roles": {
+      "member": "Anyone taking part",
+      "peer": "Shares lived experience",
+      "mentor": "Has completed training with an organisation",
+      "charity": "Speaks for an organisation",
+      "professional": "Holds a relevant qualification"
+    }
   },
-  "charities": {
-   "title": "For charities",
-   "description": "What taking part could offer your organisation, what it would not mean, and a working dashboard demonstration."
+  "supportHome": {
+    "title": "From finding to being helped",
+    "text": "A few unhurried questions lead to organisations that fit, with the reason for each suggestion. The person chooses one, or none.",
+    "cta": "Try the support journey",
+    "choose": "You decide what is shared",
+    "receipt": "What the organisation would see",
+    "nothing": "Nothing at all",
+    "withdraw": "In a live service you could withdraw this at any time.",
+    "share": {
+      "need": {
+        "label": "What would help",
+        "value": "Joining a group"
+      },
+      "language": {
+        "label": "Language",
+        "value": "Portuguese"
+      },
+      "region": {
+        "label": "Broad region",
+        "value": "South America"
+      },
+      "age": {
+        "label": "Age group",
+        "value": "Adult"
+      },
+      "contact": {
+        "label": "How to reply",
+        "value": "By text message"
+      },
+      "name": {
+        "label": "First name",
+        "value": "Sample name"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Not translated afterwards. Multilingual from the start.",
+    "text": "Choose a language and read the same promise. The website and the app both work in nine languages, and more can be added.",
+    "choose": "Show in",
+    "note": "These translations are drafts that need review by people who speak each language. Clinical, consent and safeguarding information would always be reviewed by a person before publication."
+  },
+  "benefits": {
+    "title": "Your work. A wider reach. A stronger <a>global community.</a>",
+    "text": "Stammering organisations around the world already provide invaluable support, resources and opportunities. Our ambition is to bring that work together in one accessible platform, helping more people discover the support that already exists.",
+    "gainTitle": "What taking part could offer",
+    "gain": {
+      "visible": {
+        "name": "Be easier to find",
+        "text": "Someone searching in your language, or near you, could find your organisation without already knowing its name."
+      },
+      "events": {
+        "name": "Fill the room",
+        "text": "Add an event once and it appears in the shared calendar, in followers’ feeds and in search."
+      },
+      "reach": {
+        "name": "Be read more widely",
+        "text": "Your guides stay on your website, and reach readers in places your newsletter does not."
+      },
+      "enquiries": {
+        "name": "Receive better-prepared enquiries",
+        "text": "People arrive knowing what you offer and having agreed to share their question with you."
+      },
+      "learn": {
+        "name": "Work with others",
+        "text": "Meet organisations facing the same questions, and plan campaigns or events together."
+      }
+    },
+    "notTitle": "What it would not mean",
+    "not": {
+      "independence": "Giving up your independence or identity",
+      "website": "Replacing your website",
+      "ownership": "Losing ownership of your resources",
+      "services": "Handing over control of your services",
+      "data": "Sharing confidential information automatically",
+      "money": "Entering a financial commitment"
+    },
+    "honest": "We cannot promise audience growth, funding or a number of enquiries, and we will not pretend to."
+  },
+  "dashboard": {
+    "title": "Your organisation, in your hands",
+    "text": "This is a working demonstration of what a participating charity could manage. Create an event and it appears in the phone on this page.",
+    "englishOnly": "This demonstration is only available in English for now.",
+    "cta": "Try the dashboard"
+  },
+  "invitation": {
+    "title": "Help shape the future of global stammering support.",
+    "text": "No founding partners have been confirmed yet. That is the point of this invitation: to design the platform with the organisations who know this community best.",
+    "cta": "Express an interest",
+    "cta2": "What it means for charities",
+    "can": {
+      "feedback": "Give feedback on the proposal",
+      "needs": "Point out needs that are not being met",
+      "safety": "Advise on accessibility and safeguarding",
+      "tools": "Shape the tools organisations would use",
+      "pilot": "Join a future pilot, if both sides agree"
+    },
+    "none": "Exploring this together does not commit you to anything."
   },
   "founder": {
-   "title": "About the founder",
-   "description": "Thomas Grattoni-May, Rise Global Winner 2021, and the question that started this initiative."
+    "title": "It began with a simple question",
+    "role": "Founder",
+    "photo": "Photograph to follow",
+    "more": "More about the founder"
   },
   "faq": {
-   "title": "Questions",
-   "description": "Clear answers about ownership, independence, safeguarding, privacy and cost, including what has not been decided."
+    "title": "Fair questions",
+    "text": "Where something has not been decided, we say so.",
+    "open": "Not decided yet",
+    "all": "Read all the questions"
   },
-  "involved": {
-   "title": "Get involved",
-   "description": "Express an interest in becoming a founding collaborator."
+  "form": {
+    "title": "Start a conversation",
+    "text": "Tell us who you are and what interests you. It takes about two minutes and commits you to nothing.",
+    "after": {
+      "one": "We read what you send and reply personally.",
+      "two": "We talk, in writing or on a call, whichever you prefer.",
+      "three": "You decide whether to go further."
+    },
+    "or": "Or write to",
+    "demoNotice": "This form is a demonstration. Nothing you type is sent or stored.",
+    "organisation": "Organisation",
+    "country": "Country",
+    "website": "Website",
+    "contactName": "Your name",
+    "role": "Your role",
+    "email": "Email address",
+    "language": "Preferred language",
+    "interests": "What would you like to talk about?",
+    "interest": {
+      "listing": "Listing our organisation",
+      "events": "Promoting events",
+      "resources": "Sharing resources",
+      "enquiries": "Receiving support enquiries",
+      "community": "Community collaboration",
+      "pilot": "Taking part in a pilot",
+      "feedback": "Giving feedback",
+      "international": "International partnerships"
+    },
+    "message": "Anything you would like to add",
+    "optional": "optional",
+    "consent": "I agree that these details may be used to reply to this expression of interest.",
+    "privacyDemo": "In demonstration mode the details stay in this browser tab and disappear when you close it.",
+    "privacyLive": "Your details are used only to reply to you. They are not shared, and you can ask for them to be deleted.",
+    "submit": "Send",
+    "submitDemo": "Complete the demonstration",
+    "error": {
+      "organisation": "Enter the name of your organisation.",
+      "country": "Enter a country.",
+      "website": "Enter a web address such as example.org, or leave this empty.",
+      "contactName": "Enter your name.",
+      "role": "Enter your role.",
+      "email": "Enter an email address such as name@example.org.",
+      "interests": "Choose at least one topic.",
+      "consent": "Tick the box so that we may reply."
+    },
+    "demoTitle": "Nothing has been sent",
+    "demoText": "The form works, but it is not connected to an inbox yet. You can keep a copy of what you wrote.",
+    "sentTitle": "Thank you. Your message has been sent.",
+    "sentText": "We will reply to the email address you gave.",
+    "failedTitle": "Your message was not sent",
+    "failedText": "Something went wrong on the way. Keep a copy below and please try again.",
+    "download": "Download a copy",
+    "byEmail": "Send it by email",
+    "again": "Back to the form",
+    "subject": "Expression of interest"
   },
-  "contact": {
-   "title": "Contact",
-   "description": "How to get in touch with the founder."
+  "eventsPage": {
+    "title": "Events and library",
+    "text": "Everything in one place, whoever organises it. Times are shown in your own time zone.",
+    "type": "Type of event",
+    "near": "Country",
+    "date": "When",
+    "week": "Next 7 days",
+    "fortnight": "Next 14 days",
+    "month": "Next 30 days",
+    "fictional": "All events here are fictional samples by fictional organisations.",
+    "count": "{count, plural, =0 {No events} one {# event} other {# events}}",
+    "previous": "Previous month",
+    "next": "Next month",
+    "close": "Close",
+    "libraryTitle": "The library",
+    "libraryText": "Entries with a link lead to the original on its publisher’s website. Samples are marked.",
+    "collections": "Collections"
   },
-  "demo": {
-   "title": "About this demonstration",
-   "description": "What works, what is simulated, and how this website treats your privacy."
+  "pages": {
+    "home": {
+      "title": "Connecting the world of stammering",
+      "description": "A proposed multilingual platform that connects stammering charities, people who stammer and their families around the world. Explore the interactive demonstration."
+    },
+    "vision": {
+      "title": "Our vision",
+      "description": "Why we want to bring the world’s stammering organisations together on one multilingual platform, and the principles behind it."
+    },
+    "app": {
+      "title": "Explore the app",
+      "description": "Try the interactive demonstration: find charities, events, information, community and support in nine languages."
+    },
+    "network": {
+      "title": "Global network",
+      "description": "A map and directory of stammering organisations around the world, from public information, with sample profiles."
+    },
+    "events": {
+      "title": "Events and library",
+      "description": "See how events and resources from many stammering organisations could be found in one place."
+    },
+    "charities": {
+      "title": "For charities",
+      "description": "What taking part could offer your organisation, what it would not mean, and a working dashboard demonstration."
+    },
+    "founder": {
+      "title": "About the founder",
+      "description": "Thomas Grattoni-May, Rise Global Winner 2021, and the question that started this initiative."
+    },
+    "faq": {
+      "title": "Questions",
+      "description": "Clear answers about ownership, independence, safeguarding, privacy and cost, including what has not been decided."
+    },
+    "involved": {
+      "title": "Get involved",
+      "description": "Express an interest in becoming a founding collaborator."
+    },
+    "contact": {
+      "title": "Contact",
+      "description": "How to get in touch with the founder."
+    },
+    "demo": {
+      "title": "About this demonstration",
+      "description": "What works, what is simulated, and how this website treats your privacy."
+    }
+  },
+  "vision": {
+    "title": "A world where nobody who stammers is isolated.",
+    "text": "Our mission is to unite the global stammering community through a multilingual platform that makes information, events, peer connections and support easier to reach, wherever people are.",
+    "principlesTitle": "What we hold to",
+    "principles": {
+      "collaboration": {
+        "name": "Collaboration, not competition",
+        "text": "We bring existing organisations together and credit their work."
+      },
+      "connection": {
+        "name": "Connection, not replacement",
+        "text": "Charities keep their identity, their services and their relationships."
+      },
+      "borders": {
+        "name": "No borders",
+        "text": "An online group on another continent may be exactly the right one."
+      },
+      "respect": {
+        "name": "Every experience counts",
+        "text": "There is no single way to stammer and no single way to feel about it. Nobody here needs to be fixed."
+      },
+      "languages": {
+        "name": "Every language matters",
+        "text": "Local languages and cultures come first, with translation as a bridge."
+      },
+      "judgement": {
+        "name": "Support without judgement",
+        "text": "People choose what they want, including nothing at all."
+      }
+    },
+    "dayTitle": "A day in the community",
+    "dayText": "Five illustrative scenarios. They are not testimonials, and the people are not real."
+  },
+  "appPage": {
+    "safeTitle": "Safety has to come first",
+    "safeText": "A live community could include people of different ages. These are requirements for a future service. They have not been built or approved yet.",
+    "safeLink": "What is real and what is simulated",
+    "safe": {
+      "age": "Experiences suited to age, with appropriate age assurance",
+      "moderation": "Trained moderators, with reporting and blocking on every conversation",
+      "messaging": "Messages only by consent, and none between adults and children",
+      "location": "No precise locations, ever",
+      "peers": "Training and supervision for every peer supporter",
+      "escalation": "Clear steps for raising a safeguarding concern, and for reaching urgent help"
+    }
+  },
+  "networkPage": {
+    "correct": "If you represent an organisation listed here and would like something corrected or removed, please get in touch."
+  },
+  "charitiesPage": {
+    "phoneTitle": "And this is what people would see",
+    "phoneText": "The phone and the dashboard share the same sample data. Publish an event above, then find it here under Events."
+  },
+  "contactPage": {
+    "title": "Get in touch",
+    "text": "This is a small, independent initiative. Messages are read by its founder.",
+    "charity": "You work with a charity",
+    "charityText": "The expression-of-interest form is the best place to start.",
+    "charityCta": "Express an interest",
+    "write": "You would rather write",
+    "noEmail": "An email address will be published here soon.",
+    "support": "You are looking for support",
+    "supportText": "The platform is not running yet, so we cannot offer support ourselves. The directory lists organisations that may be able to help.",
+    "supportCta": "See the directory",
+    "urgent": "It is urgent",
+    "urgentText": "This website is not an emergency service. In an emergency, contact the emergency number where you are."
+  },
+  "demoPage": {
+    "title": "What is real here, and what is not",
+    "text": "We would rather be clear than impressive.",
+    "works": {
+      "title": "Works today",
+      "one": "The website, in nine languages, including right-to-left Arabic. The translations are drafts.",
+      "two": "The map and directory, with real organisations listed from public information.",
+      "three": "Search, filters, calendar downloads and links to original resources.",
+      "four": "Every control in the phone and the dashboard, using data in your browser."
+    },
+    "simulated": {
+      "title": "Simulated",
+      "one": "Members, conversations, messages, peer supporters and events. All are fictional.",
+      "two": "Support enquiries and matching. Nothing is sent to anyone.",
+      "three": "Translations of posts, which are prepared samples and not a live service.",
+      "four": "Dashboard figures, which are invented."
+    },
+    "needed": {
+      "title": "Needed before any launch",
+      "one": "Written agreement from every participating organisation.",
+      "two": "Safeguarding policies and independent specialist review.",
+      "three": "Data protection assessment, secure accounts and storage.",
+      "four": "Human review of all translations."
+    },
+    "privacy": {
+      "title": "Your privacy on this website",
+      "one": "There are no analytics, advertising or tracking.",
+      "two": "What you do in the demonstrations stays in this browser tab and is gone when you close it.",
+      "three": "Maps come from Google, so your browser contacts Google when a map appears. Your choice of light or dark is remembered on your device."
+    }
+  },
+  "notFound": {
+    "title": "This page is not here",
+    "text": "The address may have changed.",
+    "home": "Go to the home page"
   }
- },
- "vision": {
-  "title": "A world where nobody who stammers is isolated.",
-  "text": "Our mission is to unite the global stammering community through a multilingual platform that makes information, events, peer connections and support easier to reach, wherever people are.",
-  "principlesTitle": "What we hold to",
-  "principles": {
-   "collaboration": {
-    "name": "Collaboration, not competition",
-    "text": "We bring existing organisations together and credit their work."
-   },
-   "connection": {
-    "name": "Connection, not replacement",
-    "text": "Charities keep their identity, their services and their relationships."
-   },
-   "borders": {
-    "name": "No borders",
-    "text": "An online group on another continent may be exactly the right one."
-   },
-   "respect": {
-    "name": "Every experience counts",
-    "text": "There is no single way to stammer and no single way to feel about it. Nobody here needs to be fixed."
-   },
-   "languages": {
-    "name": "Every language matters",
-    "text": "Local languages and cultures come first, with translation as a bridge."
-   },
-   "judgement": {
-    "name": "Support without judgement",
-    "text": "People choose what they want, including nothing at all."
-   }
-  },
-  "dayTitle": "A day in the community",
-  "dayText": "Five illustrative scenarios. They are not testimonials, and the people are not real."
- },
- "appPage": {
-  "safeTitle": "Safety has to come first",
-  "safeText": "A live community could include people of different ages. These are requirements for a future service. They have not been built or approved yet.",
-  "safeLink": "What is real and what is simulated",
-  "safe": {
-   "age": "Experiences suited to age, with appropriate age assurance",
-   "moderation": "Trained moderators, with reporting and blocking on every conversation",
-   "messaging": "Messages only by consent, and none between adults and children",
-   "location": "No precise locations, ever",
-   "peers": "Training and supervision for every peer supporter",
-   "escalation": "Clear steps for raising a safeguarding concern, and for reaching urgent help"
-  }
- },
- "networkPage": {
-  "correct": "If you represent an organisation listed here and would like something corrected or removed, please get in touch."
- },
- "charitiesPage": {
-  "phoneTitle": "And this is what people would see",
-  "phoneText": "The phone and the dashboard share the same sample data. Publish an event above, then find it here under Events."
- },
- "contactPage": {
-  "title": "Get in touch",
-  "text": "This is a small, independent initiative. Messages are read by its founder.",
-  "charity": "You work with a charity",
-  "charityText": "The expression-of-interest form is the best place to start.",
-  "charityCta": "Express an interest",
-  "write": "You would rather write",
-  "noEmail": "An email address will be published here soon.",
-  "support": "You are looking for support",
-  "supportText": "The platform is not running yet, so we cannot offer support ourselves. The directory lists organisations that may be able to help.",
-  "supportCta": "See the directory",
-  "urgent": "It is urgent",
-  "urgentText": "This website is not an emergency service. In an emergency, contact the emergency number where you are."
- },
- "demoPage": {
-  "title": "What is real here, and what is not",
-  "text": "We would rather be clear than impressive.",
-  "works": {
-   "title": "Works today",
-   "one": "The website, in nine languages, including right-to-left Arabic. The translations are drafts.",
-   "two": "The map and directory, with real organisations listed from public information.",
-   "three": "Search, filters, calendar downloads and links to original resources.",
-   "four": "Every control in the phone and the dashboard, using data in your browser."
-  },
-  "simulated": {
-   "title": "Simulated",
-   "one": "Members, conversations, messages, peer supporters and events. All are fictional.",
-   "two": "Support enquiries and matching. Nothing is sent to anyone.",
-   "three": "Translations of posts, which are prepared samples and not a live service.",
-   "four": "Dashboard figures, which are invented."
-  },
-  "needed": {
-   "title": "Needed before any launch",
-   "one": "Written agreement from every participating organisation.",
-   "two": "Safeguarding policies and independent specialist review.",
-   "three": "Data protection assessment, secure accounts and storage.",
-   "four": "Human review of all translations."
-  },
-  "privacy": {
-   "title": "Your privacy on this website",
-   "one": "There are no analytics, advertising or tracking.",
-   "two": "What you do in the demonstrations stays in this browser tab and is gone when you close it.",
-   "three": "If Google Maps is switched on for this website, your browser contacts Google when a map appears."
-  }
- },
- "notFound": {
-  "title": "This page is not here",
-  "text": "The address may have changed.",
-  "home": "Go to the home page"
- }
 }

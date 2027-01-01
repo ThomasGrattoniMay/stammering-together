@@ -19,11 +19,10 @@ export function Mark({ className, table = "var(--straw)" }: { className?: string
 }
 
 export function Wordmark({ className }: { className?: string }) {
-  const [first, ...rest] = siteConfig.name.split(" ");
   return (
-    <span lang="en" dir="ltr" className={`inline-flex items-center gap-2.5 text-[1.2rem] leading-none tracking-[-0.035em] whitespace-nowrap ${className ?? ""}`}>
+    <span lang="en" dir="ltr" className={`flex items-center gap-2.5 text-[1.2rem] leading-none tracking-[-0.035em] whitespace-nowrap ${className ?? ""}`}>
       <Mark className="size-8 shrink-0" />
-      <span className="font-semibold">{first} <span className="font-serif text-[1.12em] font-normal italic">{rest.join(" ")}</span></span>
+      <span className="font-semibold">{siteConfig.name}</span>
     </span>
   );
 }

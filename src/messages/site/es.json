@@ -1,460 +1,463 @@
 {
- "common": {
-  "skip": "Ir al contenido",
-  "englishOnly": "Por ahora, esta parte solo está disponible en inglés.",
-  "seeInApp": "Verlo en la app"
- },
- "nav": {
-  "main": "Principal",
-  "vision": "Nuestra visión",
-  "app": "La app",
-  "network": "Red mundial",
-  "charities": "Asociaciones",
-  "about": "Acerca de",
-  "events": "Eventos y biblioteca",
-  "faq": "Preguntas",
-  "contact": "Contacto",
-  "involved": "Participar",
-  "demo": "Sobre esta demostración",
-  "cta": "Ser socio fundador",
-  "open": "Abrir menú",
-  "close": "Cerrar menú",
-  "language": "Idioma"
- },
- "footer": {
-  "nav": "Pie de página",
-  "line": "Una plataforma. Muchas organizaciones. Una comunidad mundial.",
-  "notice": "{name} es un título provisional. Esta web muestra una plataforma propuesta. No es una entidad registrada, ninguna organización se ha unido todavía y la app no está en funcionamiento. Las personas, mensajes, eventos y cifras de las demostraciones son ficticios. Las organizaciones reales aparecen solo a partir de información pública."
- },
- "phone": {
-  "label": "Demostración interactiva de la app",
-  "demo": "Demostración, datos ficticios",
-  "reset": "Restablecer",
-  "expand": "Pantalla completa",
-  "close": "Cerrar la app"
- },
- "hero": {
-  "label": "Una iniciativa para la comunidad mundial de la tartamudez",
-  "title": "Conectar el mundo de la <a>tartamudez.</a>",
-  "text": "Imagina un lugar donde las personas que tartamudean puedan encontrar apoyo, conectar con otras y conocer el trabajo de asociaciones de todo el mundo. Estamos creando una plataforma para hacerlo posible.",
-  "cta": "Ser socio fundador",
-  "cta2": "Explorar la app",
-  "note": "Una iniciativa independiente que busca asociaciones fundadoras.",
-  "languages": "Elegir el idioma de la app",
-  "languagesHint": "Toca un saludo. La app cambia de idioma."
- },
- "mission": {
-  "statement": "El lugar donde vives, el idioma que hablas y tus circunstancias no deberían decidir si encuentras apoyo, o si os encontráis.",
-  "one": "En todo el mundo, asociaciones y grupos de autoayuda ya hacen este trabajo con mucho cuidado. Gran parte es difícil de encontrar desde fuera.",
-  "two": "Queremos reunir ese trabajo en una plataforma multilingüe, para que más personas descubran lo que ya existe."
- },
- "challenge": {
-  "title": "El apoyo existe. Encontrarlo debería ser más fácil.",
-  "text": "Un grupo aquí, un folleto allá, un vídeo compartido una vez en un chat. La información útil está repartida entre muchas webs, idiomas y países, y casi nadie ve más que una pequeña parte.",
-  "evidence": "La tartamudez es común. El <link>NHS británico estima</link> que afecta a 1 de cada 50 adultos, y que 1 de cada 12 niños pequeños pasa por una etapa de tartamudez.",
-  "toggle": "Comparar",
-  "today": "Hoy",
-  "together": "Juntos",
-  "todayNote": "Una ilustración de los sitios donde tendría que buscar una sola persona.",
-  "togetherNote": "Las mismas siete cosas, cada una todavía de la organización que la creó.",
-  "slips": {
-   "group": {
-    "what": "Grupo de tarde, segundo martes",
-    "where": "En la web de una asociación"
-   },
-   "leaflet": {
-    "what": "Folleto para docentes",
-    "where": "En la sala de espera de una clínica"
-   },
-   "post": {
-    "what": "Taller sobre entrevistas de trabajo",
-    "where": "En una publicación en redes"
-   },
-   "newsletter": {
-    "what": "Fin de semana en familia, últimas plazas",
-    "where": "En un boletín para socios"
-   },
-   "chat": {
-    "what": "«¿Alguien conoce un grupo en árabe?»",
-    "where": "En un chat privado"
-   },
-   "pdf": {
-    "what": "Guía para madres y padres, en francés",
-    "where": "En un PDF, página 14"
-   },
-   "talk": {
-    "what": "Charla de estudiantes que tartamudean",
-    "where": "En un canal de vídeo"
-   }
+  "common": {
+    "skip": "Ir al contenido",
+    "englishOnly": "Por ahora, esta parte solo está disponible en inglés.",
+    "seeInApp": "Verlo en la app"
+  },
+  "nav": {
+    "main": "Principal",
+    "vision": "Nuestra visión",
+    "app": "La app",
+    "network": "Red mundial",
+    "charities": "Asociaciones",
+    "about": "Acerca de",
+    "events": "Eventos y biblioteca",
+    "faq": "Preguntas",
+    "contact": "Contacto",
+    "involved": "Participar",
+    "demo": "Sobre esta demostración",
+    "cta": "Ser socio fundador",
+    "open": "Abrir menú",
+    "close": "Cerrar menú",
+    "language": "Idioma",
+    "theme": "Claro u oscuro"
+  },
+  "footer": {
+    "nav": "Pie de página",
+    "line": "Una plataforma. Muchas organizaciones. Una comunidad mundial.",
+    "notice": "Esta web muestra una plataforma propuesta. No es una entidad registrada, ninguna organización se ha unido todavía y la app no está en funcionamiento. Las personas, mensajes, eventos y cifras de las demostraciones son ficticios. Las organizaciones reales aparecen solo a partir de información pública."
+  },
+  "phone": {
+    "label": "Demostración interactiva de la app",
+    "demo": "Demostración, datos ficticios",
+    "reset": "Restablecer",
+    "expand": "Pantalla completa",
+    "close": "Cerrar la app"
+  },
+  "hero": {
+    "label": "Una iniciativa para la comunidad mundial de la tartamudez",
+    "title": "Conectar el mundo de la <a>tartamudez.</a>",
+    "text": "Imagina un lugar donde las personas que tartamudean puedan encontrar apoyo, conectar con otras y conocer el trabajo de asociaciones de todo el mundo. Estamos creando una plataforma para hacerlo posible.",
+    "cta": "Ser socio fundador",
+    "cta2": "Explorar la app",
+    "note": "Una iniciativa independiente que busca asociaciones fundadoras.",
+    "languages": "Elegir el idioma de la app",
+    "languagesHint": "Toca un saludo. La app cambia de idioma."
+  },
+  "mission": {
+    "statement": "El lugar donde vives, el idioma que hablas y tus circunstancias no deberían decidir si encuentras apoyo, o si os encontráis.",
+    "one": "En todo el mundo, asociaciones y grupos de autoayuda ya hacen este trabajo con mucho cuidado. Gran parte es difícil de encontrar desde fuera.",
+    "two": "Queremos reunir ese trabajo en una plataforma multilingüe, para que más personas descubran lo que ya existe."
+  },
+  "challenge": {
+    "title": "El apoyo existe. Encontrarlo debería ser más fácil.",
+    "text": "Un grupo aquí, un folleto allá, un vídeo compartido una vez en un chat. La información útil está repartida entre muchas webs, idiomas y países, y casi nadie ve más que una pequeña parte.",
+    "evidence": "La tartamudez es común. El <link>NHS británico estima</link> que afecta a 1 de cada 50 adultos, y que 1 de cada 12 niños pequeños pasa por una etapa de tartamudez.",
+    "toggle": "Comparar",
+    "today": "Hoy",
+    "together": "Juntos",
+    "todayNote": "Una ilustración de los sitios donde tendría que buscar una sola persona.",
+    "togetherNote": "Las mismas siete cosas, cada una todavía de la organización que la creó.",
+    "slips": {
+      "group": {
+        "what": "Grupo de tarde, segundo martes",
+        "where": "En la web de una asociación"
+      },
+      "leaflet": {
+        "what": "Folleto para docentes",
+        "where": "En la sala de espera de una clínica"
+      },
+      "post": {
+        "what": "Taller sobre entrevistas de trabajo",
+        "where": "En una publicación en redes"
+      },
+      "newsletter": {
+        "what": "Fin de semana en familia, últimas plazas",
+        "where": "En un boletín para socios"
+      },
+      "chat": {
+        "what": "«¿Alguien conoce un grupo en árabe?»",
+        "where": "En un chat privado"
+      },
+      "pdf": {
+        "what": "Guía para madres y padres, en francés",
+        "where": "En un PDF, página 14"
+      },
+      "talk": {
+        "what": "Charla de estudiantes que tartamudean",
+        "where": "En un canal de vídeo"
+      }
+    }
+  },
+  "model": {
+    "title": "Cada cual conserva su asiento. Nosotros ponemos <a>la mesa.</a>",
+    "text": "Al reunir a las organizaciones existentes, podemos hacer que su trabajo conjunto sea más fácil de descubrir, más accesible y más conectado.",
+    "centre": "Un lugar común donde encontrarse",
+    "alt": "Una mesa redonda vista desde arriba. A su alrededor están las organizaciones, los eventos, los recursos, los servicios, las personas que tartamudean, las familias y los iguales. La plataforma compartida es la mesa del centro.",
+    "seats": {
+      "organisations": {
+        "name": "Asociaciones y organizaciones",
+        "short": "Entidades",
+        "text": "Aportan conocimiento, confianza y años de trabajo. Conservan su nombre, su independencia, su web y su comunidad."
+      },
+      "events": {
+        "name": "Eventos",
+        "short": "Eventos",
+        "text": "Los publica una vez quien los organiza y los ven las personas que hablan ese idioma, en su propia hora."
+      },
+      "resources": {
+        "name": "Artículos y guías",
+        "short": "Guías",
+        "text": "Se quedan en la web de quien los publica. La plataforma ayuda a encontrarlos y lleva lectores hasta allí."
+      },
+      "services": {
+        "name": "Servicios de apoyo",
+        "short": "Apoyo",
+        "text": "Cada organización decide qué ofrece y si acepta consultas. Nada se comparte sin consentimiento."
+      },
+      "people": {
+        "name": "Personas que tartamudean",
+        "short": "Personas",
+        "text": "Buscan lo que quieren, en el idioma que prefieren, sin necesidad de una cuenta."
+      },
+      "families": {
+        "name": "Familias",
+        "short": "Familias",
+        "text": "Encuentran información clara y a otras familias que se han hecho las mismas preguntas."
+      },
+      "peers": {
+        "name": "Contacto entre iguales",
+        "short": "Iguales",
+        "text": "Personas con experiencia que compartir y personas que quieren escucharla, en contacto solo si ambas aceptan."
+      }
+    }
+  },
+  "map": {
+    "title": "Hay un gran trabajo en <a>cada continente.</a>",
+    "text": "La ambición es conectar organizaciones entre países, idiomas y comunidades. Este mapa parte de lo que ya es público y muestra cómo podría ser una red más completa.",
+    "search": "Nombre, ciudad o país",
+    "count": "{count, plural, =0 {Ninguna organización} one {# organización} other {# organizaciones}}",
+    "results": "Organizaciones",
+    "view": "Vista",
+    "back": "Todas las organizaciones",
+    "where": "Dónde",
+    "country": "País",
+    "status": "Ficha",
+    "type": "Tipo de organización",
+    "meeting": "Cómo se reúnen",
+    "google": "Abrir en Google Maps",
+    "legend": {
+      "confirmed": "Ha aceptado participar por escrito. Todavía no hay ninguna.",
+      "listed": "Una organización real, mostrada a partir de información pública. No es socia ni se sugiere respaldo.",
+      "illustrative": "Ficticio, para mostrar cómo sería un perfil completo."
+    },
+    "more": "Abrir el directorio completo",
+    "pins": "Todos los puntos",
+    "pick": "Elige una organización para verla en Google Maps"
+  },
+  "tour": {
+    "title": "Date un paseo por la app",
+    "text": "Todo lo que ves en el teléfono funciona. Explóralo a tu ritmo o deja que la visita te enseñe seis puntos de partida.",
+    "play": "Iniciar la visita",
+    "pause": "Pausa",
+    "steps": {
+      "discover": {
+        "name": "Descubrir asociaciones",
+        "text": "Busca por país, idioma o tipo de apoyo, en lista o en un mapa."
+      },
+      "events": {
+        "name": "Explorar eventos",
+        "text": "Mira la hora de quien organiza y la tuya, el precio y la accesibilidad."
+      },
+      "library": {
+        "name": "Encontrar información",
+        "text": "Selecciones para familias, estudiantes y personas que trabajan, con enlace a la fuente."
+      },
+      "community": {
+        "name": "Unirte a la comunidad",
+        "text": "Conversaciones sin contadores de seguidores ni puntuaciones."
+      },
+      "support": {
+        "name": "Pedir apoyo",
+        "text": "Siete preguntas breves, razones claras y consentimiento antes de compartir nada."
+      },
+      "languages": {
+        "name": "Conectar entre idiomas",
+        "text": "Lee un mensaje en su idioma original o pide una traducción."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Un calendario hecho entre <a>muchas manos.</a>",
+    "text": "Sin tener que mirar una docena de webs y boletines. Cada organización añade sus eventos y todo el mundo puede encontrarlos.",
+    "fictional": "Eventos ficticios de organizaciones ficticias.",
+    "all": "Todos los eventos y el calendario",
+    "libraryTitle": "Una biblioteca que lleva al origen",
+    "libraryText": "Estos enlaces son reales. Cada uno lleva a la organización que lo escribió, porque su trabajo debe leerse con sus propias palabras."
+  },
+  "communityHome": {
+    "title": "Que te entiendan sin tener que explicarte",
+    "text": "La gente cuenta cómo es un día normal, se hace preguntas y discrepa con amabilidad. Hay quien va a terapia y quien no. Todos tienen su sitio.",
+    "fictional": "Una conversación ficticia escrita para esta demostración.",
+    "peerTitle": "Siempre está claro con quién hablas",
+    "peerText": "Las personas de apoyo ofrecen su experiencia vivida. No son terapeutas, y la app nunca deja que se confundan.",
+    "roles": {
+      "member": "Cualquier participante",
+      "peer": "Comparte su experiencia vivida",
+      "mentor": "Ha completado una formación con una organización",
+      "charity": "Habla en nombre de una organización",
+      "professional": "Tiene una titulación pertinente"
+    }
+  },
+  "supportHome": {
+    "title": "De encontrar a recibir ayuda",
+    "text": "Unas preguntas sin prisa llevan a organizaciones adecuadas, con el motivo de cada sugerencia. La persona elige una, o ninguna.",
+    "cta": "Probar el recorrido",
+    "choose": "Tú decides qué se comparte",
+    "receipt": "Lo que vería la organización",
+    "nothing": "Nada en absoluto",
+    "withdraw": "En un servicio real podrías retirarlo en cualquier momento.",
+    "share": {
+      "need": {
+        "label": "Qué ayudaría",
+        "value": "Unirme a un grupo"
+      },
+      "language": {
+        "label": "Idioma",
+        "value": "Portugués"
+      },
+      "region": {
+        "label": "Región aproximada",
+        "value": "América del Sur"
+      },
+      "age": {
+        "label": "Edad",
+        "value": "Persona adulta"
+      },
+      "contact": {
+        "label": "Cómo responder",
+        "value": "Por mensaje de texto"
+      },
+      "name": {
+        "label": "Nombre",
+        "value": "Nombre ficticio"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "No se tradujo después. Nació multilingüe.",
+    "text": "Elige un idioma y lee la misma promesa. La web y la app funcionan en nueve idiomas y se pueden añadir más.",
+    "choose": "Mostrar en",
+    "note": "Estas traducciones son borradores que deben revisar personas que hablen cada idioma. La información clínica, de consentimiento y de protección siempre la revisaría una persona antes de publicarse."
+  },
+  "benefits": {
+    "title": "Vuestro trabajo. Un alcance mayor. Una <a>comunidad mundial</a> más fuerte.",
+    "text": "En todo el mundo, las organizaciones ya ofrecen apoyo, recursos y oportunidades muy valiosos. Nuestra ambición es reunir ese trabajo en una plataforma accesible, para que más personas descubran el apoyo que ya existe.",
+    "gainTitle": "Qué podría aportar participar",
+    "gain": {
+      "visible": {
+        "name": "Ser más fáciles de encontrar",
+        "text": "Quien busque en vuestro idioma o cerca de vosotros podría encontraros sin conocer vuestro nombre."
+      },
+      "events": {
+        "name": "Llenar la sala",
+        "text": "Añadid un evento una vez y aparecerá en el calendario común, entre quienes os siguen y en la búsqueda."
+      },
+      "reach": {
+        "name": "Llegar a más lectores",
+        "text": "Vuestras guías siguen en vuestra web y llegan adonde no llega vuestro boletín."
+      },
+      "enquiries": {
+        "name": "Recibir consultas mejor preparadas",
+        "text": "Las personas llegan sabiendo qué ofrecéis y habiendo aceptado compartir su pregunta."
+      },
+      "learn": {
+        "name": "Trabajar con otros",
+        "text": "Conoced organizaciones con las mismas preguntas y preparad juntas campañas o eventos."
+      }
+    },
+    "notTitle": "Qué no significaría",
+    "not": {
+      "independence": "Renunciar a vuestra independencia o identidad",
+      "website": "Sustituir vuestra web",
+      "ownership": "Perder la propiedad de vuestros recursos",
+      "services": "Ceder el control de vuestros servicios",
+      "data": "Compartir información confidencial de forma automática",
+      "money": "Adquirir un compromiso económico"
+    },
+    "honest": "No podemos prometer más público, financiación ni un número de consultas, y no vamos a fingir que sí."
+  },
+  "dashboard": {
+    "title": "Vuestra organización, en vuestras manos",
+    "text": "Una demostración funcional de lo que podría gestionar una asociación participante. Cread un evento y aparecerá en el teléfono de esta página.",
+    "englishOnly": "Por ahora, esta demostración solo está disponible en inglés.",
+    "cta": "Probar el panel"
+  },
+  "invitation": {
+    "title": "Ayudad a dar forma al futuro del apoyo mundial a la tartamudez.",
+    "text": "Todavía no hay socios fundadores confirmados. Ese es el sentido de esta invitación: diseñar la plataforma con las organizaciones que mejor conocen a esta comunidad.",
+    "cta": "Expresar interés",
+    "cta2": "Qué significa para las asociaciones",
+    "can": {
+      "feedback": "Opinar sobre la propuesta",
+      "needs": "Señalar necesidades sin cubrir",
+      "safety": "Asesorar en accesibilidad y protección",
+      "tools": "Dar forma a las herramientas",
+      "pilot": "Participar en un futuro piloto, si ambas partes quieren"
+    },
+    "none": "Explorarlo juntos no os compromete a nada."
+  },
+  "founder": {
+    "title": "Empezó con una pregunta sencilla",
+    "role": "Fundador",
+    "photo": "Fotografía próximamente",
+    "more": "Más sobre el fundador"
+  },
+  "faq": {
+    "title": "Preguntas razonables",
+    "text": "Cuando algo no está decidido, lo decimos.",
+    "open": "Aún sin decidir",
+    "all": "Leer todas las preguntas"
+  },
+  "form": {
+    "title": "Empecemos a hablar",
+    "text": "Cuéntanos quién eres y qué te interesa. Lleva unos dos minutos y no compromete a nada.",
+    "after": {
+      "one": "Leemos lo que envías y respondemos personalmente.",
+      "two": "Hablamos por escrito o por llamada, como prefieras.",
+      "three": "Tú decides si seguir adelante."
+    },
+    "or": "O escribe a",
+    "demoNotice": "Este formulario es una demostración. Nada de lo que escribas se envía ni se guarda.",
+    "organisation": "Organización",
+    "country": "País",
+    "website": "Web",
+    "contactName": "Tu nombre",
+    "role": "Tu cargo",
+    "email": "Correo electrónico",
+    "language": "Idioma preferido",
+    "interests": "¿De qué te gustaría hablar?",
+    "interest": {
+      "listing": "Incluir nuestra organización",
+      "events": "Difundir eventos",
+      "resources": "Compartir recursos",
+      "enquiries": "Recibir consultas de apoyo",
+      "community": "Colaborar con la comunidad",
+      "pilot": "Participar en un piloto",
+      "feedback": "Dar opiniones",
+      "international": "Alianzas internacionales"
+    },
+    "message": "Algo que quieras añadir",
+    "optional": "opcional",
+    "consent": "Acepto que estos datos se usen para responder a esta expresión de interés.",
+    "privacyDemo": "En modo demostración, los datos se quedan en esta pestaña y desaparecen al cerrarla.",
+    "privacyLive": "Tus datos solo se usan para responderte. No se comparten y puedes pedir que se eliminen.",
+    "submit": "Enviar",
+    "submitDemo": "Completar la demostración",
+    "error": {
+      "organisation": "Escribe el nombre de tu organización.",
+      "country": "Escribe un país.",
+      "website": "Escribe una dirección como example.org o déjalo vacío.",
+      "contactName": "Escribe tu nombre.",
+      "role": "Escribe tu cargo.",
+      "email": "Escribe un correo como nombre@example.org.",
+      "interests": "Elige al menos un tema.",
+      "consent": "Marca la casilla para que podamos responder."
+    },
+    "demoTitle": "No se ha enviado nada",
+    "demoText": "El formulario funciona, pero aún no está conectado a un buzón. Puedes guardar una copia de lo que has escrito.",
+    "sentTitle": "Gracias. Tu mensaje se ha enviado.",
+    "sentText": "Responderemos al correo que indicaste.",
+    "failedTitle": "Tu mensaje no se ha enviado",
+    "failedText": "Algo ha fallado. Guarda una copia y vuelve a intentarlo.",
+    "download": "Descargar una copia",
+    "byEmail": "Enviar por correo",
+    "again": "Volver al formulario",
+    "subject": "Expresión de interés"
+  },
+  "eventsPage": {
+    "title": "Eventos y biblioteca",
+    "text": "Todo en un solo lugar, lo organice quien lo organice. Las horas se muestran en tu zona horaria.",
+    "type": "Tipo de evento",
+    "near": "País",
+    "date": "Cuándo",
+    "week": "Próximos 7 días",
+    "fortnight": "Próximos 14 días",
+    "month": "Próximos 30 días",
+    "fictional": "Todos estos eventos son ejemplos ficticios de organizaciones ficticias.",
+    "count": "{count, plural, =0 {Ningún evento} one {# evento} other {# eventos}}",
+    "previous": "Mes anterior",
+    "next": "Mes siguiente",
+    "close": "Cerrar",
+    "libraryTitle": "La biblioteca",
+    "libraryText": "Las entradas con enlace llevan al original en la web de quien lo publicó. Los ejemplos están señalados.",
+    "collections": "Selecciones"
+  },
+  "vision": {
+    "title": "Un mundo donde nadie que tartamudee esté aislado.",
+    "text": "Nuestra misión es unir a la comunidad mundial de la tartamudez con una plataforma multilingüe que acerque la información, los eventos, el contacto entre iguales y el apoyo, estés donde estés.",
+    "principlesTitle": "En qué creemos",
+    "principles": {
+      "collaboration": {
+        "name": "Colaborar, no competir",
+        "text": "Reunimos a organizaciones existentes y reconocemos su trabajo."
+      },
+      "connection": {
+        "name": "Conectar, no sustituir",
+        "text": "Las asociaciones conservan su identidad, sus servicios y sus vínculos."
+      },
+      "borders": {
+        "name": "Sin fronteras",
+        "text": "Un grupo en línea de otro continente puede ser justo el adecuado."
+      },
+      "respect": {
+        "name": "Cada experiencia cuenta",
+        "text": "No hay una única forma de tartamudear ni de vivirlo. Aquí nadie necesita que lo arreglen."
+      },
+      "languages": {
+        "name": "Cada idioma importa",
+        "text": "Primero las lenguas y culturas locales, con la traducción como puente."
+      },
+      "judgement": {
+        "name": "Apoyo sin juicios",
+        "text": "Cada persona elige lo que quiere, incluso nada."
+      }
+    },
+    "dayTitle": "Un día en la comunidad",
+    "dayText": "Cinco situaciones ilustrativas. No son testimonios y las personas no son reales."
+  },
+  "appPage": {
+    "safeTitle": "La seguridad es lo primero",
+    "safeText": "En una comunidad real podría haber personas de distintas edades. Estos son requisitos para un futuro servicio. Aún no se han construido ni aprobado.",
+    "safeLink": "Qué es real y qué es simulado",
+    "safe": {
+      "age": "Experiencias adecuadas a la edad, con una verificación apropiada",
+      "moderation": "Moderación con formación, y opción de denunciar y bloquear en cada conversación",
+      "messaging": "Mensajes solo con consentimiento, y nunca entre adultos y menores",
+      "location": "Nunca ubicaciones precisas",
+      "peers": "Formación y supervisión de cada persona de apoyo",
+      "escalation": "Pasos claros para comunicar una preocupación y acceder a ayuda urgente"
+    }
+  },
+  "networkPage": {
+    "correct": "Si representas a una organización que aparece aquí y quieres corregir o retirar algo, ponte en contacto."
+  },
+  "charitiesPage": {
+    "phoneTitle": "Y esto es lo que vería la gente",
+    "phoneText": "El teléfono y el panel comparten los mismos datos ficticios. Publica un evento arriba y búscalo aquí, en Eventos."
+  },
+  "contactPage": {
+    "title": "Contacto",
+    "text": "Es una iniciativa pequeña e independiente. Su fundador lee los mensajes.",
+    "charity": "Trabajas en una asociación",
+    "charityText": "El formulario de interés es la mejor manera de empezar.",
+    "charityCta": "Expresar interés",
+    "write": "Prefieres escribir",
+    "noEmail": "Pronto publicaremos aquí un correo electrónico.",
+    "support": "Buscas apoyo",
+    "supportText": "La plataforma aún no funciona, así que no podemos ofrecer apoyo directamente. El directorio muestra organizaciones que quizá puedan ayudarte.",
+    "supportCta": "Ver el directorio",
+    "urgent": "Es urgente",
+    "urgentText": "Esta web no es un servicio de emergencias. En una emergencia, llama al número de emergencias de tu país."
   }
- },
- "model": {
-  "title": "Cada cual conserva su asiento. Nosotros ponemos <a>la mesa.</a>",
-  "text": "Al reunir a las organizaciones existentes, podemos hacer que su trabajo conjunto sea más fácil de descubrir, más accesible y más conectado.",
-  "centre": "Un lugar común donde encontrarse",
-  "alt": "Una mesa redonda vista desde arriba. A su alrededor están las organizaciones, los eventos, los recursos, los servicios, las personas que tartamudean, las familias y los iguales. La plataforma compartida es la mesa del centro.",
-  "seats": {
-   "organisations": {
-    "name": "Asociaciones y organizaciones",
-    "short": "Entidades",
-    "text": "Aportan conocimiento, confianza y años de trabajo. Conservan su nombre, su independencia, su web y su comunidad."
-   },
-   "events": {
-    "name": "Eventos",
-    "short": "Eventos",
-    "text": "Los publica una vez quien los organiza y los ven las personas que hablan ese idioma, en su propia hora."
-   },
-   "resources": {
-    "name": "Artículos y guías",
-    "short": "Guías",
-    "text": "Se quedan en la web de quien los publica. La plataforma ayuda a encontrarlos y lleva lectores hasta allí."
-   },
-   "services": {
-    "name": "Servicios de apoyo",
-    "short": "Apoyo",
-    "text": "Cada organización decide qué ofrece y si acepta consultas. Nada se comparte sin consentimiento."
-   },
-   "people": {
-    "name": "Personas que tartamudean",
-    "short": "Personas",
-    "text": "Buscan lo que quieren, en el idioma que prefieren, sin necesidad de una cuenta."
-   },
-   "families": {
-    "name": "Familias",
-    "short": "Familias",
-    "text": "Encuentran información clara y a otras familias que se han hecho las mismas preguntas."
-   },
-   "peers": {
-    "name": "Contacto entre iguales",
-    "short": "Iguales",
-    "text": "Personas con experiencia que compartir y personas que quieren escucharla, en contacto solo si ambas aceptan."
-   }
-  }
- },
- "map": {
-  "title": "Hay un gran trabajo en <a>cada continente.</a>",
-  "text": "La ambición es conectar organizaciones entre países, idiomas y comunidades. Este mapa parte de lo que ya es público y muestra cómo podría ser una red más completa.",
-  "search": "Nombre, ciudad o país",
-  "count": "{count, plural, =0 {Ninguna organización} one {# organización} other {# organizaciones}}",
-  "results": "Organizaciones",
-  "view": "Vista",
-  "back": "Todas las organizaciones",
-  "where": "Dónde",
-  "country": "País",
-  "status": "Ficha",
-  "type": "Tipo de organización",
-  "meeting": "Cómo se reúnen",
-  "google": "Abrir en Google Maps",
-  "legend": {
-   "confirmed": "Ha aceptado participar por escrito. Todavía no hay ninguna.",
-   "listed": "Una organización real, mostrada a partir de información pública. No es socia ni se sugiere respaldo.",
-   "illustrative": "Ficticio, para mostrar cómo sería un perfil completo."
-  },
-  "more": "Abrir el directorio completo"
- },
- "tour": {
-  "title": "Date un paseo por la app",
-  "text": "Todo lo que ves en el teléfono funciona. Explóralo a tu ritmo o deja que la visita te enseñe seis puntos de partida.",
-  "play": "Iniciar la visita",
-  "pause": "Pausa",
-  "steps": {
-   "discover": {
-    "name": "Descubrir asociaciones",
-    "text": "Busca por país, idioma o tipo de apoyo, en lista o en un mapa."
-   },
-   "events": {
-    "name": "Explorar eventos",
-    "text": "Mira la hora de quien organiza y la tuya, el precio y la accesibilidad."
-   },
-   "library": {
-    "name": "Encontrar información",
-    "text": "Selecciones para familias, estudiantes y personas que trabajan, con enlace a la fuente."
-   },
-   "community": {
-    "name": "Unirte a la comunidad",
-    "text": "Conversaciones sin contadores de seguidores ni puntuaciones."
-   },
-   "support": {
-    "name": "Pedir apoyo",
-    "text": "Siete preguntas breves, razones claras y consentimiento antes de compartir nada."
-   },
-   "languages": {
-    "name": "Conectar entre idiomas",
-    "text": "Lee un mensaje en su idioma original o pide una traducción."
-   }
-  }
- },
- "eventsHome": {
-  "title": "Un calendario hecho entre <a>muchas manos.</a>",
-  "text": "Sin tener que mirar una docena de webs y boletines. Cada organización añade sus eventos y todo el mundo puede encontrarlos.",
-  "fictional": "Eventos ficticios de organizaciones ficticias.",
-  "all": "Todos los eventos y el calendario",
-  "libraryTitle": "Una biblioteca que lleva al origen",
-  "libraryText": "Estos enlaces son reales. Cada uno lleva a la organización que lo escribió, porque su trabajo debe leerse con sus propias palabras."
- },
- "communityHome": {
-  "title": "Que te entiendan sin tener que explicarte",
-  "text": "La gente cuenta cómo es un día normal, se hace preguntas y discrepa con amabilidad. Hay quien va a terapia y quien no. Todos tienen su sitio.",
-  "fictional": "Una conversación ficticia escrita para esta demostración.",
-  "peerTitle": "Siempre está claro con quién hablas",
-  "peerText": "Las personas de apoyo ofrecen su experiencia vivida. No son terapeutas, y la app nunca deja que se confundan.",
-  "roles": {
-   "member": "Cualquier participante",
-   "peer": "Comparte su experiencia vivida",
-   "mentor": "Ha completado una formación con una organización",
-   "charity": "Habla en nombre de una organización",
-   "professional": "Tiene una titulación pertinente"
-  }
- },
- "supportHome": {
-  "title": "De encontrar a recibir ayuda",
-  "text": "Unas preguntas sin prisa llevan a organizaciones adecuadas, con el motivo de cada sugerencia. La persona elige una, o ninguna.",
-  "cta": "Probar el recorrido",
-  "choose": "Tú decides qué se comparte",
-  "receipt": "Lo que vería la organización",
-  "nothing": "Nada en absoluto",
-  "withdraw": "En un servicio real podrías retirarlo en cualquier momento.",
-  "share": {
-   "need": {
-    "label": "Qué ayudaría",
-    "value": "Unirme a un grupo"
-   },
-   "language": {
-    "label": "Idioma",
-    "value": "Portugués"
-   },
-   "region": {
-    "label": "Región aproximada",
-    "value": "América del Sur"
-   },
-   "age": {
-    "label": "Edad",
-    "value": "Persona adulta"
-   },
-   "contact": {
-    "label": "Cómo responder",
-    "value": "Por mensaje de texto"
-   },
-   "name": {
-    "label": "Nombre",
-    "value": "Nombre ficticio"
-   }
-  }
- },
- "languagesHome": {
-  "title": "No se tradujo después. Nació multilingüe.",
-  "text": "Elige un idioma y lee la misma promesa. La web y la app funcionan en nueve idiomas y se pueden añadir más.",
-  "choose": "Mostrar en",
-  "note": "Estas traducciones son borradores que deben revisar personas que hablen cada idioma. La información clínica, de consentimiento y de protección siempre la revisaría una persona antes de publicarse."
- },
- "benefits": {
-  "title": "Vuestro trabajo. Un alcance mayor. Una <a>comunidad mundial</a> más fuerte.",
-  "text": "En todo el mundo, las organizaciones ya ofrecen apoyo, recursos y oportunidades muy valiosos. Nuestra ambición es reunir ese trabajo en una plataforma accesible, para que más personas descubran el apoyo que ya existe.",
-  "gainTitle": "Qué podría aportar participar",
-  "gain": {
-   "visible": {
-    "name": "Ser más fáciles de encontrar",
-    "text": "Quien busque en vuestro idioma o cerca de vosotros podría encontraros sin conocer vuestro nombre."
-   },
-   "events": {
-    "name": "Llenar la sala",
-    "text": "Añadid un evento una vez y aparecerá en el calendario común, entre quienes os siguen y en la búsqueda."
-   },
-   "reach": {
-    "name": "Llegar a más lectores",
-    "text": "Vuestras guías siguen en vuestra web y llegan adonde no llega vuestro boletín."
-   },
-   "enquiries": {
-    "name": "Recibir consultas mejor preparadas",
-    "text": "Las personas llegan sabiendo qué ofrecéis y habiendo aceptado compartir su pregunta."
-   },
-   "learn": {
-    "name": "Trabajar con otros",
-    "text": "Conoced organizaciones con las mismas preguntas y preparad juntas campañas o eventos."
-   }
-  },
-  "notTitle": "Qué no significaría",
-  "not": {
-   "independence": "Renunciar a vuestra independencia o identidad",
-   "website": "Sustituir vuestra web",
-   "ownership": "Perder la propiedad de vuestros recursos",
-   "services": "Ceder el control de vuestros servicios",
-   "data": "Compartir información confidencial de forma automática",
-   "money": "Adquirir un compromiso económico"
-  },
-  "honest": "No podemos prometer más público, financiación ni un número de consultas, y no vamos a fingir que sí."
- },
- "dashboard": {
-  "title": "Vuestra organización, en vuestras manos",
-  "text": "Una demostración funcional de lo que podría gestionar una asociación participante. Cread un evento y aparecerá en el teléfono de esta página.",
-  "englishOnly": "Por ahora, esta demostración solo está disponible en inglés.",
-  "cta": "Probar el panel"
- },
- "invitation": {
-  "title": "Ayudad a dar forma al futuro del apoyo mundial a la tartamudez.",
-  "text": "Todavía no hay socios fundadores confirmados. Ese es el sentido de esta invitación: diseñar la plataforma con las organizaciones que mejor conocen a esta comunidad.",
-  "cta": "Expresar interés",
-  "cta2": "Qué significa para las asociaciones",
-  "can": {
-   "feedback": "Opinar sobre la propuesta",
-   "needs": "Señalar necesidades sin cubrir",
-   "safety": "Asesorar en accesibilidad y protección",
-   "tools": "Dar forma a las herramientas",
-   "pilot": "Participar en un futuro piloto, si ambas partes quieren"
-  },
-  "none": "Explorarlo juntos no os compromete a nada."
- },
- "founder": {
-  "title": "Empezó con una pregunta sencilla",
-  "role": "Fundador",
-  "photo": "Fotografía próximamente",
-  "more": "Más sobre el fundador"
- },
- "faq": {
-  "title": "Preguntas razonables",
-  "text": "Cuando algo no está decidido, lo decimos.",
-  "open": "Aún sin decidir",
-  "all": "Leer todas las preguntas"
- },
- "form": {
-  "title": "Empecemos a hablar",
-  "text": "Cuéntanos quién eres y qué te interesa. Lleva unos dos minutos y no compromete a nada.",
-  "after": {
-   "one": "Leemos lo que envías y respondemos personalmente.",
-   "two": "Hablamos por escrito o por llamada, como prefieras.",
-   "three": "Tú decides si seguir adelante."
-  },
-  "or": "O escribe a",
-  "demoNotice": "Este formulario es una demostración. Nada de lo que escribas se envía ni se guarda.",
-  "organisation": "Organización",
-  "country": "País",
-  "website": "Web",
-  "contactName": "Tu nombre",
-  "role": "Tu cargo",
-  "email": "Correo electrónico",
-  "language": "Idioma preferido",
-  "interests": "¿De qué te gustaría hablar?",
-  "interest": {
-   "listing": "Incluir nuestra organización",
-   "events": "Difundir eventos",
-   "resources": "Compartir recursos",
-   "enquiries": "Recibir consultas de apoyo",
-   "community": "Colaborar con la comunidad",
-   "pilot": "Participar en un piloto",
-   "feedback": "Dar opiniones",
-   "international": "Alianzas internacionales"
-  },
-  "message": "Algo que quieras añadir",
-  "optional": "opcional",
-  "consent": "Acepto que estos datos se usen para responder a esta expresión de interés.",
-  "privacyDemo": "En modo demostración, los datos se quedan en esta pestaña y desaparecen al cerrarla.",
-  "privacyLive": "Tus datos solo se usan para responderte. No se comparten y puedes pedir que se eliminen.",
-  "submit": "Enviar",
-  "submitDemo": "Completar la demostración",
-  "error": {
-   "organisation": "Escribe el nombre de tu organización.",
-   "country": "Escribe un país.",
-   "website": "Escribe una dirección como example.org o déjalo vacío.",
-   "contactName": "Escribe tu nombre.",
-   "role": "Escribe tu cargo.",
-   "email": "Escribe un correo como nombre@example.org.",
-   "interests": "Elige al menos un tema.",
-   "consent": "Marca la casilla para que podamos responder."
-  },
-  "demoTitle": "No se ha enviado nada",
-  "demoText": "El formulario funciona, pero aún no está conectado a un buzón. Puedes guardar una copia de lo que has escrito.",
-  "sentTitle": "Gracias. Tu mensaje se ha enviado.",
-  "sentText": "Responderemos al correo que indicaste.",
-  "failedTitle": "Tu mensaje no se ha enviado",
-  "failedText": "Algo ha fallado. Guarda una copia y vuelve a intentarlo.",
-  "download": "Descargar una copia",
-  "byEmail": "Enviar por correo",
-  "again": "Volver al formulario",
-  "subject": "Expresión de interés"
- },
- "eventsPage": {
-  "title": "Eventos y biblioteca",
-  "text": "Todo en un solo lugar, lo organice quien lo organice. Las horas se muestran en tu zona horaria.",
-  "type": "Tipo de evento",
-  "near": "País",
-  "date": "Cuándo",
-  "week": "Próximos 7 días",
-  "fortnight": "Próximos 14 días",
-  "month": "Próximos 30 días",
-  "fictional": "Todos estos eventos son ejemplos ficticios de organizaciones ficticias.",
-  "count": "{count, plural, =0 {Ningún evento} one {# evento} other {# eventos}}",
-  "previous": "Mes anterior",
-  "next": "Mes siguiente",
-  "close": "Cerrar",
-  "libraryTitle": "La biblioteca",
-  "libraryText": "Las entradas con enlace llevan al original en la web de quien lo publicó. Los ejemplos están señalados.",
-  "collections": "Selecciones"
- },
- "vision": {
-  "title": "Un mundo donde nadie que tartamudee esté aislado.",
-  "text": "Nuestra misión es unir a la comunidad mundial de la tartamudez con una plataforma multilingüe que acerque la información, los eventos, el contacto entre iguales y el apoyo, estés donde estés.",
-  "principlesTitle": "En qué creemos",
-  "principles": {
-   "collaboration": {
-    "name": "Colaborar, no competir",
-    "text": "Reunimos a organizaciones existentes y reconocemos su trabajo."
-   },
-   "connection": {
-    "name": "Conectar, no sustituir",
-    "text": "Las asociaciones conservan su identidad, sus servicios y sus vínculos."
-   },
-   "borders": {
-    "name": "Sin fronteras",
-    "text": "Un grupo en línea de otro continente puede ser justo el adecuado."
-   },
-   "respect": {
-    "name": "Cada experiencia cuenta",
-    "text": "No hay una única forma de tartamudear ni de vivirlo. Aquí nadie necesita que lo arreglen."
-   },
-   "languages": {
-    "name": "Cada idioma importa",
-    "text": "Primero las lenguas y culturas locales, con la traducción como puente."
-   },
-   "judgement": {
-    "name": "Apoyo sin juicios",
-    "text": "Cada persona elige lo que quiere, incluso nada."
-   }
-  },
-  "dayTitle": "Un día en la comunidad",
-  "dayText": "Cinco situaciones ilustrativas. No son testimonios y las personas no son reales."
- },
- "appPage": {
-  "safeTitle": "La seguridad es lo primero",
-  "safeText": "En una comunidad real podría haber personas de distintas edades. Estos son requisitos para un futuro servicio. Aún no se han construido ni aprobado.",
-  "safeLink": "Qué es real y qué es simulado",
-  "safe": {
-   "age": "Experiencias adecuadas a la edad, con una verificación apropiada",
-   "moderation": "Moderación con formación, y opción de denunciar y bloquear en cada conversación",
-   "messaging": "Mensajes solo con consentimiento, y nunca entre adultos y menores",
-   "location": "Nunca ubicaciones precisas",
-   "peers": "Formación y supervisión de cada persona de apoyo",
-   "escalation": "Pasos claros para comunicar una preocupación y acceder a ayuda urgente"
-  }
- },
- "networkPage": {
-  "correct": "Si representas a una organización que aparece aquí y quieres corregir o retirar algo, ponte en contacto."
- },
- "charitiesPage": {
-  "phoneTitle": "Y esto es lo que vería la gente",
-  "phoneText": "El teléfono y el panel comparten los mismos datos ficticios. Publica un evento arriba y búscalo aquí, en Eventos."
- },
- "contactPage": {
-  "title": "Contacto",
-  "text": "Es una iniciativa pequeña e independiente. Su fundador lee los mensajes.",
-  "charity": "Trabajas en una asociación",
-  "charityText": "El formulario de interés es la mejor manera de empezar.",
-  "charityCta": "Expresar interés",
-  "write": "Prefieres escribir",
-  "noEmail": "Pronto publicaremos aquí un correo electrónico.",
-  "support": "Buscas apoyo",
-  "supportText": "La plataforma aún no funciona, así que no podemos ofrecer apoyo directamente. El directorio muestra organizaciones que quizá puedan ayudarte.",
-  "supportCta": "Ver el directorio",
-  "urgent": "Es urgente",
-  "urgentText": "Esta web no es un servicio de emergencias. En una emergencia, llama al número de emergencias de tu país."
- }
 }
