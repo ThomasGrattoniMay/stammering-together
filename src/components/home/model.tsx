@@ -19,7 +19,7 @@ const beside: Record<SeatKey, string> = { organisations: "start", events: "start
 export function Model() {
   const t = useTranslations("model"), nav = useTranslations("nav");
   const still = useMediaQuery("(prefers-reduced-motion: reduce)");
-  const wide = useMediaQuery("(min-width: 1100px) and (min-aspect-ratio: 11/10)");
+  const wide = useMediaQuery("(min-width: 600px) and (min-aspect-ratio: 11/10)");
   const [near, isNear] = useNearViewport<HTMLDivElement>("1600px");
   const section = useRef<HTMLDivElement>(null), stage = useRef<HTMLDivElement>(null), space = useRef<HTMLDivElement>(null), canvas = useRef<HTMLCanvasElement>(null);
   const buttons = useRef<Partial<Record<SeatKey, HTMLButtonElement | null>>>({});
@@ -89,7 +89,7 @@ export function Model() {
             <div className="mt-4 flex items-center gap-1 lg:mt-7">
               <button type="button" onClick={() => step(-1)} aria-label={t("previous")} className="table-arrow -ms-3"><ArrowLeft className="size-5 rtl:-scale-x-100" aria-hidden /></button>
               <button type="button" onClick={() => step(1)} aria-label={t("next")} className="table-arrow"><ArrowRight className="size-5 rtl:-scale-x-100" aria-hidden /></button>
-              <p className="ms-2 text-[14.5px] text-charcoal">{t("hint")}</p>
+              <p className="table-hint ms-2 text-[14.5px] text-charcoal">{t("hint")}</p>
             </div>
           </div>
         </div>

@@ -327,12 +327,28 @@
 .table-list dt { font-weight: 600; }
 .table-list dd { margin-top: 0.3rem; line-height: 1.55; color: #2d3b49; }
 @media (min-width: 768px) { .table-list dl { grid-template-columns: 1fr 1fr; } }
-@media (min-width: 1100px) and (min-aspect-ratio: 11/10) {
-  .table-layout { display: grid; grid-template-columns: minmax(0, 31rem) minmax(0, 1fr); grid-template-rows: 1fr auto auto 1fr; column-gap: 3rem; padding-top: 5rem; padding-bottom: 1rem; }
+@media (min-width: 600px) and (min-aspect-ratio: 11/10) {
+  .table-layout { display: grid; grid-template-columns: minmax(0, clamp(17rem, 46%, 31rem)) minmax(0, 1fr); grid-template-rows: 1fr auto auto 1fr; column-gap: clamp(1rem, 3vw, 3rem); padding-top: 5rem; padding-bottom: 1rem; }
   .table-title { grid-area: 2 / 1; align-items: end; }
   .table-panel { grid-area: 3 / 1; margin-top: 1.9rem; }
   .table-space { grid-area: 1 / 2 / -1 / 2; }
   .table-words { min-height: 12.5rem; }
+}
+@media (min-width: 600px) and (max-width: 1099px) and (min-aspect-ratio: 11/10) { .table-title .h2 { font-size: clamp(1.6rem, 0.8rem + 2.3vw, 2.6rem); } }
+@media (min-width: 600px) and (max-height: 620px) and (min-aspect-ratio: 11/10) {
+  .table-stage { min-height: 24rem; }
+  .table-layout { padding-top: 4.5rem; padding-bottom: 0.25rem; }
+  .table-title .h2 { font-size: clamp(1.5rem, 0.7rem + 2vw, 2.4rem); }
+  .table-panel { margin-top: 0.9rem; }
+  .table-words { min-height: 9.5rem; }
+  .table-words p { font-size: 15px !important; line-height: 1.4 !important; }
+}
+@media (min-width: 600px) and (max-height: 440px) and (min-aspect-ratio: 11/10) {
+  .table-stage { min-height: 21rem; }
+  .table-layout { grid-template-rows: 0 auto auto 1fr; padding-top: 5.75rem; }
+  .table-title .h2 { font-size: 1.45rem; }
+  .table-words { min-height: 9rem; }
+  .table-hint, .table-invite svg { display: none; }
 }
 @media (max-width: 1099px), (max-aspect-ratio: 11/10) { .table-seat:not([aria-pressed="true"]) .table-name { display: none; } .table-name { display: none; } }
 @media (prefers-reduced-motion: reduce) { .table-stage { position: relative; } .table-story :is(.table-line, .table-invite, .table-panel, .table-cue, .table-in) { transition: none; animation: none; } }

@@ -181,6 +181,14 @@ test.describe("table", () => {
   });
 });
 
+test("the table's words stay clear of the chairs in a short, wide window", async ({ page }) => {
+  await page.setViewportSize({ width: 681, height: 474 });
+  await page.goto(at("de", ""));
+  await page.locator(".table-run").scrollIntoViewIfNeeded();
+  const words = (await page.locator(".table-words").boundingBox())!, space = (await page.locator(".table-space").boundingBox())!;
+  expect(words.x + words.width).toBeLessThanOrEqual(space.x);
+});
+
 test.describe("map", () => {
   test("search, selection and keyboard", async ({ page }) => {
     await page.goto(at("en", "network"));
