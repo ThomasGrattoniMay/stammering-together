@@ -58,7 +58,7 @@ export function InterestForm() {
   ].filter(Boolean).join("\n");
 
   if (result) return (
-    <div ref={panel} tabIndex={-1} role="status" className="rounded-3xl border border-line bg-paper p-7 outline-none sm:p-9">
+    <div ref={panel} tabIndex={-1} role="status" className="border border-line bg-paper p-7 outline-none sm:p-9">
       <h3 className="h3">{t(`${result.state}Title`)}</h3>
       <p className="mt-3">{t(`${result.state}Text`)}</p>
       {result.state !== "sent" && <pre className="mt-5 max-h-64 overflow-auto bg-sage p-4 font-sans text-[14.5px] leading-relaxed whitespace-pre-wrap">{summary(result.data)}</pre>}
@@ -76,7 +76,7 @@ export function InterestForm() {
 
   return (
     <form onSubmit={submit} noValidate className="space-y-6">
-      {!live && <p className="border-s-4 border-straw-deep bg-straw-soft px-4 py-3 text-[15px]">{t("demoNotice")}</p>}
+      {!live && <p className="border-s-2 border-straw-deep bg-paper px-4 py-3 text-[15px]">{t("demoNotice")}</p>}
       <div className="grid gap-x-6 gap-y-5 sm:grid-cols-2">
         {field("organisation", { autoComplete: "organization" })}{field("country", { autoComplete: "country-name" })}{field("contactName", { autoComplete: "name" })}{field("role", { autoComplete: "organization-title" })}
         {field("email", { type: "email", autoComplete: "email" })}{field("website", { type: "url", autoComplete: "url", optional: true })}
@@ -111,9 +111,9 @@ function Field({ id, label, optional, error, registration, ...rest }: { id: stri
 export function InterestSection({ headingLevel: H = "h2" }: { headingLevel?: "h1" | "h2" }) {
   const t = useTranslations("form");
   return (
-    <section id="interest" className="border-t border-line bg-paper py-20 lg:py-28">
-      <div className="wrap grid gap-12 lg:grid-cols-[5fr_7fr] lg:gap-20">
-        <div><H className={H === "h1" ? "h1" : "h2"}>{t("title")}</H><p className="lead mt-6">{t("text")}</p>
+    <section id="interest" className="day tint">
+      <div className="wrap grid gap-12 py-20 lg:grid-cols-[5fr_7fr] lg:gap-28 lg:py-36">
+        <div className="lg:sticky lg:top-28 lg:self-start"><H className={H === "h1" ? "h1" : "h2"}>{t("title")}</H><p className="lead mt-6">{t("text")}</p>
           <ol className="mt-8 border-t border-line">{(["one", "two", "three"] as const).map((k, i) => <li key={k} className="flex gap-4 border-b border-line py-4"><span className="font-serif text-[1.2rem] text-teal">{i + 1}</span>{t(`after.${k}`)}</li>)}</ol>
           {siteConfig.contact.email && <p className="mt-6">{t("or")} <a className="link" href={`mailto:${siteConfig.contact.email}`}>{siteConfig.contact.email}</a></p>}
         </div>

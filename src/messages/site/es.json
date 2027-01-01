@@ -458,5 +458,13 @@
     "supportCta": "Ver el directorio",
     "urgent": "Es urgente",
     "urgentText": "Esta web no es un servicio de emergencias. En una emergencia, llama al número de emergencias de tu país."
+  },
+  "photos": {
+    "note": "Fotografía ilustrativa",
+    "laugh": "Dos personas sentadas en el suelo ríen juntas mientras una tercera lee detrás",
+    "dawn": "Cuatro amigos abrazados miran el amanecer",
+    "table": "Manos que comparten una comida en una mesa con la palabra bienvenido en varios idiomas",
+    "hands": "Dos personas conversan sentadas cerca, con las manos entrelazadas",
+    "friends": "Tres amigos ríen sobre un muro de piedra, con un bosque brumoso detrás"
   }
 }

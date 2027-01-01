@@ -17,5 +17,5 @@ export function ThemeToggle() {
     if (light) root.dataset.theme = "light"; else delete root.dataset.theme;
     try { localStorage.setItem("theme", light ? "light" : "dark"); } catch { /* Private windows may refuse storage. The switch still works. */ }
   };
-  return <button type="button" onClick={flip} aria-label={t("theme")} title={t("theme")} className="grid size-11 place-items-center rounded-full border border-line hover:bg-sage"><Sun className="theme-sun size-[18px]" aria-hidden /><Moon className="theme-moon size-[18px]" aria-hidden /></button>;
+  return <button type="button" onClick={flip} aria-label={t("theme")} title={t("theme")} className="grid size-11 place-items-center rounded-[2px] hover:bg-sage"><Sun className="theme-sun size-[18px]" aria-hidden /><Moon className="theme-moon size-[18px]" aria-hidden /></button>;
 }

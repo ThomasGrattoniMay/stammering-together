@@ -458,5 +458,13 @@
     "supportCta": "Ver o diretório",
     "urgent": "É urgente",
     "urgentText": "Este site não é um serviço de emergência. Em uma emergência, ligue para o número de emergência do seu país."
+  },
+  "photos": {
+    "note": "Fotografia ilustrativa",
+    "laugh": "Duas pessoas sentadas no chão riem juntas enquanto uma terceira lê atrás",
+    "dawn": "Quatro amigos abraçados olham o nascer do sol",
+    "table": "Mãos partilham uma refeição numa mesa com a palavra bem-vindo em várias línguas",
+    "hands": "Duas pessoas conversam sentadas perto uma da outra, de mãos juntas",
+    "friends": "Três amigos riem num muro de pedra, com uma floresta enevoada atrás"
   }
 }

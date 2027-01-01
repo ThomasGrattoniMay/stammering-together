@@ -7,6 +7,7 @@ Things only you can settle. The first group matters before you show the site to 
 - [ ] **Name.** StamConnect was chosen by the founder on 1 January 2027. Check charity registers, trade marks and domains before you print or register anything. STAMMA already runs a "Stutter-Connect" online group, so ask them how they feel about the similarity.
 - [ ] **Your biography.** The founder text was drafted for you. Confirm every line, in particular the Rise award, your work with Action for Stammering Children, and your studies. The site says that none of them endorse the platform. Ask them if you plan to mention them prominently.
 - [ ] **Your photograph.** The page shows your initials until you add one.
+- [ ] **Photographs.** They come from Unsplash and are labelled as illustrative. Nobody in them is a member or partner. Replace them with photographs of your own community, with written consent, as soon as you can.
 - [ ] **Contact.** Choose an email address, and where the interest form should be delivered. Once you receive form submissions you hold personal data, so you need a privacy notice, and in the UK you should check whether to register with the ICO.
 - [ ] **Real organisations.** They are listed from public information, labelled as not being partners. Decide whether to keep them, contact them first, or show only the fictional examples. Answer removal requests quickly.
 - [ ] **Translations.** All eight are drafts that no speaker has reviewed. Ask someone who stammers, in each language, especially about the words for stammering itself.

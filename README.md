@@ -94,3 +94,10 @@ tests           unit, browser and accessibility tests
 ```
 
 The phone and the dashboard share one store (`src/prototype/store.ts`), which is why an event published in the dashboard appears in the phone.
+
+## Look and pictures
+
+- Colours live at the top of `src/app/globals.css`. A section takes its surface from one class: `cinema` and `emerald` are always dark, `night` follows the light switch, `day` is always ivory.
+- The globe is drawn with three.js in `src/components/home/solid-globe.ts`. Browsers without 3D get the flat version in `flat-globe.ts`. Visitors who ask for less motion get a still globe they can turn by hand.
+- Photographs are licensed, illustrative and labelled on the page. Credits are in `public/photos/CREDITS.md`.
+- `scripts/stills.mjs` redraws the phone pictures in the events section and `scripts/share-image.mjs` the picture shown when the link is shared. Run them after changing the look.

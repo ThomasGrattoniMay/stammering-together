@@ -13,8 +13,8 @@ function Events() {
   return (
     <>
       <PageIntro title={t.rich("eventsHome.title", { a: (c) => <span className="accent">{c}</span> })} text={t("eventsPage.text")} />
-      <section className="pb-20 lg:pb-28"><div className="wrap"><h2 className="sr-only">{t("app.events.title")}</h2><EventsExplorer /></div></section>
-      <section id="library" className="border-y border-line bg-paper py-20 lg:py-28"><div className="wrap"><div className="mb-8 max-w-2xl"><h2 className="h2">{t("eventsPage.libraryTitle")}</h2><p className="lead mt-4">{t("eventsPage.libraryText")}</p></div><LibraryExplorer /></div></section>
+      <section className="day"><div className="wrap py-16 lg:py-24"><h2 className="sr-only">{t("app.events.title")}</h2><EventsExplorer /></div></section>
+      <section id="library" className="day tint"><div className="wrap py-20 lg:py-32"><div className="mb-8 max-w-2xl"><h2 className="h2">{t("eventsPage.libraryTitle")}</h2><p className="lead mt-4">{t("eventsPage.libraryText")}</p></div><LibraryExplorer /></div></section>
       <CommunityPreview />
     </>
   );

@@ -54,10 +54,10 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
           <Select label={t("type")} value={filter.type ?? ""} onChange={(v) => patch({ type: v as OrganisationType })} options={[any, ...(["charity", "self-help", "clinical", "umbrella", "online"] as const).map((x) => ({ value: x, label: a(`orgType.${x}`) }))]} />
         </div>
       )}
-      <div className="mb-3 flex rounded-full border border-line p-1 lg:hidden" role="group" aria-label={t("view")}>
-        {views.map(([label, on, choose]) => <button key={label} type="button" aria-pressed={on} onClick={choose} className={`min-h-11 flex-auto rounded-full px-2 text-[14px] font-semibold ${on ? "bg-solid text-on-solid" : ""}`}>{label}</button>)}
+      <div className="mb-3 flex rounded-[3px] border border-line p-1 lg:hidden" role="group" aria-label={t("view")}>
+        {views.map(([label, on, choose]) => <button key={label} type="button" aria-pressed={on} onClick={choose} className={`min-h-11 flex-auto rounded-[2px] px-2 text-[14px] font-semibold ${on ? "bg-solid text-on-solid" : ""}`}>{label}</button>)}
       </div>
-      <div className="grid overflow-hidden rounded-3xl border border-line bg-paper lg:h-[700px] lg:grid-cols-[370px_minmax(0,1fr)]">
+      <div className="grid overflow-hidden rounded-[3px] border border-line bg-paper lg:h-[700px] lg:grid-cols-[370px_minmax(0,1fr)]">
         <div className="flex min-h-0 flex-col border-line max-lg:border-b lg:border-e">
           <div className="space-y-3 border-b border-line p-4">
             <div className="relative">
@@ -105,11 +105,11 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
         <div className={`relative min-h-[440px] max-lg:h-[62vh] ${view === "list" ? "max-lg:hidden" : ""} max-lg:order-first`}>
           {near && google && <GoogleEmbed organisation={current} country={countryName(current?.country ?? filter.country)} language={localeInfo[locale].tag} title={`Google Maps: ${current?.name ?? a("map.label")}`} className="absolute inset-0 size-full" />}
           {!keyed && (
-            <div className="light absolute start-1/2 top-3 z-10 hidden lg:flex -translate-x-1/2 rounded-full bg-white p-1 text-ink shadow-[0_6px_20px_rgb(0_0_0/0.25)] rtl:translate-x-1/2" role="group" aria-label={a("discover.map")}>
-              {[true, false].map((g) => <button key={String(g)} type="button" aria-pressed={google === g} onClick={() => setGoogle(g)} className={`min-h-10 rounded-full px-4 text-[14px] font-semibold whitespace-nowrap ${google === g ? "bg-solid text-on-solid" : "hover:bg-sage"}`}>{g ? "Google Maps" : "OpenStreetMap"}</button>)}
+            <div className="light absolute start-1/2 top-3 z-10 hidden lg:flex -translate-x-1/2 rounded-[3px] bg-white p-1 text-ink shadow-[0_6px_20px_rgb(0_0_0/0.25)] rtl:translate-x-1/2" role="group" aria-label={a("discover.map")}>
+              {[true, false].map((g) => <button key={String(g)} type="button" aria-pressed={google === g} onClick={() => setGoogle(g)} className={`min-h-10 rounded-[2px] px-4 text-[14px] font-semibold whitespace-nowrap ${google === g ? "bg-solid text-on-solid" : "hover:bg-sage"}`}>{g ? "Google Maps" : "OpenStreetMap"}</button>)}
             </div>
           )}
-          {google && !current && !filter.country && <p className="light pointer-events-none absolute inset-x-4 bottom-10 z-10 mx-auto w-fit max-w-[80%] rounded-2xl bg-white px-4 py-2.5 text-center text-[14px] font-medium text-ink shadow-[0_6px_20px_rgb(0_0_0/0.25)]">{t("pick")}</p>}
+          {google && !current && !filter.country && <p className="light pointer-events-none absolute inset-x-4 bottom-10 z-10 mx-auto w-fit max-w-[80%] rounded-[3px] bg-white px-4 py-2.5 text-center text-[14px] font-medium text-ink shadow-[0_6px_20px_rgb(0_0_0/0.25)]">{t("pick")}</p>}
           {near && !google && <WorldMap organisations={list} selectedId={selected} selectedCountry={current?.country ?? (filter.country || null)} language={localeInfo[locale].tag} className="h-full"
             onSelect={setSelected} onSelectCountry={(c) => { setFilter((f) => ({ ...f, country: f.country === c ? "" : c, region: "" })); setSelected(null); setView("map"); }}
             labels={{ zoomIn: a("map.zoomIn"), zoomOut: a("map.zoomOut"), world: a("map.world"), map: a("map.label"), failed: a("map.failed"), cluster: (n) => a("map.cluster", { count: n }) }} />}

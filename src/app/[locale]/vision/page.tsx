@@ -20,10 +20,10 @@ function Vision() {
   return (
     <>
       <PageIntro title={t("vision.title")} text={t("vision.text")} />
-      <section className="border-t border-line py-16 lg:py-24"><div className="wrap grid gap-10 lg:grid-cols-[4fr_8fr] lg:gap-20"><h2 className="h2">{t("vision.principlesTitle")}</h2>
-        <ul>{(["collaboration", "connection", "borders", "respect", "languages", "judgement"] as const).map((k) => <li key={k} className="grid gap-x-10 gap-y-1 border-t border-line py-5 sm:grid-cols-[17rem_1fr]"><strong className="text-[1.15rem] leading-snug font-semibold tracking-tight">{t(`vision.principles.${k}.name`)}</strong><span>{t(`vision.principles.${k}.text`)}</span></li>)}</ul></div></section>
-      <Challenge /><Model />
-      <section className="py-20 lg:py-28"><div className="wrap">
+      <section className="emerald"><div className="wrap grid gap-10 py-20 lg:grid-cols-[4fr_8fr] lg:gap-20 lg:py-32"><h2 className="h2">{t("vision.principlesTitle")}</h2>
+        <ul>{(["collaboration", "connection", "borders", "respect", "languages", "judgement"] as const).map((k) => <li key={k} className="grid gap-x-10 gap-y-1 border-t border-line py-5 sm:grid-cols-[1fr_1.1fr]"><strong className="font-serif text-[1.6rem] leading-tight font-normal tracking-[-0.025em]">{t(`vision.principles.${k}.name`)}</strong><span>{t(`vision.principles.${k}.text`)}</span></li>)}</ul></div></section>
+      <div className="day pt-20 lg:pt-36"><Challenge /></div><Model />
+      <section className="night"><div className="wrap py-20 lg:py-36">
         <div className="max-w-3xl"><h2 className="h2">{t("vision.dayTitle")}</h2><p className="lead mt-5">{t("vision.dayText")}</p></div>
         <div className="mt-10"><EnglishOnly show={lang !== locale} /></div>
         <ol>{content.scenarios.map((s, i) => (

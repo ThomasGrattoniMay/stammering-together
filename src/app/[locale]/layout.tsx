@@ -13,7 +13,7 @@ import "../globals.css";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => locales.map((locale) => ({ locale }));
-export const viewport: Viewport = { themeColor: "#080c12", width: "device-width", initialScale: 1 };
+export const viewport: Viewport = { themeColor: "#08111f", width: "device-width", initialScale: 1 };
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   robots: siteConfig.allowIndexing ? undefined : { index: false, follow: false },

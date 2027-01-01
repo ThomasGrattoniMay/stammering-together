@@ -458,5 +458,13 @@
     "supportCta": "Zum Verzeichnis",
     "urgent": "Es ist dringend",
     "urgentText": "Diese Website ist kein Notdienst. Wählen Sie im Notfall die Notrufnummer Ihres Landes."
+  },
+  "photos": {
+    "note": "Symbolfoto",
+    "laugh": "Zwei Menschen sitzen auf dem Boden und lachen, hinter ihnen liest eine dritte Person",
+    "dawn": "Vier Freunde stehen Arm in Arm und sehen den Sonnenaufgang",
+    "table": "Hände teilen eine Mahlzeit an einem Tisch, auf dem in mehreren Sprachen Willkommen steht",
+    "hands": "Zwei Menschen sitzen nah beieinander im Gespräch, die Hände gefaltet",
+    "friends": "Drei Freunde lachen auf einer Steinmauer, dahinter ein Wald im Nebel"
   }
 }

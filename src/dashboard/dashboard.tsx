@@ -41,7 +41,7 @@ function Shell() {
   const waiting = Object.values(status).filter((s) => s === "new").length;
   const uid = useId();
   return (
-    <div lang="en" dir="ltr" className="light overflow-hidden rounded-3xl border border-line bg-white text-[16px] text-ink shadow-[0_50px_100px_-40px_rgb(0_0_0/0.8)]" data-testid="dashboard">
+    <div lang="en" dir="ltr" className="light overflow-hidden rounded-[10px] bg-[#fffdf8] text-[16px] text-ink" data-testid="dashboard">
       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 border-b border-line bg-straw-soft px-5 py-2.5 text-[14px]"><span><strong className="font-semibold">Demonstration.</strong> A fictional charity with invented figures.</span><span className="text-muted">Changes stay in this browser tab.</span></div>
       <div className="lg:grid lg:min-h-[680px] lg:grid-cols-[236px_minmax(0,1fr)]">
         <div className="border-line bg-ivory max-lg:border-b lg:border-e lg:p-3">

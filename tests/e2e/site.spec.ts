@@ -74,7 +74,7 @@ test.describe("languages", () => {
   test("a phone greeting changes only the app language", async ({ page }) => {
     await page.goto(at("en"));
     await page.getByRole("button", { name: /Bonjour/ }).click();
-    await expect(page.getByTestId("phone").first()).toContainText("communauté");
+    await expect(page.getByTestId("phone").nth(1)).toContainText("communauté");
     await expect(page.locator("h1")).toContainText("Connecting");
   });
 });

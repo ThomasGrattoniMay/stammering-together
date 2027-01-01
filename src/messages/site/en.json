@@ -540,5 +540,13 @@
     "title": "This page is not here",
     "text": "The address may have changed.",
     "home": "Go to the home page"
+  },
+  "photos": {
+    "note": "Illustrative photograph",
+    "laugh": "Two people sitting on a floor, laughing together while a third reads behind them",
+    "dawn": "Four friends with their arms round each other, watching the sunrise",
+    "table": "Hands sharing a meal at a table with the word welcome written in several languages",
+    "hands": "Two people sitting close in conversation, hands folded",
+    "friends": "Three friends on a stone wall, laughing, with a misty forest behind them"
   }
 }
