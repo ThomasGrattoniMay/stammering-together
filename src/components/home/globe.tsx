@@ -29,7 +29,7 @@ export function Globe({ className }: { className?: string }) {
     const g = canvas.getContext("2d")!;
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     const tilt = 24 * rad, ct = Math.cos(tilt), st = Math.sin(tilt);
-    let spin = -12 * rad, size = 0, frame = 0, last = 0, visible = false, drag: number | null = null;
+    let spin = -18 * rad, size = 0, frame = 0, last = 0, visible = false, drag: number | null = null;
 
     const draw = (now: number) => {
       const light = document.documentElement.dataset.theme === "light";
@@ -38,11 +38,15 @@ export function Globe({ className }: { className?: string }) {
       const turn = ([x, y, z]: Vec): Vec => { const x1 = x * cs + z * ss, z1 = z * cs - x * ss; return [c + x1 * R, c - (y * ct - z1 * st) * R, y * st + z1 * ct]; };
       g.clearRect(0, 0, size, size);
       const fill = g.createRadialGradient(c, c - R * 0.7, R * 0.1, c, c, R);
-      if (light) { fill.addColorStop(0, "#ffffff"); fill.addColorStop(1, "#e9eee9"); } else { fill.addColorStop(0, "#17232f"); fill.addColorStop(1, "#0a1018"); }
+      if (light) { fill.addColorStop(0, "#ffffff"); fill.addColorStop(1, "#e9eee9"); } else { fill.addColorStop(0, "#1a2a38"); fill.addColorStop(1, "#0a1018"); }
       g.fillStyle = fill; g.beginPath(); g.arc(c, c, R, 0, 7); g.fill();
+      const air = g.createRadialGradient(c, c, R * 0.97, c, c, size / 2);
+      air.addColorStop(0, `rgba(${line},${light ? 0.16 : 0.3})`); air.addColorStop(1, `rgba(${line},0)`);
+      g.fillStyle = air; g.beginPath(); g.arc(c, c, size / 2, 0, 2 * Math.PI); g.moveTo(c + R, c); g.arc(c, c, R, 0, 2 * Math.PI, true); g.fill();
+      g.beginPath(); g.arc(c, c, R, 0, 2 * Math.PI);
       g.strokeStyle = `rgba(${rgb},.28)`; g.lineWidth = 1; g.stroke();
       const unit = Math.max(1, size / 560);
-      for (const v of land) { const [x, y, z] = turn(v); if (z > 0) { g.fillStyle = `rgba(${rgb},${0.14 + z * 0.5})`; g.fillRect(x - unit / 2, y - unit / 2, unit * 1.25, unit * 1.25); } }
+      for (const v of land) { const [x, y, z] = turn(v); if (z > 0) { g.fillStyle = `rgba(${rgb},${0.25 + z * 0.65})`; g.fillRect(x - unit / 2, y - unit / 2, unit * 1.25, unit * 1.25); } }
       g.lineWidth = 1.1;
       for (const { points, phase } of links) {
         const at = still ? 1 : ((now / 5200 + phase) % 1) * 1.5;

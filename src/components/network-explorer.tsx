@@ -28,7 +28,7 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
   const [filter, setFilter] = useState<OrganisationFilter>({});
   const [selected, setSelected] = useState<string | null>(null);
   const [view, setView] = useState<"map" | "list">("map");
-  /* With a Google key the full map, pins included, is Google's. Without one, Google's frame and the pin map sit side by side. */
+  /* With a Google key the full map, pins included, is Google's. Without one, Google's frame and OpenStreetMap, which carries every pin, sit side by side. */
   const keyed = Boolean(siteConfig.maps.googleApiKey);
   const [google, setGoogle] = useState(!keyed);
   const [ref, near] = useNearViewport<HTMLDivElement>("600px");
@@ -41,7 +41,7 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
 
   const views: [string, boolean, () => void][] = [
     ...(keyed ? [] : [["Google Maps", view === "map" && google, () => { setView("map"); setGoogle(true); }] as [string, boolean, () => void]]),
-    [keyed ? a("discover.map") : t("pins"), view === "map" && !google, () => { setView("map"); setGoogle(false); }],
+    [keyed ? a("discover.map") : "OpenStreetMap", view === "map" && !google, () => { setView("map"); setGoogle(false); }],
     [a("discover.list"), view === "list", () => setView("list")],
   ];
   return (
@@ -55,7 +55,7 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
         </div>
       )}
       <div className="mb-3 flex rounded-full border border-line p-1 lg:hidden" role="group" aria-label={t("view")}>
-        {views.map(([label, on, choose]) => <button key={label} type="button" aria-pressed={on} onClick={choose} className={`min-h-11 flex-1 rounded-full px-2 text-[15px] font-semibold ${on ? "bg-solid text-on-solid" : ""}`}>{label}</button>)}
+        {views.map(([label, on, choose]) => <button key={label} type="button" aria-pressed={on} onClick={choose} className={`min-h-11 flex-auto rounded-full px-2 text-[14px] font-semibold ${on ? "bg-solid text-on-solid" : ""}`}>{label}</button>)}
       </div>
       <div className="grid overflow-hidden rounded-3xl border border-line bg-paper lg:h-[700px] lg:grid-cols-[370px_minmax(0,1fr)]">
         <div className="flex min-h-0 flex-col border-line max-lg:border-b lg:border-e">
@@ -106,7 +106,7 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
           {near && google && <GoogleEmbed organisation={current} country={countryName(current?.country ?? filter.country)} language={localeInfo[locale].tag} title={`Google Maps: ${current?.name ?? a("map.label")}`} className="absolute inset-0 size-full" />}
           {!keyed && (
             <div className="light absolute start-1/2 top-3 z-10 hidden lg:flex -translate-x-1/2 rounded-full bg-white p-1 text-ink shadow-[0_6px_20px_rgb(0_0_0/0.25)] rtl:translate-x-1/2" role="group" aria-label={a("discover.map")}>
-              {[true, false].map((g) => <button key={String(g)} type="button" aria-pressed={google === g} onClick={() => setGoogle(g)} className={`min-h-10 rounded-full px-4 text-[14px] font-semibold whitespace-nowrap ${google === g ? "bg-solid text-on-solid" : "hover:bg-sage"}`}>{g ? "Google Maps" : t("pins")}</button>)}
+              {[true, false].map((g) => <button key={String(g)} type="button" aria-pressed={google === g} onClick={() => setGoogle(g)} className={`min-h-10 rounded-full px-4 text-[14px] font-semibold whitespace-nowrap ${google === g ? "bg-solid text-on-solid" : "hover:bg-sage"}`}>{g ? "Google Maps" : "OpenStreetMap"}</button>)}
             </div>
           )}
           {google && !current && !filter.country && <p className="light pointer-events-none absolute inset-x-4 bottom-10 z-10 mx-auto w-fit max-w-[80%] rounded-2xl bg-white px-4 py-2.5 text-center text-[14px] font-medium text-ink shadow-[0_6px_20px_rgb(0_0_0/0.25)]">{t("pick")}</p>}

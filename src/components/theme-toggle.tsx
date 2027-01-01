@@ -1,9 +1,13 @@
 "use client";
+import { useSyncExternalStore } from "react";
 import { Moon, Sun } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 /** Runs before the page is drawn, so a saved choice never flashes. */
 export const themeScript = `try{if(localStorage.getItem("theme")==="light")document.documentElement.dataset.theme="light"}catch{}`;
+
+const watch = (changed: () => void) => { const seen = new MutationObserver(changed); seen.observe(document.documentElement, { attributeFilter: ["data-theme"] }); return () => seen.disconnect(); };
+export const useLightTheme = () => useSyncExternalStore(watch, () => document.documentElement.dataset.theme === "light", () => false);
 
 export function ThemeToggle() {
   const t = useTranslations("nav");

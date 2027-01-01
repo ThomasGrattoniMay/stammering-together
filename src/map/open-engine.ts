@@ -1,20 +1,33 @@
 import * as maplibregl from "maplibre-gl";
 import { withBase } from "@/config/site";
 import { mapColours as c, worldView, type EngineOptions, type MapEngine } from "./engine";
+import { loadStreets } from "./osm-style";
 import { loadOutlines } from "./outlines";
 
 maplibregl.setWorkerUrl(withBase("/vendor/maplibre/maplibre-gl-worker.mjs"));
 
-/** Built-in map: MapLibre GL with bundled country outlines. Needs no key and contacts no outside service. */
+/** MapLibre GL over OpenStreetMap. If the streets cannot be loaded, the bundled country outlines stand in for them. */
 export async function createOpenEngine(o: EngineOptions): Promise<MapEngine> {
-  const outlines = await loadOutlines();
+  const [outlines, streets] = await Promise.all([loadOutlines(), loadStreets(o.dark, o.language)]);
+  const firstLabel = streets ? streets.layers.findIndex((l) => l.type === "symbol") : -1;
+  const split = firstLabel < 0 ? streets?.layers.length ?? 0 : firstLabel;
   const start = o.compact ? 0.2 : Math.max(0.6, Math.log2(o.container.clientWidth / 620));
   const map = new maplibregl.Map({
     container: o.container,
-    center: [worldView.lng, worldView.lat], zoom: start, minZoom: 0, maxZoom: 7,
+    center: [worldView.lng, worldView.lat], zoom: start, minZoom: 0, maxZoom: streets ? 17 : 7,
     attributionControl: false, dragRotate: false, pitchWithRotate: false, touchPitch: false,
     cooperativeGestures: !o.compact, renderWorldCopies: true,
-    style: {
+    style: streets ? {
+      ...streets,
+      sources: { ...streets.sources, countries: { type: "geojson", data: outlines } },
+      layers: [
+        ...streets.layers.slice(0, split),
+        /* Invisible, so that a click still finds its country. */
+        { id: "land", type: "fill", source: "countries", paint: { "fill-opacity": 0 } },
+        { id: "selected", type: "fill", source: "countries", maxzoom: 9, filter: ["==", ["get", "code"], "none"], paint: { "fill-color": c.selected, "fill-opacity": o.dark ? 0.16 : 0.4 } },
+        ...streets.layers.slice(split),
+      ],
+    } : {
       version: 8,
       sources: { countries: { type: "geojson", data: outlines } },
       layers: [
@@ -34,7 +47,7 @@ export async function createOpenEngine(o: EngineOptions): Promise<MapEngine> {
   canvas.setAttribute("tabindex", "-1");
   let markers: maplibregl.Marker[] = [];
   return {
-    provider: "open",
+    provider: streets ? "osm" : "open",
     bounds: () => { const b = map.getBounds(); return [b.getWest(), b.getSouth(), b.getEast(), b.getNorth()]; },
     zoom: () => map.getZoom() + 1,
     setMarkers: (list) => { markers.forEach((m) => m.remove()); markers = list.map((m) => new maplibregl.Marker({ element: m.element }).setLngLat([m.lng, m.lat]).addTo(map)); },

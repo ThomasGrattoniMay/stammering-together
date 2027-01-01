@@ -10,7 +10,7 @@ Things only you can settle. The first group matters before you show the site to 
 - [ ] **Contact.** Choose an email address, and where the interest form should be delivered. Once you receive form submissions you hold personal data, so you need a privacy notice, and in the UK you should check whether to register with the ICO.
 - [ ] **Real organisations.** They are listed from public information, labelled as not being partners. Decide whether to keep them, contact them first, or show only the fictional examples. Answer removal requests quickly.
 - [ ] **Translations.** All eight are drafts that no speaker has reviewed. Ask someone who stammers, in each language, especially about the words for stammering itself.
-- [ ] **Google Maps.** The site shows Google's free frame, one place at a time. All pins on Google's map at once need your own key and billing account. Google receives visitors' IP addresses when a map loads, so mention it in the privacy notice.
+- [ ] **Google Maps.** The map has two tabs: Google's free frame, one place at a time, and OpenStreetMap with every pin. All pins on Google's map at once need your own key and billing account. Google receives visitors' IP addresses when a map loads, so mention it in the privacy notice.
 - [ ] **Search engines.** The site asks not to be listed until you set `NEXT_PUBLIC_ALLOW_INDEXING` to `true`.
 - [ ] **Accessibility statement.** Automated checks pass. They do not replace testing with screen reader users and with people who stammer.
 

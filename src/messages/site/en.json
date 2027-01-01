@@ -152,7 +152,6 @@
       "illustrative": "Fictional, to show what a complete profile could look like."
     },
     "more": "Open the full directory",
-    "pins": "All pins",
     "pick": "Choose an organisation to see it on Google Maps"
   },
   "tour": {
@@ -534,7 +533,7 @@
       "title": "Your privacy on this website",
       "one": "There are no analytics, advertising or tracking.",
       "two": "What you do in the demonstrations stays in this browser tab and is gone when you close it.",
-      "three": "Maps come from Google, so your browser contacts Google when a map appears. Your choice of light or dark is remembered on your device."
+      "three": "Map pictures come from OpenFreeMap, or from Google if you choose Google Maps, so your browser contacts them when a map appears. Your choice of light or dark is remembered on your device."
     }
   },
   "notFound": {

@@ -17,25 +17,26 @@ const greetings: [Locale, string][] = [["en", "Hello"], ["fr", "Bonjour"], ["es"
 export function Hero() {
   const t = useTranslations("hero");
   return (
-    <section className="relative overflow-clip">
-      <div className="wrap relative z-10 pt-14 text-center sm:pt-20">
-        <p className="rise inline-flex items-center gap-2.5 rounded-full border border-line bg-paper px-4 py-2 text-[14px] font-medium text-charcoal"><span aria-hidden className="size-2 rounded-full bg-gold" />{t("label")}</p>
-        <h1 className="display rise mx-auto mt-7 max-w-[13ch]">{t.rich("title", { a: (c) => <span className="accent">{c}</span> })}</h1>
-        <p className="lead rise mx-auto mt-7 max-w-[40rem]">{t("text")}</p>
-        <div className="rise mt-9 flex flex-wrap justify-center gap-3">
-          <Link href="/get-involved" className="btn btn-ink">{t("cta")}<ArrowRight className="size-4 rtl:-scale-x-100" aria-hidden /></Link>
-          <Link href="/app" className="btn btn-line">{t("cta2")}</Link>
+    <section>
+      <div className="relative overflow-clip">
+        <Globe className="absolute bottom-0 start-1/2 w-[108vw] -translate-x-1/2 sm:top-[max(0rem,calc(50%-29vw))] sm:bottom-auto sm:start-[77%] sm:w-[58vw] lg:top-1/2 lg:w-[min(56vw,820px)] lg:-translate-y-1/2 rtl:translate-x-1/2" />
+        <div className="wrap pointer-events-none relative z-10 flex items-center pt-8 pb-[98vw] sm:min-h-[min(61vw,calc(100svh-4.5rem))] sm:py-6 lg:min-h-[min(50rem,calc(100svh-5rem))] [&_a]:pointer-events-auto">
+          <div className="max-sm:text-center sm:w-[54%] lg:w-[52%]">
+            <p className="rise inline-flex items-center gap-2.5 rounded-full border border-line bg-paper px-4 py-2 text-[14px] font-medium text-charcoal max-lg:hidden"><span aria-hidden className="size-2 rounded-full bg-gold" />{t("label")}</p>
+            <h1 className="hero-title rise lg:mt-7">{t.rich("title", { a: (c) => <span className="accent">{c}</span> })}</h1>
+            <p className="lead rise mt-4 max-w-[34rem] max-sm:mx-auto max-lg:text-[1rem] lg:mt-6">{t("text")}</p>
+            <div className="rise mt-6 flex flex-wrap gap-3 max-sm:justify-center lg:mt-9">
+              <Link href="/get-involved" className="btn btn-ink">{t("cta")}<ArrowRight className="size-4 rtl:-scale-x-100" aria-hidden /></Link>
+              <Link href="/app" className="btn btn-line bg-ground/60">{t("cta2")}</Link>
+            </div>
+            <p className="mt-7 text-[14.5px] text-muted max-lg:hidden">{t("note")}</p>
+          </div>
         </div>
       </div>
-      <div className="relative mt-14 lg:mt-16">
-        <Globe className="absolute start-1/2 -top-24 w-[min(1180px,175vw)] -translate-x-1/2 rtl:translate-x-1/2" />
-        <div aria-hidden className="pointer-events-none absolute inset-x-0 bottom-0 h-64 bg-linear-to-t from-ground to-transparent" />
-        <div className="pointer-events-none relative z-10 mx-auto flex w-fit items-start justify-center pb-16 lg:gap-0 [&>*]:pointer-events-auto">
-          <LanguagePhone label={t("languages")} hint={t("languagesHint")} />
-          <Phone className="relative z-10 lg:-ms-14 lg:pt-20" />
-          <Notes />
-        </div>
-        <p className="wrap relative z-10 pb-20 text-center text-[14.5px] text-muted">{t("note")}</p>
+      <div className="relative mx-auto flex w-fit items-start justify-center pt-6 pb-16 lg:pt-10">
+        <LanguagePhone label={t("languages")} hint={t("languagesHint")} />
+        <Phone className="relative z-10 lg:-ms-14 lg:pt-20" />
+        <Notes />
       </div>
     </section>
   );

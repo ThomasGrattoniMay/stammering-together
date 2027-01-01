@@ -2,7 +2,7 @@
 export interface MarkerSpec { id: string; lng: number; lat: number; element: HTMLElement }
 
 export interface MapEngine {
-  provider: "google" | "open";
+  provider: "google" | "osm" | "open";
   /** west, south, east, north */
   bounds(): [number, number, number, number];
   zoom(): number;
@@ -20,6 +20,7 @@ export interface EngineOptions {
   listed: string[];
   compact: boolean;
   language: string;
+  dark: boolean;
   onChange: () => void;
   onCountry: (numeric: string) => void;
 }

@@ -4,6 +4,8 @@ import { expect, test as base, type Page } from "@playwright/test";
 /** Every test also fails on an uncaught error or a console error. */
 const test = base.extend<{ quiet: void }>({
   quiet: [async ({ page }, use) => {
+    /* A bare style stands in for the street map, so that tests need no outside service. */
+    await page.route("https://tiles.openfreemap.org/**", (r) => r.fulfill({ json: { version: 8, sources: {}, layers: [{ id: "sea", type: "background", paint: { "background-color": "#223" } }] } }));
     const problems: string[] = [];
     page.on("pageerror", (e) => problems.push(e.message));
     page.on("console", (m) => { if (m.type() === "error") problems.push(m.text()); });
@@ -20,6 +22,7 @@ const openPhone = async (page: Page, locale = "en") => {
   await expect(phone.locator("nav")).toBeVisible();
   return phone;
 };
+const openStreets = (page: Page) => expect(async () => { const button = page.getByRole("button", { name: "OpenStreetMap" }).filter({ visible: true }); await button.click(); await expect(button).toHaveAttribute("aria-pressed", "true", { timeout: 500 }); }).toPass();
 const tab = (phone: ReturnType<Page["getByTestId"]>, name: string) => phone.locator("nav").getByRole("button", { name }).click();
 
 test.describe("pages", () => {
@@ -178,10 +181,16 @@ test.describe("map", () => {
     await page.getByRole("searchbox").fill("STAMMA");
     await page.locator("main li button").filter({ hasText: "STAMMA" }).first().click();
     await expect(google).toHaveAttribute("src", /q=.*STAMMA/);
-    await page.getByRole("button", { name: "All pins" }).filter({ visible: true }).click();
-    await expect(page.locator("[data-provider=open]")).toBeVisible();
+    await openStreets(page);
+    await expect(page.locator("[data-provider=osm]")).toBeVisible();
     await expect(page.getByText(/not a partner/i).first()).toBeVisible();
     await expect(page.getByRole("link", { name: /Google Maps/ })).toHaveAttribute("href", /google\.com\/maps/);
+  });
+  test("outlines appear when the street map cannot be read", async ({ page }) => {
+    await page.route("https://tiles.openfreemap.org/**", (r) => r.fulfill({ json: {} }));
+    await page.goto(at("en", "network"));
+    await openStreets(page);
+    await expect(page.locator("[data-provider=open]")).toBeVisible();
   });
   test("filters by country", async ({ page }) => {
     await page.goto(at("en", "network"));

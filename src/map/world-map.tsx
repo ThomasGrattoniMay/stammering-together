@@ -2,6 +2,7 @@
 import "maplibre-gl/dist/maplibre-gl.css";
 import { useEffect, useEffectEvent, useMemo, useRef, useState } from "react";
 import Supercluster from "supercluster";
+import { useLightTheme } from "@/components/theme-toggle";
 import { Globe2, Minus, Plus } from "lucide-react";
 import type { Organisation } from "@/data/types";
 import { countryByCode, countryByNumeric } from "@/data/countries";
@@ -32,6 +33,9 @@ export function WorldMap({ organisations, selectedId, selectedCountry, onSelect,
   const [failed, setFailed] = useState(false);
   const [attempt, setAttempt] = useState(0);
   const [view, setView] = useState(0);
+  /* The phone is always light. */
+  const light = useLightTheme();
+  const dark = !light && !compact;
 
   const changed = useEffectEvent(() => setView((v) => v + 1));
   const country = useEffectEvent((numeric: string) => { const c = countryByNumeric.get(numeric); if (c && listed.includes(numeric)) onSelectCountry(c.code); });
@@ -48,14 +52,14 @@ export function WorldMap({ organisations, selectedId, selectedCountry, onSelect,
     container.current.appendChild(node);
     let live = true;
     let current: MapEngine | null = null;
-    const options = { container: node, listed, compact, language, onChange: () => { if (live) changed(); }, onCountry: (n: string) => { if (live) country(n); } };
+    const options = { container: node, listed, compact, language, dark, onChange: () => { if (live) changed(); }, onCountry: (n: string) => { if (live) country(n); } };
     const open = () => import("./open-engine").then((m) => m.createOpenEngine(options));
     const google = () => import("./google-engine").then((m) => m.createGoogleEngine(options));
     (googleAvailable() ? google().catch(() => { node.replaceChildren(); return open(); }) : open())
       .then((e) => { if (live) { current = e; setEngine(e); } else e.destroy(); })
       .catch(() => { if (live) setFailed(true); });
     return () => { live = false; setEngine(null); current?.destroy(); node.remove(); };
-  }, [attempt, compact, language]);
+  }, [attempt, compact, language, dark]);
 
   const index = useMemo(() => {
     const sc = new Supercluster<{ id: string }>({ radius: compact ? 40 : 36, extent: 256, maxZoom: 9 });
@@ -105,7 +109,7 @@ export function WorldMap({ organisations, selectedId, selectedCountry, onSelect,
     const key = o?.lat !== undefined ? o.id : c?.code ?? null;
     if (key === lastFocus.current) return;
     lastFocus.current = key;
-    if (o?.lat !== undefined && o.lng !== undefined) engine.focus(o.lng, o.lat, Math.max(engine.zoom(), o.city ? 5 : 4));
+    if (o?.lat !== undefined && o.lng !== undefined) engine.focus(o.lng, o.lat, Math.max(engine.zoom(), o.city ? (engine.provider === "osm" ? 10 : 5) : 4));
     else if (c) engine.focus(c.lng, c.lat, 4);
   }, [engine, selectedId, selectedCountry]);
 
@@ -114,7 +118,7 @@ export function WorldMap({ organisations, selectedId, selectedCountry, onSelect,
   };
 
   return (
-    <div role="region" aria-label={labels.map} className={`light relative isolate overflow-hidden bg-sage ${className ?? ""}`} data-provider={engine?.provider} dir="ltr">
+    <div role="region" aria-label={labels.map} className={`light relative isolate overflow-hidden bg-sage ${className ?? ""}`} data-provider={engine?.provider} data-dark={(dark && engine?.provider === "osm") || undefined} dir="ltr">
       <div ref={container} className="absolute inset-0" />
       {failed && <p role="alert" className="absolute inset-0 grid place-items-center p-8 text-center text-sm">{labels.failed}</p>}
       <div className="absolute end-3 bottom-8 z-10 flex flex-col overflow-hidden rounded-xl border border-line bg-white">
@@ -122,6 +126,7 @@ export function WorldMap({ organisations, selectedId, selectedCountry, onSelect,
           <button key={k} type="button" aria-label={labels[k]} title={labels[k]} onClick={() => control(k)} className="grid size-11 place-items-center border-b border-line last:border-0 hover:bg-sage"><Icon className="size-[18px]" aria-hidden /></button>
         ))}
       </div>
+      {engine?.provider === "osm" && <p className="absolute start-2 bottom-1.5 z-10 rounded bg-white/90 px-1.5 text-[11px] text-ink [&_a]:underline" lang="en">© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>, <a href="https://openmaptiles.org/">OpenMapTiles</a>, <a href="https://openfreemap.org">OpenFreeMap</a></p>}
       {engine?.provider === "open" && <p className="absolute start-2 bottom-1.5 z-10 text-[11px] text-charcoal/80" lang="en">Map: MapLibre, Natural Earth</p>}
     </div>
   );
