@@ -466,5 +466,26 @@
     "table": "Mãos partilham uma refeição numa mesa com a palavra bem-vindo em várias línguas",
     "hands": "Duas pessoas conversam sentadas perto uma da outra, de mãos juntas",
     "friends": "Três amigos riem num muro de pedra, com uma floresta enevoada atrás"
+  },
+  "directory": {
+    "title": "Encontrar apoio, <a>país a país.</a>",
+    "text": "Escolha um país para ver as suas organizações e como contactá-las.",
+    "search": "Pesquisar um país ou uma organização",
+    "all": "Todos os países",
+    "profile": "Ver perfil",
+    "contact": "Contacto",
+    "email": "E-mail",
+    "phone": "Telefone",
+    "helpline": "Linha de apoio",
+    "address": "Morada",
+    "form": "Formulário de contacto",
+    "openForm": "Abrir o formulário",
+    "about": "Sobre a organização",
+    "noContact": "Não há contactos que tenhamos conseguido confirmar com a própria organização.",
+    "checked": "Dados públicos, verificados em janeiro de 2027.",
+    "more": "Mais em: {place}",
+    "none": "Nenhum resultado para essa pesquisa.",
+    "correctLink": "Pedir uma correção",
+    "map": "Ver no mapa"
   }
 }

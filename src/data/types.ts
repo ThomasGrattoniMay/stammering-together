@@ -44,6 +44,12 @@ export interface Organisation {
   modes: Mode[];
   acceptsEnquiries?: boolean;
   website?: string;
+  /** Published by the organisation itself. Never a named person's own address or number. */
+  contact?: { email?: string; phone?: string; helpline?: string; address?: string; form?: string };
+  /** A file in public/. Set it only once the organisation has agreed to its logo being shown. */
+  logo?: string;
+  /** Known only as "a member association in this country", so it has no profile page. */
+  unnamed?: boolean;
   /** Where the public information about a real organisation was checked. */
   source?: { label: string; url: string };
 }

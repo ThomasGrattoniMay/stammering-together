@@ -466,5 +466,26 @@
     "table": "Manos que comparten una comida en una mesa con la palabra bienvenido en varios idiomas",
     "hands": "Dos personas conversan sentadas cerca, con las manos entrelazadas",
     "friends": "Tres amigos ríen sobre un muro de piedra, con un bosque brumoso detrás"
+  },
+  "directory": {
+    "title": "Encuentra apoyo, <a>país por país.</a>",
+    "text": "Elige un país para ver sus organizaciones y cómo contactar con ellas.",
+    "search": "Buscar un país o una organización",
+    "all": "Todos los países",
+    "profile": "Ver ficha",
+    "contact": "Contacto",
+    "email": "Correo electrónico",
+    "phone": "Teléfono",
+    "helpline": "Línea de ayuda",
+    "address": "Dirección",
+    "form": "Formulario de contacto",
+    "openForm": "Abrir el formulario",
+    "about": "Sobre la organización",
+    "noContact": "No hay datos de contacto que hayamos podido confirmar con la propia organización.",
+    "checked": "Datos públicos, comprobados en enero de 2027.",
+    "more": "Más en: {place}",
+    "none": "Ningún resultado para esa búsqueda.",
+    "correctLink": "Pedir una corrección",
+    "map": "Verlas en el mapa"
   }
 }

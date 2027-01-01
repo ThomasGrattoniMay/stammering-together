@@ -79,15 +79,19 @@ export async function solidGlobe(canvas: HTMLCanvasElement, still: boolean, read
   world.rotation.y = -22 * rad;
 
   let frame = 0, last = 0, visible = false, drag: { x: number; y: number } | null = null, speed = 0;
+  /* Without a graphics card every frame is drawn by the processor and holds up the page, so the globe rests there and turns only by hand. */
+  let weak = false, late = 0;
+  const rest = () => { weak = still = true; shown.value = 1; fit(); };
   const paint = (now: number) => {
-    const dt = Math.min(50, now - last) / 1000; last = now;
+    const gap = now - last, dt = Math.min(50, gap) / 1000; last = now;
+    if (!still) { late = gap > 90 ? late + 1 : Math.max(0, late - 0.25); if (late > 8) rest(); }
     if (!still) { time.value += dt; shown.value = Math.min(1, shown.value + dt / 1.1); }
     if (!drag) { world.rotation.y += speed * dt + (still ? 0 : dt * 0.045); speed *= Math.exp(-dt * 2.4); }
     renderer.render(scene, camera);
     frame = visible && (!still || Math.abs(speed) > 0.01) ? requestAnimationFrame(paint) : 0;
   };
   const wake = () => { if (!frame && visible) { last = performance.now(); frame = requestAnimationFrame(paint); } };
-  const fit = () => { const w = canvas.clientWidth; if (!w) return; const ratio = Math.min(1.75, devicePixelRatio || 1); renderer.setPixelRatio(ratio); renderer.setSize(w, w, false); size.value = Math.max(9, w / 48) * ratio; wake(); };
+  const fit = () => { const w = canvas.clientWidth; if (!w) return; const ratio = weak ? 0.75 : Math.min(1.75, devicePixelRatio || 1); renderer.setPixelRatio(ratio); renderer.setSize(w, w, false); size.value = Math.max(9, w / 48) * ratio; wake(); };
   const down = (e: PointerEvent) => { drag = { x: e.clientX, y: e.clientY }; speed = 0; canvas.setPointerCapture(e.pointerId); };
   const move = (e: PointerEvent) => {
     if (!drag) return;
@@ -98,6 +102,7 @@ export async function solidGlobe(canvas: HTMLCanvasElement, still: boolean, read
   };
   const up = () => { drag = null; wake(); };
   const resize = new ResizeObserver(fit), seen = new IntersectionObserver(([e]) => { visible = e!.isIntersecting; wake(); });
+  if (!still && /swiftshader|llvmpipe|software|basic render/i.test(String(renderer.getContext().getParameter(renderer.getContext().getExtension("WEBGL_debug_renderer_info")?.UNMASKED_RENDERER_WEBGL ?? 7937)))) rest();
   resize.observe(canvas); seen.observe(canvas); fit();
   canvas.addEventListener("pointerdown", down); canvas.addEventListener("pointermove", move); canvas.addEventListener("pointerup", up); canvas.addEventListener("pointercancel", up);
   ready();

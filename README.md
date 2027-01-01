@@ -101,3 +101,11 @@ The phone and the dashboard share one store (`src/prototype/store.ts`), which is
 - The globe is drawn with three.js in `src/components/home/solid-globe.ts`. Browsers without 3D get the flat version in `flat-globe.ts`. Visitors who ask for less motion get a still globe they can turn by hand.
 - Photographs are licensed, illustrative and labelled on the page. Credits are in `public/photos/CREDITS.md`.
 - `scripts/stills.mjs` redraws the phone pictures in the events section and `scripts/share-image.mjs` the picture shown when the link is shared. Run them after changing the look.
+
+## Organisations and their profiles
+
+Everything about an organisation is in `src/data/organisations.ts`. The Global network page builds the country list from it, and every named organisation gets its own page at `/network/<id>/`.
+
+- Contact details come only from what an organisation publishes about itself. Leave out named people and home addresses.
+- **Logos:** once an organisation has agreed in writing, put the file in `public/logos/` and add `logo: "/logos/name.svg"` to its entry. Until then the page shows its initials.
+- Check the details again at least twice a year.

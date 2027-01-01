@@ -3,7 +3,7 @@ import { useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import { useTranslations } from "next-intl";
 import { addMonths, eachDayOfInterval, endOfMonth, endOfWeek, isSameDay, isSameMonth, startOfMonth, startOfWeek } from "date-fns";
-import { CalendarPlus, Check, ChevronLeft, ChevronRight, ExternalLink, List, Map as MapIcon, Share2, X } from "lucide-react";
+import { CalendarPlus, Check, ChevronLeft, ChevronRight, ExternalLink, List, Mail, Map as MapIcon, Phone, Share2, X } from "lucide-react";
 import { organisations } from "@/data/organisations";
 import { regions } from "@/data/countries";
 import type { CollectionId, CommunityEvent, EventCategory, RegionId, ResourceTopic, SupportType } from "@/data/types";
@@ -176,6 +176,10 @@ export function OrganisationScreen({ id }: { id: string }) {
           <button type="button" aria-pressed={followed} onClick={() => toggle("followed", id)} className={cx("min-h-11 flex-1 rounded-xl text-[14px] font-semibold", followed ? "border border-ink/25 bg-white" : "bg-ink text-white hover:bg-teal")}>{t(followed ? "common.following" : "common.follow")}</button>
           {o.website && <a href={o.website} target="_blank" rel="noreferrer" className="flex min-h-11 flex-1 items-center justify-center gap-1.5 rounded-xl border border-ink/25 bg-white text-[14px] font-semibold">{t("org.website")}<ExternalLink className="size-3.5" aria-hidden /></a>}
         </div>
+        {(o.contact?.email || o.contact?.phone) && <div className="mt-3 text-[13.5px]">
+          {o.contact.email && <a className="flex min-h-10 items-center gap-2.5 border-b border-line/70" href={`mailto:${o.contact.email}`}><Mail className="size-4 shrink-0 text-muted" aria-hidden /><bdi className="break-all">{o.contact.email}</bdi></a>}
+          {o.contact.phone && <a className="flex min-h-10 items-center gap-2.5 border-b border-line/70" href={`tel:${o.contact.phone.replace(/\s/g, "")}`}><Phone className="size-4 shrink-0 text-muted" aria-hidden /><bdi dir="ltr">{o.contact.phone}</bdi></a>}
+        </div>}
       </div>
       <Note>{t(o.status === "illustrative" ? "org.sampleNote" : "org.listedNote")}{o.source && <> {t("org.source")}: <a className="underline" href={o.source.url} target="_blank" rel="noreferrer"><bdi>{o.source.label}</bdi></a></>}</Note>
       {o.mission && <Section title={t("org.about")}><p dir="auto" lang="en" className="px-5 font-serif text-[17px] leading-relaxed">{o.mission}</p></Section>}

@@ -75,6 +75,13 @@ describe("honesty of the data", () => {
   it("gives a public source for every real organisation", () => {
     for (const o of organisations.filter((x) => x.status === "listed")) expect(o.source?.url, o.name).toMatch(/^https:/);
   });
+  it("shows a logo only with a file, and contact details only for real organisations", () => {
+    for (const o of organisations) {
+      if (o.logo) expect(o.logo, o.name).toMatch(/^\/logos\//);
+      if (o.status === "illustrative") expect(o.contact, o.name).toBeUndefined();
+      for (const p of [o.contact?.phone, o.contact?.helpline]) if (p) expect(p, o.name).toMatch(/^[+0][\d ]+$/);
+    }
+  });
   it("attributes events to fictional organisations only", () => {
     const fictional = new Set(organisations.filter((o) => o.status === "illustrative").map((o) => o.id));
     for (const e of events) expect(fictional.has(e.organisationId), e.title).toBe(true);

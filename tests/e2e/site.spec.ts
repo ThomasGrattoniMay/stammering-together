@@ -14,7 +14,7 @@ const test = base.extend<{ quiet: void }>({
   }, { auto: true }],
 });
 
-const paths = ["", "vision", "app", "network", "events", "for-charities", "founder", "faq", "get-involved", "contact", "about-this-demo"];
+const paths = ["", "vision", "app", "network", "network/stamma", "events", "for-charities", "founder", "faq", "get-involved", "contact", "about-this-demo"];
 const at = (locale: string, path = "") => `/${locale}/${path ? `${path}/` : ""}`;
 const openPhone = async (page: Page, locale = "en") => {
   await page.goto(at(locale, "app"));
@@ -177,13 +177,15 @@ test.describe("map", () => {
   test("search, selection and keyboard", async ({ page }) => {
     await page.goto(at("en", "network"));
     const google = page.locator("iframe[data-provider=google-embed]");
+    await page.getByRole("heading", { name: "See them on the map" }).scrollIntoViewIfNeeded();
     await expect(google).toBeVisible();
-    await page.getByRole("searchbox").fill("STAMMA");
+    await page.getByRole("searchbox", { name: "Search by name, city or country" }).fill("STAMMA");
     await page.locator("main li button").filter({ hasText: "STAMMA" }).first().click();
     await expect(google).toHaveAttribute("src", /q=.*STAMMA/);
     await openStreets(page);
     await expect(page.locator("[data-provider=osm]")).toBeVisible();
     await expect(page.getByText(/not a partner/i).first()).toBeVisible();
+    await expect(page.getByRole("link", { name: "View profile", exact: true })).toHaveAttribute("href", /network\/stamma/);
     await expect(page.getByRole("link", { name: /Google Maps/ })).toHaveAttribute("href", /google\.com\/maps/);
   });
   test("outlines appear when the street map cannot be read", async ({ page }) => {
@@ -196,10 +198,33 @@ test.describe("map", () => {
     await page.goto(at("en", "network"));
     /* Repeated, because a choice made before the page is interactive is not kept. */
     await expect(async () => {
-      await page.getByLabel("Country", { exact: true }).selectOption("BR");
+      await page.getByLabel("Country", { exact: true }).filter({ visible: true }).and(page.locator("select")).selectOption("BR");
       await expect(page.locator("main li button").filter({ hasText: "STAMMA" })).toHaveCount(0, { timeout: 500 });
     }).toPass();
     await expect(page.locator("main li button").filter({ hasText: "Casa das Conversas" })).toBeVisible();
+  });
+});
+
+test.describe("country directory", () => {
+  test("a country lists its organisations, and a profile leads back to it", async ({ page }) => {
+    await page.goto(at("en", "network"));
+    await expect(async () => {
+      await page.getByRole("button", { name: /^Ireland/ }).click();
+      await expect(page).toHaveURL(/#IE$/, { timeout: 500 });
+    }).toPass();
+    await expect(page.getByRole("heading", { level: 4 })).toHaveText(["Irish Stammering Association"]);
+    await expect(page.getByRole("link", { name: "info@stammeringireland.ie" })).toHaveAttribute("href", "mailto:info@stammeringireland.ie");
+    await page.getByRole("link", { name: /View profile/ }).click();
+    await expect(page.locator("h1")).toHaveText("Irish Stammering Association");
+    await page.getByRole("link", { name: "All organisations" }).click();
+    await expect(page.getByRole("heading", { level: 4 })).toHaveText(["Irish Stammering Association"]);
+  });
+  test("search finds a country and leaves out fictional samples", async ({ page }) => {
+    await page.goto(at("en", "network"));
+    const search = page.getByRole("searchbox", { name: "Search for a country or organisation" });
+    await expect(async () => { await search.fill("kenya"); await expect(page.getByText("Nothing matches that search.")).toBeVisible({ timeout: 500 }); }).toPass();
+    await search.fill("united kingdom");
+    await expect(page.getByRole("heading", { level: 4 })).toHaveCount(3);
   });
 });
 

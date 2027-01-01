@@ -548,5 +548,26 @@
     "table": "Hands sharing a meal at a table with the word welcome written in several languages",
     "hands": "Two people sitting close in conversation, hands folded",
     "friends": "Three friends on a stone wall, laughing, with a misty forest behind them"
+  },
+  "directory": {
+    "title": "Find support, <a>country by country.</a>",
+    "text": "Choose a country to see its organisations and how to reach them.",
+    "search": "Search for a country or organisation",
+    "all": "All countries",
+    "profile": "View profile",
+    "contact": "Contact",
+    "email": "Email",
+    "phone": "Phone",
+    "helpline": "Helpline",
+    "address": "Address",
+    "form": "Contact form",
+    "openForm": "Open the form",
+    "about": "About the organisation",
+    "noContact": "No contact details that we could confirm with the organisation itself.",
+    "checked": "Public details, checked in January 2027.",
+    "more": "More in {place}",
+    "none": "Nothing matches that search.",
+    "correctLink": "Ask for a correction",
+    "map": "See them on the map"
   }
 }

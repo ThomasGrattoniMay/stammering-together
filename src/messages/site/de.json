@@ -466,5 +466,26 @@
     "table": "Hände teilen eine Mahlzeit an einem Tisch, auf dem in mehreren Sprachen Willkommen steht",
     "hands": "Zwei Menschen sitzen nah beieinander im Gespräch, die Hände gefaltet",
     "friends": "Drei Freunde lachen auf einer Steinmauer, dahinter ein Wald im Nebel"
+  },
+  "directory": {
+    "title": "Unterstützung finden, <a>Land für Land.</a>",
+    "text": "Wählen Sie ein Land, um seine Organisationen und ihre Kontaktdaten zu sehen.",
+    "search": "Land oder Organisation suchen",
+    "all": "Alle Länder",
+    "profile": "Profil ansehen",
+    "contact": "Kontakt",
+    "email": "E-Mail",
+    "phone": "Telefon",
+    "helpline": "Beratungstelefon",
+    "address": "Adresse",
+    "form": "Kontaktformular",
+    "openForm": "Formular öffnen",
+    "about": "Über die Organisation",
+    "noContact": "Keine Kontaktdaten, die wir bei der Organisation selbst bestätigen konnten.",
+    "checked": "Öffentliche Angaben, geprüft im Januar 2027.",
+    "more": "Mehr: {place}",
+    "none": "Keine Treffer für diese Suche.",
+    "correctLink": "Um eine Korrektur bitten",
+    "map": "Auf der Karte ansehen"
   }
 }

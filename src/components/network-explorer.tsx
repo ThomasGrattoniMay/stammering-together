@@ -2,14 +2,15 @@
 import { useMemo, useState } from "react";
 import dynamic from "next/dynamic";
 import { useLocale, useTranslations } from "next-intl";
-import { ArrowLeft, ExternalLink, MapPin, Search } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink, MapPin, Search } from "lucide-react";
 import { organisations, organisationById, organisationCountries, organisationLanguages } from "@/data/organisations";
 import { regions } from "@/data/countries";
 import type { AgeGroup, Mode, OrganisationType, PartnerStatus, RegionId, SupportType } from "@/data/types";
 import { localeInfo, type Locale } from "@/i18n/locales";
 import { filterOrganisations, type OrganisationFilter } from "@/lib/filters";
 import { useNames, useNearViewport } from "@/lib/hooks";
-import { Monogram } from "@/prototype/ui";
+import { Link } from "@/i18n/routing";
+import { OrganisationMark } from "./organisation-mark";
 import { Select } from "./select";
 import { GoogleEmbed } from "@/map/google-embed";
 import { siteConfig } from "@/config/site";
@@ -23,6 +24,7 @@ const supportTypes: SupportType[] = ["peer", "family", "education", "employment"
 export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
   const t = useTranslations("map");
   const a = useTranslations("app");
+  const d = useTranslations("directory");
   const locale = useLocale() as Locale;
   const names = useNames(localeInfo[locale].tag);
   const [filter, setFilter] = useState<OrganisationFilter>({});
@@ -76,7 +78,7 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
             {current ? (
               <article className="p-5">
                 <button type="button" onClick={() => setSelected(null)} className="-ms-1 inline-flex min-h-10 items-center gap-1.5 text-[14px] font-medium text-teal"><ArrowLeft className="size-4 rtl:-scale-x-100" aria-hidden />{t("back")}</button>
-                <div className="mt-3 flex items-start gap-3"><Monogram name={current.name} size={48} /><div><h3 className="text-[1.15rem] leading-tight font-semibold tracking-tight"><bdi>{current.name}</bdi></h3><p className="mt-1 flex items-center gap-2 text-[14px] text-muted"><span aria-hidden className={swatch[current.status]} />{a(`status.${current.status}`)}</p></div></div>
+                <div className="mt-3 flex items-start gap-3"><OrganisationMark organisation={current} size={48} /><div><h3 className="text-[1.15rem] leading-tight font-semibold tracking-tight"><bdi>{current.name}</bdi></h3><p className="mt-1 flex items-center gap-2 text-[14px] text-muted"><span aria-hidden className={swatch[current.status]} />{a(`status.${current.status}`)}</p></div></div>
                 <p lang="en" dir="auto" className="mt-4 text-[15.5px] leading-relaxed">{current.summary}</p>
                 <dl className="mt-4 divide-y divide-line border-y border-line text-[14.5px] [&>div]:grid [&>div]:grid-cols-[7rem_1fr] [&>div]:gap-3 [&>div]:py-2.5 [&_dt]:text-muted">
                   <div><dt>{t("where")}</dt><dd>{[current.city, current.country ? names.country(current.country) : a("org.international")].filter(Boolean).join(", ")}</dd></div>
@@ -85,6 +87,7 @@ export function NetworkExplorer({ detailed = false }: { detailed?: boolean }) {
                 </dl>
                 <p className="mt-4 text-[13.5px] leading-relaxed text-muted">{a(current.status === "illustrative" ? "org.sampleNote" : "org.listedNote")}</p>
                 <div className="mt-4 flex flex-col items-start gap-1 text-[15px]">
+                  {current.status !== "illustrative" && !current.unnamed && <Link className="link inline-flex min-h-10 items-center gap-1.5 font-semibold" href={`/network/${current.id}`}>{d("profile")}<ArrowRight className="size-3.5 rtl:-scale-x-100" aria-hidden /></Link>}
                   {current.website && <a className="link inline-flex min-h-10 items-center gap-1.5" href={current.website} target="_blank" rel="noreferrer">{a("org.website")}<ExternalLink className="size-3.5" aria-hidden /></a>}
                   {current.source && <a className="link inline-flex min-h-10 items-center gap-1.5" href={current.source.url} target="_blank" rel="noreferrer">{a("org.source")}<ExternalLink className="size-3.5" aria-hidden /></a>}
                   {current.status !== "illustrative" && current.city && <a className="link inline-flex min-h-10 items-center gap-1.5" href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${current.name}, ${current.city}`)}`} target="_blank" rel="noreferrer">{t("google")}<MapPin className="size-3.5" aria-hidden /></a>}
