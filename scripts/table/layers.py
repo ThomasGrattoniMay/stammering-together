@@ -19,6 +19,11 @@ def save(a, name, q):
     a = a + (np.random.default_rng(1).random(a.shape[:2])[..., None] - .5) * np.array([1, 1, 1, 0][:a.shape[2]]) * .014   # fine grain, and no banding
     Image.fromarray((np.clip(a, 0, 1) * 255 + .5).astype(np.uint8)).save(OUT + name + ".webp", quality=q, method=6, alpha_quality=90, exact=False)
 
+def near_mask(mask, px):                          # metres to the nearest chair, near enough
+    small = Image.fromarray((mask > .5).astype(np.uint8) * 255).resize((mask.shape[1] // 8, mask.shape[0] // 8)); d, a = np.zeros((small.height, small.width), np.float32), np.asarray(small) > 127
+    while not a.all() and d.max() < 1.2 * px / 8: small = small.filter(ImageFilter.MaxFilter(3)); b = np.asarray(small) > 127; d[~a] += 1; a = b
+    return np.asarray(Image.fromarray(d).resize(mask.shape[::-1], Image.BICUBIC)) * 8 / px
+
 def layers(full, bare, mask, seats, radius, prefix, metres, tail):
     """full and bare: the same view with and without the things. mask: where the things themselves are."""
     h, w, _ = full.shape; px = w / metres
@@ -26,7 +31,7 @@ def layers(full, bare, mask, seats, radius, prefix, metres, tail):
     shade = np.clip((1 - ratio - .018) / .982, 0, 1)
     shade = np.asarray(Image.fromarray((shade * 255).astype(np.uint8)).filter(ImageFilter.GaussianBlur(px * .0025))) / 255
     yy, xx = np.mgrid[0:h, 0:w]; x, y = (xx - w / 2) / px, (yy - h / 2) / px
-    if prefix == "seat": shade = shade * np.clip((metres / 2 - .02 - np.maximum(np.abs(x), np.abs(y))) / .5, 0, 1) ** .8   # long shadows fade before the edge
+    if prefix == "seat": shade = shade * np.clip((metres / 2 - .02 - np.maximum(np.abs(x), np.abs(y))) / .5, 0, 1) ** .8 * .5 * np.exp(-np.maximum(near_mask(mask, px) - .05, 0) / .16)   # a chair keeps only the soft shade close to it
     alpha = mask + (1 - mask) * shade
     rgb = np.where(alpha[..., None] > 1e-3, full[..., :3] * mask[..., None] / np.maximum(alpha, 1e-3)[..., None], 0)
     # Every pixel belongs to the nearest seat, with shadows pulled back towards the light that cast them.
@@ -47,6 +52,7 @@ bare = resize(floor[cy - c:cy + c, cx - c:cx + c], W, H)
 info = dict(seat=layers(chairs, bare, read("chairmask")[..., 3], SEATS, 1.28, "seat", 4.1, .2))
 table, objects = read("table"), read("objects")
 info["thing"] = layers(objects, table, read("objectmask")[..., 3], SEATS, .87, "thing", 2.3, .02)
-save(floor[..., :3], "floor", 92); save(table, "table", 92); os.path.exists(SRC + "detail.png") and save(read("detail")[..., :3], "detail", 88)
+light = read("light")   # the floor the website shows has no cast shadow from the table; table-scene.ts draws a faint shade at its edge
+save(light[..., :3], "floor", 92); save(table, "table", 92); os.path.exists(SRC + "detail.png") and save(read("detail")[..., :3], "detail", 88)
 json.dump(info, open("../../src/components/home/table-layers.json", "w"), separators=(",", ":"))
-edge = np.concatenate([floor[:40, :, :3].reshape(-1, 3), floor[-40:, :, :3].reshape(-1, 3)]).mean(0); print("edge #" + "".join("%02x" % int(v * 255) for v in edge), info)
+edge = np.concatenate([light[:40, :, :3].reshape(-1, 3), light[-40:, :, :3].reshape(-1, 3)]).mean(0); print("edge #" + "".join("%02x" % int(v * 255) for v in edge), info)

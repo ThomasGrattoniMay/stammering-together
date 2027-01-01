@@ -1,6 +1,6 @@
 """Builds and photographs the StamConnect table with Blender's Cycles renderer.
    python3 scene.py <pass> <pixels across the full frame> <samples>
-   Passes: preview, floor, chairs, chairmask, table, detail, objects, objectmask. build.sh runs them all."""
+   Passes: preview, floor, light (the floor with nothing on it), chairs, chairmask, table, detail, objects, objectmask. build.sh runs them all."""
 import bpy, bmesh, json, math, random, sys
 from mathutils import Vector, Matrix
 PASS, WIDTH, SPP = sys.argv[1], int(sys.argv[2]), int(sys.argv[3])
@@ -267,21 +267,21 @@ W = bpy.data.worlds.new("w"); S.world = W; W.use_nodes = True; W.node_tree.nodes
 cam = bpy.data.cameras.new("c"); co = bpy.data.objects.new("c", cam); S.collection.objects.link(co); co.location = (0, 0, 9); S.camera = co
 FRAME = 8.0; cam.angle = 2 * math.atan(FRAME / 2 / 9); cam.sensor_fit = "HORIZONTAL"
 H = 5.0                                                  # the frame is 8 m by 5 m of floor
-crop = dict(floor=(8, 5), preview=(8, 5), chairs=(4.1, 4.1), chairmask=(4.1, 4.1), detail=(1.34, .84)).get(PASS, (2.3, 2.3))
+crop = dict(floor=(8, 5), light=(8, 5), preview=(8, 5), chairs=(4.1, 4.1), chairmask=(4.1, 4.1), detail=(1.34, .84)).get(PASS, (2.3, 2.3))
 S.render.resolution_x = WIDTH; S.render.resolution_y = int(WIDTH * H / FRAME); S.render.resolution_percentage = 100
 if crop != (8, 5):
     S.render.use_border = S.render.use_crop_to_border = True
     S.render.border_min_x, S.render.border_max_x = .5 - crop[0] / FRAME / 2, .5 + crop[0] / FRAME / 2
     S.render.border_min_y, S.render.border_max_y = .5 - crop[1] / H / 2, .5 + crop[1] / H / 2
 
-hide = dict(floor=("chairs", "objects"), table=("objects",), detail=("objects",)).get(PASS, ())
+hide = dict(floor=("chairs", "objects"), light=("table", "chairs", "objects"), table=("objects",), detail=("objects",)).get(PASS, ())
 unseen = dict(floor=("table",), chairs=("table", "objects"), chairmask=("floor", "table", "objects"), table=("floor", "chairs"), detail=("floor", "chairs"), objects=("floor", "chairs"), objectmask=("floor", "table", "chairs")).get(PASS, ())
 for k, g in groups.items():
     g.hide_render = k in hide
     for o in g.objects: o.visible_camera = k not in unseen and not o.name.startswith("blind")
 S.render.engine = "CYCLES"; C = S.cycles; C.samples = SPP; C.use_adaptive_sampling = True; C.adaptive_threshold = .012; C.max_bounces = 6; C.diffuse_bounces = 4
 C.use_denoising = "mask" not in PASS; C.denoiser = "OPENIMAGEDENOISE"; C.sample_clamp_indirect = 4
-S.render.film_transparent = PASS not in ("floor", "preview", "chairs")
+S.render.film_transparent = PASS not in ("floor", "light", "preview", "chairs")
 S.view_settings.view_transform = "AgX"; S.view_settings.look = "AgX - Medium High Contrast"; S.view_settings.exposure = .38
 S.render.image_settings.file_format = "PNG"; S.render.image_settings.color_mode = "RGBA"; S.render.image_settings.color_depth = "16"; S.render.filepath = OUT + PASS + ".png"
 bpy.ops.render.render(write_still=True)

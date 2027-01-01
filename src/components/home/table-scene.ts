@@ -94,6 +94,9 @@ export function createTableScene(canvas: HTMLCanvasElement, place: (k: SeatKey, 
       g.save(); g.translate(c.x + (sx + dx) * c.k, c.y + (sy + dy) * c.k); g.rotate((kind === "seat" ? 0.045 : -0.03) * n * (angle[k] > 0 && angle[k] < 180 ? -1 : 1)); g.scale(1 + 0.012 * n, 1 + 0.012 * n); g.translate(-c.x - sx * c.k, -c.y - sy * c.k);
       put(`${kind}-${k}`, x, y, w, h); g.restore();
     };
+    const under = g.createRadialGradient(c.x + 0.02 * c.k, c.y + 0.03 * c.k, 0.96 * c.k, c.x + 0.02 * c.k, c.y + 0.03 * c.k, 1.2 * c.k); // the table rests on the floor: a faint shade at its edge, no cast shadow
+    under.addColorStop(0, "rgb(70 62 50 / 0.2)"); under.addColorStop(0.45, "rgb(70 62 50 / 0.06)"); under.addColorStop(1, "rgb(70 62 50 / 0)");
+    g.fillStyle = under; g.beginPath(); g.arc(c.x, c.y, 1.25 * c.k, 0, 7); g.fill();
     for (const k of seatKeys) piece("seat", k);
     put("table", -1.15, -1.15, 2.3, 2.3);
     const close = clamp(1.6 - p / reveal / 0.45); // near the table, a closer photograph of the same place
