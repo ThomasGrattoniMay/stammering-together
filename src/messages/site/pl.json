@@ -1,0 +1,491 @@
+{
+  "common": {
+    "skip": "Przejdź do treści",
+    "englishOnly": "Ta część jest na razie dostępna tylko po angielsku.",
+    "seeInApp": "Zobacz w aplikacji"
+  },
+  "nav": {
+    "main": "Główne",
+    "vision": "Nasza wizja",
+    "app": "Poznaj aplikację",
+    "network": "Sieć na świecie",
+    "charities": "Dla organizacji",
+    "about": "O nas",
+    "events": "Wydarzenia i biblioteka",
+    "faq": "Pytania",
+    "contact": "Kontakt",
+    "involved": "Dołącz",
+    "demo": "O tej demonstracji",
+    "cta": "Zostań partnerem założycielem",
+    "open": "Otwórz menu",
+    "close": "Zamknij menu",
+    "language": "Język",
+    "theme": "Jasny lub ciemny"
+  },
+  "footer": {
+    "nav": "Stopka",
+    "line": "Jedna platforma. Wiele organizacji. Jedna światowa społeczność.",
+    "notice": "Ta strona przedstawia proponowaną platformę. Nie jest zarejestrowaną organizacją, żadna organizacja jeszcze nie dołączyła, a aplikacja nie działa. Osoby, wiadomości, wydarzenia i liczby w demonstracjach są zmyślone. Prawdziwe organizacje są wymienione wyłącznie na podstawie informacji publicznych."
+  },
+  "phone": {
+    "label": "Interaktywna demonstracja aplikacji",
+    "demo": "Demonstracja, dane przykładowe",
+    "reset": "Od nowa",
+    "expand": "Otwórz na pełnym ekranie",
+    "close": "Zamknij aplikację"
+  },
+  "hero": {
+    "label": "Inicjatywa dla światowej społeczności osób jąkających się",
+    "title": "Łączymy świat <a>jąkania.</a>",
+    "text": "Wyobraź sobie jedno miejsce, w którym osoby jąkające się znajdują wsparcie, poznają innych i odkrywają pracę organizacji z całego świata. Budujemy platformę, która ma to umożliwić.",
+    "cta": "Zostań partnerem założycielem",
+    "cta2": "Poznaj aplikację",
+    "note": "Niezależna inicjatywa, która szuka organizacji założycielskich.",
+    "languages": "Wybierz język aplikacji",
+    "languagesHint": "Dotknij powitania. Aplikacja zmieni język."
+  },
+  "mission": {
+    "statement": "Miejsce, w którym mieszkasz, język, którym mówisz, i twoja sytuacja nie powinny decydować o tym, czy znajdziesz wsparcie albo innych ludzi.",
+    "one": "Na całym świecie organizacje i grupy samopomocowe już wykonują tę pracę z wielką troską. Z zewnątrz trudno ją jednak znaleźć.",
+    "two": "Chcemy połączyć tę pracę na jednej wielojęzycznej platformie, aby więcej osób odkryło to, co już istnieje."
+  },
+  "challenge": {
+    "title": "Wsparcie istnieje. Powinno być łatwiej je znaleźć.",
+    "text": "Tu grupa, tam ulotka, kiedyś film wysłany na czacie. Przydatne informacje są rozproszone po wielu stronach, językach i krajach, a większość ludzi widzi tylko małą ich część.",
+    "evidence": "Jąkanie jest częste. <link>Brytyjska służba zdrowia NHS szacuje</link>, że dotyczy około 1 na 50 dorosłych, a około 1 na 12 małych dzieci przechodzi okres jąkania.",
+    "toggle": "Porównaj",
+    "today": "Dziś",
+    "together": "Razem",
+    "todayNote": "Przykład miejsc, w których jedna osoba może musieć szukać.",
+    "togetherNote": "Te same siedem rzeczy, a każda nadal należy do organizacji, która ją stworzyła.",
+    "slips": {
+      "group": {
+        "what": "Grupa wieczorna, drugi wtorek",
+        "where": "Na stronie organizacji"
+      },
+      "leaflet": {
+        "what": "Ulotka dla nauczycieli",
+        "where": "W poczekalni poradni"
+      },
+      "post": {
+        "what": "Warsztat o rozmowach o pracę",
+        "where": "W poście w mediach społecznościowych"
+      },
+      "newsletter": {
+        "what": "Weekend rodzinny, ostatnie miejsca",
+        "where": "W biuletynie dla członków"
+      },
+      "chat": {
+        "what": "„Czy ktoś zna grupę po arabsku?”",
+        "where": "Na prywatnym czacie grupowym"
+      },
+      "pdf": {
+        "what": "Poradnik dla rodziców, po francusku",
+        "where": "W pliku PDF, strona 14"
+      },
+      "talk": {
+        "what": "Wystąpienie jąkających się studentów",
+        "where": "Na kanale wideo"
+      }
+    }
+  },
+  "model": {
+    "title": "Każdy zachowuje swoje miejsce. My budujemy <a>stół.</a>",
+    "text": "Łącząc istniejące organizacje, możemy sprawić, że ich wspólna praca będzie łatwiejsza do znalezienia, bardziej dostępna i lepiej połączona.",
+    "centre": "Jedno wspólne miejsce, w którym można was znaleźć",
+    "alt": "Okrągły stół widziany z góry. Wokół niego siedzą organizacje, wydarzenia, materiały, usługi, osoby jąkające się, rodziny i osoby z podobnym doświadczeniem. Wspólna platforma to stół pośrodku.",
+    "seats": {
+      "organisations": {
+        "name": "Fundacje i organizacje",
+        "short": "Organizacje",
+        "text": "Wnoszą wiedzę, zaufanie i lata pracy. Zachowują nazwę, niezależność, stronę i społeczność."
+      },
+      "events": {
+        "name": "Wydarzenia",
+        "short": "Wydarzenia",
+        "text": "Organizator dodaje je raz, a widzą je osoby mówiące w danym języku, we własnej strefie czasowej."
+      },
+      "resources": {
+        "name": "Artykuły i poradniki",
+        "short": "Poradniki",
+        "text": "Pozostają na stronie wydawcy. Platforma pomaga je znaleźć i kieruje tam czytelników."
+      },
+      "services": {
+        "name": "Usługi wsparcia",
+        "short": "Wsparcie",
+        "text": "Każda organizacja decyduje, co oferuje i czy przyjmuje zapytania. Nic nie jest udostępniane bez zgody."
+      },
+      "people": {
+        "name": "Osoby jąkające się",
+        "short": "Ludzie",
+        "text": "Szukają tego, czego chcą, w wybranym języku, bez potrzeby zakładania konta."
+      },
+      "families": {
+        "name": "Rodziny",
+        "short": "Rodziny",
+        "text": "Znajdują jasne informacje i innych rodziców z tymi samymi pytaniami."
+      },
+      "peers": {
+        "name": "Kontakty koleżeńskie",
+        "short": "Kontakty",
+        "text": "Osoby, które chcą podzielić się doświadczeniem, i osoby, które chcą go wysłuchać, połączone tylko za zgodą obu stron."
+      }
+    }
+  },
+  "map": {
+    "title": "Dobra praca dzieje się na <a>każdym kontynencie.</a>",
+    "text": "Chcemy łączyć organizacje ponad krajami, językami i społecznościami. Ta mapa zaczyna od tego, co już jest publiczne, i pokazuje, jak mogłaby wyglądać pełniejsza sieć.",
+    "search": "Szukaj po nazwie, mieście lub kraju",
+    "count": "{count, plural, =0 {Brak organizacji} one {# organizacja} few {# organizacje} many {# organizacji} other {# organizacji}}",
+    "results": "Organizacje",
+    "view": "Widok",
+    "back": "Wszystkie organizacje",
+    "where": "Gdzie",
+    "country": "Kraj",
+    "status": "Rodzaj wpisu",
+    "type": "Rodzaj organizacji",
+    "meeting": "Jak się spotykają",
+    "google": "Otwórz w Mapach Google",
+    "legend": {
+      "confirmed": "Zgodziła się na piśmie na udział. Na razie nie ma żadnej.",
+      "listed": "Prawdziwa organizacja, pokazana na podstawie informacji publicznych. Nie jest partnerem i nie oznacza to poparcia.",
+      "illustrative": "Zmyślona, aby pokazać, jak może wyglądać pełny profil."
+    },
+    "more": "Otwórz pełny spis",
+    "pick": "Wybierz organizację, aby zobaczyć ją w Mapach Google"
+  },
+  "tour": {
+    "title": "Wybierz się na spacer po aplikacji",
+    "text": "Wszystko w telefonie działa. Poznaj je samodzielnie albo pozwól, by wycieczka pokazała sześć miejsc na początek.",
+    "play": "Uruchom wycieczkę",
+    "pause": "Pauza",
+    "steps": {
+      "discover": {
+        "name": "Odkrywaj organizacje",
+        "text": "Szukaj według kraju, języka lub rodzaju wsparcia, na liście lub na mapie."
+      },
+      "events": {
+        "name": "Przeglądaj wydarzenia",
+        "text": "Zobacz czas organizatora i swój, koszt i dostępność."
+      },
+      "library": {
+        "name": "Znajdź informacje",
+        "text": "Zbiory dla rodziców, studentów i osób pracujących, z odnośnikami do źródła."
+      },
+      "community": {
+        "name": "Dołącz do społeczności",
+        "text": "Rozmowy bez liczby obserwujących i rankingów popularności."
+      },
+      "support": {
+        "name": "Poproś o wsparcie",
+        "text": "Siedem krótkich pytań, jasny powód każdej propozycji i zgoda, zanim cokolwiek zostanie udostępnione."
+      },
+      "languages": {
+        "name": "Rozmawiaj ponad językami",
+        "text": "Czytaj wpis w języku, w którym powstał, albo poproś o tłumaczenie."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Jeden kalendarz, tworzony przez <a>wiele rąk.</a>",
+    "text": "Koniec ze sprawdzaniem kilkunastu stron i biuletynów. Każda organizacja dodaje swoje wydarzenia, a znaleźć je może każdy.",
+    "fictional": "Przykładowe wydarzenia zmyślonych organizacji.",
+    "all": "Wszystkie wydarzenia i kalendarz",
+    "libraryTitle": "Biblioteka, która prowadzi do źródła",
+    "libraryText": "Te odnośniki są prawdziwe. Każdy prowadzi do organizacji, która napisała tekst, bo jej pracę należy czytać jej własnymi słowami."
+  },
+  "communityHome": {
+    "title": "Być rozumianym bez tłumaczenia się",
+    "text": "Ludzie opowiadają, jak wygląda zwykły dzień, zadają sobie pytania i życzliwie się różnią. Jedni korzystają z terapii, inni nie. Jest miejsce dla wszystkich.",
+    "fictional": "Zmyślona rozmowa, napisana na potrzeby tej demonstracji.",
+    "peerTitle": "Zawsze wiadomo, z kim rozmawiasz",
+    "peerText": "Osoby wspierające dzielą się własnym doświadczeniem. Nie są terapeutami, a aplikacja nigdy nie pozwala tego pomylić.",
+    "roles": {
+      "member": "Każdy, kto bierze udział",
+      "peer": "Dzieli się własnym doświadczeniem",
+      "mentor": "Ma ukończone szkolenie w organizacji",
+      "charity": "Wypowiada się w imieniu organizacji",
+      "professional": "Ma odpowiednie kwalifikacje"
+    }
+  },
+  "supportHome": {
+    "title": "Od znalezienia do otrzymania pomocy",
+    "text": "Kilka spokojnych pytań prowadzi do pasujących organizacji, z podanym powodem każdej propozycji. Można wybrać jedną albo żadnej.",
+    "cta": "Wypróbuj drogę do wsparcia",
+    "choose": "Ty decydujesz, co udostępnić",
+    "receipt": "Co zobaczyłaby organizacja",
+    "nothing": "Zupełnie nic",
+    "withdraw": "W działającej usłudze można by to wycofać w każdej chwili.",
+    "share": {
+      "need": {
+        "label": "Co by pomogło",
+        "value": "Dołączenie do grupy"
+      },
+      "language": {
+        "label": "Język",
+        "value": "Portugalski"
+      },
+      "region": {
+        "label": "Ogólny region",
+        "value": "Ameryka Południowa"
+      },
+      "age": {
+        "label": "Grupa wiekowa",
+        "value": "Osoba dorosła"
+      },
+      "contact": {
+        "label": "Jak odpowiedzieć",
+        "value": "SMS-em"
+      },
+      "name": {
+        "label": "Imię",
+        "value": "Przykładowe imię"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Nie tłumaczona później. Wielojęzyczna od początku.",
+    "text": "Wybierz język i przeczytaj tę samą obietnicę. Strona i aplikacja działają w piętnastu językach, a można dodać kolejne.",
+    "choose": "Pokaż po",
+    "note": "Te tłumaczenia są wersjami roboczymi i wymagają sprawdzenia przez osoby mówiące danym językiem. Informacje kliniczne, o zgodzie i o ochronie zawsze sprawdzałby człowiek przed publikacją."
+  },
+  "benefits": {
+    "title": "Wasza praca. Większy zasięg. Silniejsza <a>światowa społeczność.</a>",
+    "text": "Organizacje zajmujące się jąkaniem na całym świecie już dają bezcenne wsparcie, materiały i możliwości. Chcemy zebrać tę pracę na jednej dostępnej platformie i pomóc większej liczbie osób odkryć wsparcie, które już istnieje.",
+    "gainTitle": "Co może dać udział",
+    "gain": {
+      "visible": {
+        "name": "Łatwiej was znaleźć",
+        "text": "Ktoś, kto szuka w waszym języku lub w pobliżu, może was znaleźć, nie znając wcześniej nazwy."
+      },
+      "events": {
+        "name": "Pełna sala",
+        "text": "Dodajecie wydarzenie raz, a pojawia się we wspólnym kalendarzu, u obserwujących i w wyszukiwarce."
+      },
+      "reach": {
+        "name": "Więcej czytelników",
+        "text": "Wasze poradniki zostają na waszej stronie i docierają tam, gdzie nie dociera biuletyn."
+      },
+      "enquiries": {
+        "name": "Lepiej przygotowane zapytania",
+        "text": "Ludzie wiedzą już, co oferujecie, i zgodzili się podzielić z wami swoim pytaniem."
+      },
+      "learn": {
+        "name": "Współpraca z innymi",
+        "text": "Poznajcie organizacje z tymi samymi pytaniami i wspólnie planujcie kampanie lub wydarzenia."
+      }
+    },
+    "notTitle": "Czego by to nie oznaczało",
+    "not": {
+      "independence": "Rezygnacji z niezależności lub tożsamości",
+      "website": "Zastąpienia waszej strony",
+      "ownership": "Utraty praw do waszych materiałów",
+      "services": "Oddania kontroli nad waszymi usługami",
+      "data": "Automatycznego udostępniania poufnych informacji",
+      "money": "Zobowiązań finansowych"
+    },
+    "honest": "Nie możemy obiecać większej liczby odbiorców, pieniędzy ani zapytań i nie będziemy udawać, że jest inaczej."
+  },
+  "dashboard": {
+    "title": "Wasza organizacja w waszych rękach",
+    "text": "To działająca demonstracja tego, czym mogłaby zarządzać organizacja biorąca udział. Utwórz wydarzenie, a pojawi się w telefonie na tej stronie.",
+    "englishOnly": "Ta demonstracja jest na razie dostępna tylko po angielsku.",
+    "cta": "Wypróbuj panel"
+  },
+  "invitation": {
+    "title": "Pomóż kształtować przyszłość wsparcia dla osób jąkających się na świecie.",
+    "text": "Żaden partner założyciel nie został jeszcze potwierdzony. Właśnie o to chodzi w tym zaproszeniu: aby projektować platformę z organizacjami, które najlepiej znają tę społeczność.",
+    "cta": "Wyraź zainteresowanie",
+    "cta2": "Co to oznacza dla organizacji",
+    "can": {
+      "feedback": "Podzielić się opinią o propozycji",
+      "needs": "Wskazać potrzeby, na które nikt nie odpowiada",
+      "safety": "Doradzić w sprawach dostępności i ochrony",
+      "tools": "Współtworzyć narzędzia dla organizacji",
+      "pilot": "Dołączyć do przyszłego pilotażu, jeśli obie strony się zgodzą"
+    },
+    "none": "Wspólna rozmowa do niczego nie zobowiązuje."
+  },
+  "founder": {
+    "title": "Zaczęło się od prostego pytania",
+    "role": "Założyciel",
+    "photo": "Zdjęcie wkrótce",
+    "more": "Więcej o założycielu"
+  },
+  "faq": {
+    "title": "Uzasadnione pytania",
+    "text": "Jeśli coś nie jest jeszcze ustalone, mówimy o tym.",
+    "open": "Jeszcze nieustalone",
+    "all": "Przeczytaj wszystkie pytania"
+  },
+  "form": {
+    "title": "Zacznijmy rozmowę",
+    "text": "Napisz, kim jesteś i co cię interesuje. Zajmie to około dwóch minut i do niczego nie zobowiązuje.",
+    "after": {
+      "one": "Czytamy to, co wyślesz, i odpowiadamy osobiście.",
+      "two": "Rozmawiamy pisemnie lub przez telefon, jak wolisz.",
+      "three": "Ty decydujesz, czy idziemy dalej."
+    },
+    "or": "Albo napisz na adres",
+    "demoNotice": "Ten formularz jest demonstracją. Nic, co wpiszesz, nie jest wysyłane ani zapisywane.",
+    "organisation": "Organizacja",
+    "country": "Kraj",
+    "website": "Strona internetowa",
+    "contactName": "Twoje imię i nazwisko",
+    "role": "Twoja rola",
+    "email": "Adres e-mail",
+    "language": "Preferowany język",
+    "interests": "O czym chcesz porozmawiać?",
+    "interest": {
+      "listing": "Dodanie naszej organizacji",
+      "events": "Promowanie wydarzeń",
+      "resources": "Udostępnianie materiałów",
+      "enquiries": "Otrzymywanie próśb o wsparcie",
+      "community": "Współpraca ze społecznością",
+      "pilot": "Udział w pilotażu",
+      "feedback": "Opinia",
+      "international": "Współpraca międzynarodowa"
+    },
+    "message": "Coś jeszcze, co chcesz dodać",
+    "optional": "opcjonalnie",
+    "consent": "Zgadzam się na użycie tych danych do odpowiedzi na to zgłoszenie.",
+    "privacyDemo": "W trybie demonstracji dane zostają w tej karcie przeglądarki i znikają po jej zamknięciu.",
+    "privacyLive": "Twoje dane służą tylko do udzielenia odpowiedzi. Nie są udostępniane i możesz poprosić o ich usunięcie.",
+    "submit": "Wyślij",
+    "submitDemo": "Zakończ demonstrację",
+    "error": {
+      "organisation": "Wpisz nazwę swojej organizacji.",
+      "country": "Wpisz kraj.",
+      "website": "Wpisz adres strony, na przykład example.org, albo zostaw puste.",
+      "contactName": "Wpisz swoje imię i nazwisko.",
+      "role": "Wpisz swoją rolę.",
+      "email": "Wpisz adres e-mail, na przykład imie@example.org.",
+      "interests": "Wybierz co najmniej jeden temat.",
+      "consent": "Zaznacz pole, abyśmy mogli odpowiedzieć."
+    },
+    "demoTitle": "Nic nie zostało wysłane",
+    "demoText": "Formularz działa, ale nie jest jeszcze połączony ze skrzynką. Możesz zachować kopię tego, co wpisano.",
+    "sentTitle": "Dziękujemy. Wiadomość została wysłana.",
+    "sentText": "Odpowiemy na podany adres e-mail.",
+    "failedTitle": "Wiadomość nie została wysłana",
+    "failedText": "Coś poszło nie tak. Zachowaj poniższą kopię i spróbuj ponownie.",
+    "download": "Pobierz kopię",
+    "byEmail": "Wyślij e-mailem",
+    "again": "Wróć do formularza",
+    "subject": "Wyrażenie zainteresowania"
+  },
+  "eventsPage": {
+    "title": "Wydarzenia i biblioteka",
+    "text": "Wszystko w jednym miejscu, niezależnie od organizatora. Godziny podajemy w twojej strefie czasowej.",
+    "type": "Rodzaj wydarzenia",
+    "near": "Kraj",
+    "date": "Kiedy",
+    "week": "Najbliższe 7 dni",
+    "fortnight": "Najbliższe 14 dni",
+    "month": "Najbliższe 30 dni",
+    "fictional": "Wszystkie wydarzenia tutaj to zmyślone przykłady zmyślonych organizacji.",
+    "count": "{count, plural, =0 {Brak wydarzeń} one {# wydarzenie} few {# wydarzenia} many {# wydarzeń} other {# wydarzenia}}",
+    "previous": "Poprzedni miesiąc",
+    "next": "Następny miesiąc",
+    "close": "Zamknij",
+    "libraryTitle": "Biblioteka",
+    "libraryText": "Pozycje z odnośnikiem prowadzą do oryginału na stronie wydawcy. Przykłady są oznaczone.",
+    "collections": "Zbiory"
+  },
+  "vision": {
+    "title": "Świat, w którym nikt, kto się jąka, nie jest sam.",
+    "text": "Naszą misją jest połączyć światową społeczność osób jąkających się dzięki wielojęzycznej platformie, która ułatwia dotarcie do informacji, wydarzeń, kontaktów i wsparcia, gdziekolwiek ktoś jest.",
+    "principlesTitle": "Nasze zasady",
+    "principles": {
+      "collaboration": {
+        "name": "Współpraca, nie rywalizacja",
+        "text": "Łączymy istniejące organizacje i doceniamy ich pracę."
+      },
+      "connection": {
+        "name": "Łączenie, nie zastępowanie",
+        "text": "Organizacje zachowują tożsamość, usługi i relacje."
+      },
+      "borders": {
+        "name": "Bez granic",
+        "text": "Grupa online na innym kontynencie może być właśnie tą właściwą."
+      },
+      "respect": {
+        "name": "Każde doświadczenie się liczy",
+        "text": "Nie ma jednego sposobu jąkania się ani jednego sposobu przeżywania go. Nikogo nie trzeba tu naprawiać."
+      },
+      "languages": {
+        "name": "Każdy język jest ważny",
+        "text": "Lokalne języki i kultury są na pierwszym miejscu, a tłumaczenie jest mostem."
+      },
+      "judgement": {
+        "name": "Wsparcie bez oceniania",
+        "text": "Każdy wybiera to, czego chce, także nic."
+      }
+    },
+    "dayTitle": "Dzień w społeczności",
+    "dayText": "Pięć przykładowych scenariuszy. To nie są świadectwa, a osoby nie są prawdziwe."
+  },
+  "appPage": {
+    "safeTitle": "Bezpieczeństwo jest najważniejsze",
+    "safeText": "Działająca społeczność mogłaby obejmować osoby w różnym wieku. To są wymagania dla przyszłej usługi. Nie zostały jeszcze wdrożone ani zatwierdzone.",
+    "safeLink": "Co jest prawdziwe, a co symulowane",
+    "safe": {
+      "age": "Treści dostosowane do wieku, z odpowiednim potwierdzeniem wieku",
+      "moderation": "Przeszkoleni moderatorzy oraz zgłaszanie i blokowanie w każdej rozmowie",
+      "messaging": "Wiadomości tylko za zgodą i nigdy między dorosłymi a dziećmi",
+      "location": "Nigdy dokładnej lokalizacji",
+      "peers": "Szkolenie i opieka dla każdej osoby wspierającej",
+      "escalation": "Jasne kroki zgłaszania obaw o bezpieczeństwo i uzyskania pilnej pomocy"
+    }
+  },
+  "networkPage": {
+    "correct": "Jeśli reprezentujesz wymienioną tu organizację i chcesz coś poprawić lub usunąć, skontaktuj się z nami."
+  },
+  "charitiesPage": {
+    "phoneTitle": "A to zobaczyliby ludzie",
+    "phoneText": "Telefon i panel korzystają z tych samych danych przykładowych. Opublikuj wydarzenie powyżej, a potem znajdź je tutaj w Wydarzeniach."
+  },
+  "contactPage": {
+    "title": "Skontaktuj się",
+    "text": "To mała, niezależna inicjatywa. Wiadomości czyta jej założyciel.",
+    "charity": "Pracujesz w organizacji",
+    "charityText": "Najlepiej zacząć od formularza zainteresowania.",
+    "charityCta": "Wyraź zainteresowanie",
+    "write": "Wolisz napisać",
+    "noEmail": "Wkrótce pojawi się tu adres e-mail.",
+    "support": "Szukasz wsparcia",
+    "supportText": "Platforma jeszcze nie działa, więc sami nie możemy udzielić wsparcia. Spis zawiera organizacje, które mogą pomóc.",
+    "supportCta": "Zobacz spis",
+    "urgent": "To pilne",
+    "urgentText": "Ta strona nie jest służbą ratunkową. W nagłym wypadku zadzwoń pod numer alarmowy obowiązujący tam, gdzie jesteś."
+  },
+  "photos": {
+    "note": "Zdjęcie ilustracyjne",
+    "laugh": "Dwie osoby siedzą na podłodze i razem się śmieją, a trzecia czyta za nimi",
+    "dawn": "Czworo przyjaciół w objęciach patrzy na wschód słońca",
+    "table": "Dłonie przy wspólnym posiłku na stole ze słowem witajcie w kilku językach",
+    "hands": "Dwie osoby rozmawiają, siedząc blisko, ze splecionymi dłońmi",
+    "friends": "Troje przyjaciół śmieje się na kamiennym murku, za nimi las we mgle"
+  },
+  "directory": {
+    "title": "Znajdź wsparcie, <a>kraj po kraju.</a>",
+    "text": "Wybierz kraj, aby zobaczyć jego organizacje i sposób kontaktu.",
+    "search": "Szukaj kraju lub organizacji",
+    "all": "Wszystkie kraje",
+    "profile": "Zobacz profil",
+    "contact": "Kontakt",
+    "email": "E-mail",
+    "phone": "Telefon",
+    "helpline": "Telefon wsparcia",
+    "address": "Adres",
+    "form": "Formularz kontaktowy",
+    "openForm": "Otwórz formularz",
+    "about": "O organizacji",
+    "noContact": "Brak danych kontaktowych, które udało się potwierdzić u samej organizacji.",
+    "checked": "Dane publiczne, sprawdzone w styczniu 2027.",
+    "more": "Więcej: {place}",
+    "none": "Brak wyników tego wyszukiwania.",
+    "correctLink": "Poproś o poprawkę",
+    "map": "Zobacz je na mapie"
+  }
+}

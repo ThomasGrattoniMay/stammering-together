@@ -5,7 +5,7 @@ import { useDemo } from "@/prototype/store";
 import { DeviceFrame } from "../phone";
 import { Mark } from "../brand";
 
-const greetings: [Locale, string][] = [["en", "Hello"], ["fr", "Bonjour"], ["es", "Hola"], ["pt", "Olá"], ["de", "Hallo"], ["hi", "नमस्ते"], ["ar", "مرحبًا"], ["zh", "你好"], ["ja", "こんにちは"]];
+const greetings: [Locale, string][] = [["en", "Hello"], ["fr", "Bonjour"], ["es", "Hola"], ["pt", "Olá"], ["de", "Hallo"], ["it", "Ciao"], ["nl", "Hallo"], ["pl", "Cześć"], ["tr", "Merhaba"], ["ar", "مرحبًا"], ["ur", "السلام علیکم"], ["hi", "नमस्ते"], ["bn", "নমস্কার"], ["zh", "你好"], ["ja", "こんにちは"]];
 
 /** The second handset chooses the language of the first one. */
 export function LanguagePhone() {
@@ -18,10 +18,10 @@ export function LanguagePhone() {
         <div className="flex h-full flex-col px-5 pt-5">
           <Mark className="size-11" table="#fffdf8" />
           <p className="mt-4 w-[190px] text-[14px] leading-snug font-medium">{t("languagesHint")}</p>
-          <div className="mt-4 flex w-[216px] flex-col">
+          <div className="scroll-quiet mt-4 -me-2 flex min-h-0 w-[224px] flex-1 flex-col overflow-y-auto pb-10">
             {greetings.map(([l, word]) => (
               <button key={l} type="button" lang={localeInfo[l].tag} aria-pressed={locale === l} onClick={() => set({ locale: l })}
-                className={`flex min-h-[46px] flex-col items-start justify-center rounded-[10px] ps-2.5 text-start leading-none ${locale === l ? "bg-ink text-white" : "hover:bg-straw-deep/50"}`}>
+                className={`flex min-h-[46px] shrink-0 flex-col items-start justify-center rounded-[10px] ps-2.5 text-start leading-none ${locale === l ? "bg-ink text-white" : "hover:bg-straw-deep/50"}`}>
                 <span className="font-serif text-[23px] leading-tight tracking-[-0.02em]">{word}</span><span className="text-[11.5px] leading-tight">{localeInfo[l].native}</span>
               </button>
             ))}

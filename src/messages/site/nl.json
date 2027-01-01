@@ -1,0 +1,491 @@
+{
+  "common": {
+    "skip": "Naar de inhoud",
+    "englishOnly": "Dit deel is voorlopig alleen in het Engels beschikbaar.",
+    "seeInApp": "Bekijk het in de app"
+  },
+  "nav": {
+    "main": "Hoofdmenu",
+    "vision": "Onze visie",
+    "app": "Ontdek de app",
+    "network": "Wereldwijd netwerk",
+    "charities": "Voor organisaties",
+    "about": "Over ons",
+    "events": "Agenda en bibliotheek",
+    "faq": "Vragen",
+    "contact": "Contact",
+    "involved": "Doe mee",
+    "demo": "Over deze demonstratie",
+    "cta": "Word oprichtende partner",
+    "open": "Menu openen",
+    "close": "Menu sluiten",
+    "language": "Taal",
+    "theme": "Licht of donker"
+  },
+  "footer": {
+    "nav": "Voettekst",
+    "line": "Eén platform. Veel organisaties. Eén wereldwijde gemeenschap.",
+    "notice": "Deze website toont een voorgesteld platform. Het is geen geregistreerde stichting, er heeft zich nog geen organisatie aangesloten en de app is niet in gebruik. Personen, berichten, evenementen en cijfers in de demonstraties zijn verzonnen. Echte organisaties staan hier alleen op basis van openbare informatie."
+  },
+  "phone": {
+    "label": "Interactieve demonstratie van de app",
+    "demo": "Demonstratie, voorbeeldgegevens",
+    "reset": "Opnieuw",
+    "expand": "Volledig scherm openen",
+    "close": "App sluiten"
+  },
+  "hero": {
+    "label": "Een initiatief voor de wereldwijde stottergemeenschap",
+    "title": "We verbinden de wereld van <a>stotteren.</a>",
+    "text": "Stel je één plek voor waar mensen die stotteren steun vinden, anderen leren kennen en het werk van organisaties over de hele wereld ontdekken. Wij bouwen een platform om dat mogelijk te maken.",
+    "cta": "Word oprichtende partner",
+    "cta2": "Ontdek de app",
+    "note": "Een onafhankelijk initiatief dat oprichtende organisaties zoekt.",
+    "languages": "Kies de taal van de app",
+    "languagesHint": "Tik op een begroeting. De app verandert van taal."
+  },
+  "mission": {
+    "statement": "Waar je woont, welke taal je spreekt en je omstandigheden zouden niet mogen bepalen of je steun kunt vinden, of elkaar.",
+    "one": "Over de hele wereld doen organisaties en zelfhulpgroepen dit werk al met veel zorg. Van buitenaf is veel daarvan moeilijk te vinden.",
+    "two": "Wij willen dat werk samenbrengen op één meertalig platform, zodat meer mensen ontdekken wat er al is."
+  },
+  "challenge": {
+    "title": "Er is steun. Die vinden zou makkelijker moeten zijn.",
+    "text": "Hier een groep, daar een folder, een video die ooit in een chat is gedeeld. Nuttige informatie ligt verspreid over veel websites, talen en landen, en de meeste mensen zien er maar een klein deel van.",
+    "evidence": "Stotteren komt veel voor. De <link>Britse gezondheidsdienst NHS schat</link> dat ongeveer 1 op de 50 volwassenen stottert en dat ongeveer 1 op de 12 jonge kinderen een periode van stotteren doormaakt.",
+    "toggle": "Vergelijken",
+    "today": "Nu",
+    "together": "Samen",
+    "todayNote": "Een voorbeeld van waar iemand misschien moet zoeken.",
+    "togetherNote": "Dezelfde zeven dingen, elk nog steeds van de organisatie die ze maakte.",
+    "slips": {
+      "group": {
+        "what": "Avondgroep, tweede dinsdag",
+        "where": "Op de website van een organisatie"
+      },
+      "leaflet": {
+        "what": "Folder voor leerkrachten",
+        "where": "In de wachtkamer van een praktijk"
+      },
+      "post": {
+        "what": "Workshop over sollicitatiegesprekken",
+        "where": "In een bericht op sociale media"
+      },
+      "newsletter": {
+        "what": "Gezinsweekend, laatste plaatsen",
+        "where": "In een nieuwsbrief voor leden"
+      },
+      "chat": {
+        "what": "‘Kent iemand een groep in het Arabisch?’",
+        "where": "In een besloten groepschat"
+      },
+      "pdf": {
+        "what": "Gids voor ouders, in het Frans",
+        "where": "In een pdf, pagina 14"
+      },
+      "talk": {
+        "what": "Lezing door studenten die stotteren",
+        "where": "Op een videokanaal"
+      }
+    }
+  },
+  "model": {
+    "title": "Iedereen houdt zijn eigen stoel. Wij bouwen <a>de tafel.</a>",
+    "text": "Door bestaande organisaties samen te brengen, maken we hun gezamenlijke werk makkelijker te vinden, toegankelijker en beter verbonden.",
+    "centre": "Eén gedeelde plek om gevonden te worden",
+    "alt": "Een ronde tafel van bovenaf gezien. Eromheen zitten organisaties, evenementen, informatie, diensten, mensen die stotteren, gezinnen en lotgenoten. Het gedeelde platform is de tafel in het midden.",
+    "seats": {
+      "organisations": {
+        "name": "Verenigingen en organisaties",
+        "short": "Organisaties",
+        "text": "Brengen kennis, vertrouwen en jaren werk mee. Ze houden hun naam, onafhankelijkheid, website en gemeenschap."
+      },
+      "events": {
+        "name": "Evenementen",
+        "short": "Agenda",
+        "text": "Eén keer toegevoegd door de organisator en daarna getoond aan mensen die die taal spreken, in hun eigen tijdzone."
+      },
+      "resources": {
+        "name": "Artikelen en gidsen",
+        "short": "Gidsen",
+        "text": "Blijven op de website van de uitgever. Het platform helpt mensen ze te vinden en stuurt lezers daarheen."
+      },
+      "services": {
+        "name": "Ondersteuning",
+        "short": "Steun",
+        "text": "Elke organisatie bepaalt wat ze aanbiedt en of ze vragen aanneemt. Niets wordt gedeeld zonder toestemming."
+      },
+      "people": {
+        "name": "Mensen die stotteren",
+        "short": "Mensen",
+        "text": "Zoeken wat ze willen, in de taal die ze verkiezen, zonder dat een account nodig is."
+      },
+      "families": {
+        "name": "Gezinnen",
+        "short": "Gezinnen",
+        "text": "Vinden duidelijke informatie en andere ouders met dezelfde vragen."
+      },
+      "peers": {
+        "name": "Contact met lotgenoten",
+        "short": "Lotgenoten",
+        "text": "Mensen met ervaring om te delen en mensen die die graag horen, alleen in contact als beiden dat willen."
+      }
+    }
+  },
+  "map": {
+    "title": "Goed werk gebeurt op <a>elk continent.</a>",
+    "text": "Het doel is organisaties te verbinden over landen, talen en gemeenschappen heen. Deze kaart begint met wat al openbaar is en laat zien hoe een vollediger netwerk eruit kan zien.",
+    "search": "Zoek op naam, plaats of land",
+    "count": "{count, plural, =0 {Geen organisaties} one {# organisatie} other {# organisaties}}",
+    "results": "Organisaties",
+    "view": "Weergave",
+    "back": "Alle organisaties",
+    "where": "Waar",
+    "country": "Land",
+    "status": "Vermelding",
+    "type": "Soort organisatie",
+    "meeting": "Hoe ze samenkomen",
+    "google": "Openen in Google Maps",
+    "legend": {
+      "confirmed": "Heeft schriftelijk toegezegd mee te doen. Dat zijn er nog geen.",
+      "listed": "Een echte organisatie, getoond op basis van openbare informatie. Geen partner, en er wordt geen steun mee gesuggereerd.",
+      "illustrative": "Verzonnen, om te laten zien hoe een volledig profiel eruit kan zien."
+    },
+    "more": "Open de volledige lijst",
+    "pick": "Kies een organisatie om die op Google Maps te zien"
+  },
+  "tour": {
+    "title": "Loop eens door de app",
+    "text": "Alles op de telefoon werkt. Ontdek het zelf, of laat de rondleiding je zes plekken tonen om te beginnen.",
+    "play": "Start de rondleiding",
+    "pause": "Pauze",
+    "steps": {
+      "discover": {
+        "name": "Ontdek organisaties",
+        "text": "Zoek op land, taal of soort steun, in een lijst of op de kaart."
+      },
+      "events": {
+        "name": "Bekijk evenementen",
+        "text": "Zie de tijd van de organisator en die van jou, wat het kost en hoe toegankelijk het is."
+      },
+      "library": {
+        "name": "Vind informatie",
+        "text": "Verzamelingen voor ouders, studenten en werkenden, met een link naar de oorspronkelijke bron."
+      },
+      "community": {
+        "name": "Word deel van de gemeenschap",
+        "text": "Gesprekken zonder aantallen volgers of populariteitsscores."
+      },
+      "support": {
+        "name": "Vraag om steun",
+        "text": "Zeven korte vragen, een duidelijke reden bij elke suggestie en toestemming voordat er iets wordt gedeeld."
+      },
+      "languages": {
+        "name": "Praat over taalgrenzen heen",
+        "text": "Lees een bericht in de taal waarin het is geschreven, of vraag om een vertaling."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Eén agenda, bijgehouden door <a>vele handen.</a>",
+    "text": "Geen tientallen websites en nieuwsbrieven meer nalopen. Elke organisatie voegt haar eigen evenementen toe en iedereen kan ze vinden.",
+    "fictional": "Voorbeeldevenementen van verzonnen organisaties.",
+    "all": "Alle evenementen en de agenda",
+    "libraryTitle": "Een bibliotheek die naar de bron wijst",
+    "libraryText": "Deze links zijn echt. Elke link leidt naar de organisatie die de tekst schreef, want hun werk hoort in hun eigen woorden gelezen te worden."
+  },
+  "communityHome": {
+    "title": "Begrepen worden, zonder uitleg",
+    "text": "Mensen vertellen hoe een gewone dag is, stellen elkaar vragen en zijn het vriendelijk oneens. Sommigen volgen therapie, anderen niet. Beiden horen erbij.",
+    "fictional": "Een verzonnen gesprek, geschreven voor deze demonstratie.",
+    "peerTitle": "Altijd duidelijk met wie je praat",
+    "peerText": "Ervaringsmaatjes delen hun eigen ervaring. Ze zijn geen therapeut, en de app houdt dat verschil altijd duidelijk.",
+    "roles": {
+      "member": "Iedereen die meedoet",
+      "peer": "Deelt eigen ervaring",
+      "mentor": "Heeft een training bij een organisatie afgerond",
+      "charity": "Spreekt namens een organisatie",
+      "professional": "Heeft een relevante kwalificatie"
+    }
+  },
+  "supportHome": {
+    "title": "Van vinden naar geholpen worden",
+    "text": "Een paar rustige vragen leiden naar organisaties die passen, met de reden bij elke suggestie. Je kiest er één, of geen.",
+    "cta": "Probeer de weg naar steun",
+    "choose": "Jij bepaalt wat er gedeeld wordt",
+    "receipt": "Wat de organisatie zou zien",
+    "nothing": "Helemaal niets",
+    "withdraw": "In een echte dienst zou je dit op elk moment kunnen intrekken.",
+    "share": {
+      "need": {
+        "label": "Wat zou helpen",
+        "value": "Bij een groep komen"
+      },
+      "language": {
+        "label": "Taal",
+        "value": "Portugees"
+      },
+      "region": {
+        "label": "Globale regio",
+        "value": "Zuid-Amerika"
+      },
+      "age": {
+        "label": "Leeftijdsgroep",
+        "value": "Volwassene"
+      },
+      "contact": {
+        "label": "Hoe antwoorden",
+        "value": "Per sms"
+      },
+      "name": {
+        "label": "Voornaam",
+        "value": "Voorbeeldnaam"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Niet achteraf vertaald. Meertalig vanaf het begin.",
+    "text": "Kies een taal en lees dezelfde belofte. De website en de app werken allebei in vijftien talen, en er kunnen er meer bij komen.",
+    "choose": "Tonen in",
+    "note": "Deze vertalingen zijn concepten die nagekeken moeten worden door mensen die de taal spreken. Informatie over zorg, toestemming en bescherming zou altijd door een mens worden gecontroleerd voordat ze verschijnt."
+  },
+  "benefits": {
+    "title": "Jullie werk. Een groter bereik. Een sterkere <a>wereldwijde gemeenschap.</a>",
+    "text": "Stotterorganisaties over de hele wereld bieden al waardevolle steun, informatie en kansen. Ons doel is dat werk samen te brengen op één toegankelijk platform, zodat meer mensen de steun ontdekken die er al is.",
+    "gainTitle": "Wat deelname kan bieden",
+    "gain": {
+      "visible": {
+        "name": "Makkelijker gevonden worden",
+        "text": "Iemand die zoekt in jullie taal of bij jullie in de buurt kan jullie vinden zonder de naam al te kennen."
+      },
+      "events": {
+        "name": "De zaal vullen",
+        "text": "Voeg een evenement één keer toe en het verschijnt in de gedeelde agenda, bij volgers en in de zoekresultaten."
+      },
+      "reach": {
+        "name": "Meer gelezen worden",
+        "text": "Jullie gidsen blijven op jullie website en bereiken lezers die de nieuwsbrief niet bereikt."
+      },
+      "enquiries": {
+        "name": "Beter voorbereide vragen krijgen",
+        "text": "Mensen weten al wat jullie bieden en hebben ermee ingestemd hun vraag met jullie te delen."
+      },
+      "learn": {
+        "name": "Samenwerken met anderen",
+        "text": "Ontmoet organisaties met dezelfde vragen en plan samen campagnes of evenementen."
+      }
+    },
+    "notTitle": "Wat het niet zou betekenen",
+    "not": {
+      "independence": "Je onafhankelijkheid of identiteit opgeven",
+      "website": "Je website vervangen",
+      "ownership": "Het eigendom van je materiaal verliezen",
+      "services": "De controle over je diensten afstaan",
+      "data": "Vertrouwelijke informatie automatisch delen",
+      "money": "Een financiële verplichting aangaan"
+    },
+    "honest": "We kunnen geen groter publiek, financiering of aantal vragen beloven, en we doen ook niet alsof."
+  },
+  "dashboard": {
+    "title": "Jullie organisatie, in eigen handen",
+    "text": "Dit is een werkende demonstratie van wat een deelnemende organisatie kan beheren. Maak een evenement aan en het verschijnt in de telefoon op deze pagina.",
+    "englishOnly": "Deze demonstratie is voorlopig alleen in het Engels beschikbaar.",
+    "cta": "Probeer het dashboard"
+  },
+  "invitation": {
+    "title": "Geef mee vorm aan de toekomst van steun bij stotteren, wereldwijd.",
+    "text": "Er zijn nog geen oprichtende partners bevestigd. Dat is precies de bedoeling van deze uitnodiging: het platform ontwerpen met de organisaties die deze gemeenschap het best kennen.",
+    "cta": "Toon je interesse",
+    "cta2": "Wat het betekent voor organisaties",
+    "can": {
+      "feedback": "Feedback geven op het voorstel",
+      "needs": "Wijzen op behoeften waar nu geen antwoord op is",
+      "safety": "Adviseren over toegankelijkheid en bescherming",
+      "tools": "Meedenken over de hulpmiddelen voor organisaties",
+      "pilot": "Meedoen aan een latere proef, als beide kanten dat willen"
+    },
+    "none": "Samen verkennen verplicht je tot niets."
+  },
+  "founder": {
+    "title": "Het begon met een eenvoudige vraag",
+    "role": "Oprichter",
+    "photo": "Foto volgt",
+    "more": "Meer over de oprichter"
+  },
+  "faq": {
+    "title": "Terechte vragen",
+    "text": "Waar iets nog niet besloten is, zeggen we dat.",
+    "open": "Nog niet besloten",
+    "all": "Lees alle vragen"
+  },
+  "form": {
+    "title": "Begin een gesprek",
+    "text": "Vertel ons wie je bent en wat je interesseert. Het kost ongeveer twee minuten en verplicht je tot niets.",
+    "after": {
+      "one": "We lezen wat je stuurt en antwoorden persoonlijk.",
+      "two": "We praten, schriftelijk of in een gesprek, wat jij het prettigst vindt.",
+      "three": "Jij beslist of we verdergaan."
+    },
+    "or": "Of schrijf naar",
+    "demoNotice": "Dit formulier is een demonstratie. Niets van wat je typt wordt verzonden of bewaard.",
+    "organisation": "Organisatie",
+    "country": "Land",
+    "website": "Website",
+    "contactName": "Je naam",
+    "role": "Je functie",
+    "email": "E-mailadres",
+    "language": "Voorkeurstaal",
+    "interests": "Waar wil je het over hebben?",
+    "interest": {
+      "listing": "Onze organisatie vermelden",
+      "events": "Evenementen bekendmaken",
+      "resources": "Informatie delen",
+      "enquiries": "Hulpvragen ontvangen",
+      "community": "Samenwerken met de gemeenschap",
+      "pilot": "Meedoen aan een proef",
+      "feedback": "Feedback geven",
+      "international": "Internationale samenwerking"
+    },
+    "message": "Nog iets dat je wilt toevoegen",
+    "optional": "optioneel",
+    "consent": "Ik ga ermee akkoord dat deze gegevens worden gebruikt om op deze blijk van interesse te antwoorden.",
+    "privacyDemo": "In de demonstratie blijven de gegevens in dit browsertabblad en verdwijnen ze als je het sluit.",
+    "privacyLive": "Je gegevens worden alleen gebruikt om je te antwoorden. Ze worden niet gedeeld en je kunt vragen ze te verwijderen.",
+    "submit": "Versturen",
+    "submitDemo": "Demonstratie afronden",
+    "error": {
+      "organisation": "Vul de naam van je organisatie in.",
+      "country": "Vul een land in.",
+      "website": "Vul een webadres in zoals example.org, of laat dit leeg.",
+      "contactName": "Vul je naam in.",
+      "role": "Vul je functie in.",
+      "email": "Vul een e-mailadres in zoals naam@example.org.",
+      "interests": "Kies minstens één onderwerp.",
+      "consent": "Vink het vakje aan zodat we mogen antwoorden."
+    },
+    "demoTitle": "Er is niets verzonden",
+    "demoText": "Het formulier werkt, maar is nog niet aan een postvak gekoppeld. Je kunt een kopie bewaren van wat je schreef.",
+    "sentTitle": "Bedankt. Je bericht is verzonden.",
+    "sentText": "We antwoorden op het e-mailadres dat je hebt opgegeven.",
+    "failedTitle": "Je bericht is niet verzonden",
+    "failedText": "Er ging onderweg iets mis. Bewaar hieronder een kopie en probeer het opnieuw.",
+    "download": "Kopie downloaden",
+    "byEmail": "Per e-mail versturen",
+    "again": "Terug naar het formulier",
+    "subject": "Blijk van interesse"
+  },
+  "eventsPage": {
+    "title": "Agenda en bibliotheek",
+    "text": "Alles op één plek, wie het ook organiseert. Tijden staan in je eigen tijdzone.",
+    "type": "Soort evenement",
+    "near": "Land",
+    "date": "Wanneer",
+    "week": "Komende 7 dagen",
+    "fortnight": "Komende 14 dagen",
+    "month": "Komende 30 dagen",
+    "fictional": "Alle evenementen hier zijn verzonnen voorbeelden van verzonnen organisaties.",
+    "count": "{count, plural, =0 {Geen evenementen} one {# evenement} other {# evenementen}}",
+    "previous": "Vorige maand",
+    "next": "Volgende maand",
+    "close": "Sluiten",
+    "libraryTitle": "De bibliotheek",
+    "libraryText": "Items met een link leiden naar het origineel op de website van de uitgever. Voorbeelden zijn gemarkeerd.",
+    "collections": "Verzamelingen"
+  },
+  "vision": {
+    "title": "Een wereld waarin niemand die stottert alleen staat.",
+    "text": "Onze missie is de wereldwijde stottergemeenschap te verenigen met een meertalig platform dat informatie, evenementen, contact met lotgenoten en steun makkelijker bereikbaar maakt, waar mensen ook zijn.",
+    "principlesTitle": "Waar we aan vasthouden",
+    "principles": {
+      "collaboration": {
+        "name": "Samenwerking, geen concurrentie",
+        "text": "We brengen bestaande organisaties samen en erkennen hun werk."
+      },
+      "connection": {
+        "name": "Verbinding, geen vervanging",
+        "text": "Organisaties houden hun identiteit, hun diensten en hun relaties."
+      },
+      "borders": {
+        "name": "Geen grenzen",
+        "text": "Een online groep op een ander continent kan precies de juiste zijn."
+      },
+      "respect": {
+        "name": "Elke ervaring telt",
+        "text": "Er is niet één manier om te stotteren en niet één manier om dat te beleven. Niemand hoeft hier gerepareerd te worden."
+      },
+      "languages": {
+        "name": "Elke taal telt",
+        "text": "Lokale talen en culturen komen eerst, met vertaling als brug."
+      },
+      "judgement": {
+        "name": "Steun zonder oordeel",
+        "text": "Mensen kiezen wat ze willen, ook als dat niets is."
+      }
+    },
+    "dayTitle": "Een dag in de gemeenschap",
+    "dayText": "Vijf voorbeeldsituaties. Het zijn geen getuigenissen en de mensen zijn niet echt."
+  },
+  "appPage": {
+    "safeTitle": "Veiligheid komt eerst",
+    "safeText": "Een echte gemeenschap kan mensen van verschillende leeftijden omvatten. Dit zijn eisen voor een toekomstige dienst. Ze zijn nog niet gebouwd of goedgekeurd.",
+    "safeLink": "Wat echt is en wat nagebootst",
+    "safe": {
+      "age": "Inhoud die past bij de leeftijd, met een passende leeftijdscontrole",
+      "moderation": "Opgeleide moderatoren, met melden en blokkeren bij elk gesprek",
+      "messaging": "Berichten alleen met toestemming, en nooit tussen volwassenen en kinderen",
+      "location": "Nooit een precieze locatie",
+      "peers": "Training en begeleiding voor elk ervaringsmaatje",
+      "escalation": "Duidelijke stappen om een zorg over veiligheid te melden en dringende hulp te bereiken"
+    }
+  },
+  "networkPage": {
+    "correct": "Vertegenwoordig je een organisatie die hier staat en wil je iets laten verbeteren of verwijderen? Neem dan contact op."
+  },
+  "charitiesPage": {
+    "phoneTitle": "En dit is wat mensen zouden zien",
+    "phoneText": "De telefoon en het dashboard delen dezelfde voorbeeldgegevens. Publiceer hierboven een evenement en vind het hier terug onder Agenda."
+  },
+  "contactPage": {
+    "title": "Neem contact op",
+    "text": "Dit is een klein, onafhankelijk initiatief. Berichten worden gelezen door de oprichter.",
+    "charity": "Je werkt bij een organisatie",
+    "charityText": "Het formulier om interesse te tonen is de beste plek om te beginnen.",
+    "charityCta": "Toon je interesse",
+    "write": "Je schrijft liever",
+    "noEmail": "Hier komt binnenkort een e-mailadres.",
+    "support": "Je zoekt steun",
+    "supportText": "Het platform draait nog niet, dus we kunnen zelf geen steun bieden. In de lijst staan organisaties die misschien kunnen helpen.",
+    "supportCta": "Bekijk de lijst",
+    "urgent": "Het is dringend",
+    "urgentText": "Deze website is geen noodhulpdienst. Bel in een noodgeval het noodnummer van de plek waar je bent."
+  },
+  "photos": {
+    "note": "Illustratieve foto",
+    "laugh": "Twee mensen zitten op de grond en lachen samen terwijl een derde achter hen leest",
+    "dawn": "Vier vrienden met de armen om elkaar heen kijken naar de zonsopgang",
+    "table": "Handen die een maaltijd delen aan een tafel met het woord welkom in verschillende talen",
+    "hands": "Twee mensen dicht bij elkaar in gesprek, met gevouwen handen",
+    "friends": "Drie vrienden lachen op een stenen muur, met een mistig bos achter hen"
+  },
+  "directory": {
+    "title": "Vind steun, <a>land voor land.</a>",
+    "text": "Kies een land om de organisaties daar te zien en hoe je ze bereikt.",
+    "search": "Zoek een land of organisatie",
+    "all": "Alle landen",
+    "profile": "Bekijk profiel",
+    "contact": "Contact",
+    "email": "E-mail",
+    "phone": "Telefoon",
+    "helpline": "Hulplijn",
+    "address": "Adres",
+    "form": "Contactformulier",
+    "openForm": "Open het formulier",
+    "about": "Over de organisatie",
+    "noContact": "Geen contactgegevens die we bij de organisatie zelf konden bevestigen.",
+    "checked": "Openbare gegevens, gecontroleerd in januari 2027.",
+    "more": "Meer: {place}",
+    "none": "Niets gevonden voor deze zoekopdracht.",
+    "correctLink": "Vraag om een correctie",
+    "map": "Bekijk ze op de kaart"
+  }
+}

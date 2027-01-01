@@ -1,0 +1,491 @@
+{
+  "common": {
+    "skip": "İçeriğe geç",
+    "englishOnly": "Bu bölüm şimdilik yalnızca İngilizce.",
+    "seeInApp": "Uygulamada gör"
+  },
+  "nav": {
+    "main": "Ana menü",
+    "vision": "Vizyonumuz",
+    "app": "Uygulamayı keşfet",
+    "network": "Küresel ağ",
+    "charities": "Dernekler için",
+    "about": "Hakkında",
+    "events": "Etkinlikler ve kitaplık",
+    "faq": "Sorular",
+    "contact": "İletişim",
+    "involved": "Katıl",
+    "demo": "Bu tanıtım hakkında",
+    "cta": "Kurucu ortak olun",
+    "open": "Menüyü aç",
+    "close": "Menüyü kapat",
+    "language": "Dil",
+    "theme": "Açık veya koyu"
+  },
+  "footer": {
+    "nav": "Alt bilgi",
+    "line": "Tek platform. Birçok kuruluş. Tek bir küresel topluluk.",
+    "notice": "Bu site önerilen bir platformu tanıtır. Kayıtlı bir dernek değildir, henüz hiçbir kuruluş katılmamıştır ve uygulama hizmette değildir. Tanıtımlardaki kişiler, mesajlar, etkinlikler ve sayılar kurgudur. Gerçek kuruluşlar yalnızca herkese açık bilgilere göre listelenmiştir."
+  },
+  "phone": {
+    "label": "Etkileşimli uygulama tanıtımı",
+    "demo": "Tanıtım, örnek veriler",
+    "reset": "Sıfırla",
+    "expand": "Tam ekran aç",
+    "close": "Uygulamayı kapat"
+  },
+  "hero": {
+    "label": "Dünya kekemelik topluluğu için bir girişim",
+    "title": "Kekemeliğin dünyasını <a>buluşturuyoruz.</a>",
+    "text": "Kekeleyen kişilerin destek bulabildiği, başkalarıyla tanışabildiği ve dünyadaki derneklerin çalışmalarını keşfedebildiği tek bir yer düşünün. Bunu mümkün kılacak bir platform kuruyoruz.",
+    "cta": "Kurucu ortak olun",
+    "cta2": "Uygulamayı keşfet",
+    "note": "Kurucu dernekler arayan bağımsız bir girişim.",
+    "languages": "Uygulamanın dilini seçin",
+    "languagesHint": "Bir selama dokunun. Uygulama dil değiştirir."
+  },
+  "mission": {
+    "statement": "Nerede yaşadığınız, hangi dili konuştuğunuz ve koşullarınız, desteği ya da birbirinizi bulup bulamayacağınızı belirlememeli.",
+    "one": "Dünyanın her yerinde dernekler ve kendine yardım grupları bu işi zaten büyük özenle yapıyor. Dışarıdan bakınca çoğunu bulmak zor.",
+    "two": "Bu çalışmaları çok dilli tek bir platformda buluşturmak istiyoruz; böylece daha çok kişi zaten var olanı keşfedebilir."
+  },
+  "challenge": {
+    "title": "Destek var. Bulması daha kolay olmalı.",
+    "text": "Burada bir grup, orada bir broşür, bir sohbette bir kez paylaşılmış bir video. Yararlı bilgiler birçok siteye, dile ve ülkeye dağılmış durumda ve çoğu kişi bunun yalnızca küçük bir bölümünü görüyor.",
+    "evidence": "Kekemelik yaygındır. <link>İngiltere sağlık hizmeti NHS’nin tahminine göre</link> yaklaşık 50 yetişkinden 1’ini etkiler ve yaklaşık 12 küçük çocuktan 1’i bir kekemelik döneminden geçer.",
+    "toggle": "Karşılaştır",
+    "today": "Bugün",
+    "together": "Birlikte",
+    "todayNote": "Bir kişinin bakmak zorunda kalabileceği yerlere bir örnek.",
+    "togetherNote": "Aynı yedi şey; her biri hâlâ onu hazırlayan kuruluşa ait.",
+    "slips": {
+      "group": {
+        "what": "Akşam grubu, ayın ikinci salısı",
+        "where": "Bir derneğin sitesinde"
+      },
+      "leaflet": {
+        "what": "Öğretmenler için broşür",
+        "where": "Bir kliniğin bekleme odasında"
+      },
+      "post": {
+        "what": "İş görüşmesi atölyesi",
+        "where": "Bir sosyal medya paylaşımında"
+      },
+      "newsletter": {
+        "what": "Aile hafta sonu, son yerler",
+        "where": "Bir üye bülteninde"
+      },
+      "chat": {
+        "what": "“Arapça bir grup bilen var mı?”",
+        "where": "Özel bir grup sohbetinde"
+      },
+      "pdf": {
+        "what": "Ebeveynler için rehber, Fransızca",
+        "where": "Bir PDF’te, sayfa 14"
+      },
+      "talk": {
+        "what": "Kekeleyen öğrencilerden konuşma",
+        "where": "Bir video kanalında"
+      }
+    }
+  },
+  "model": {
+    "title": "Herkes kendi yerini korur. Biz <a>masayı kurarız.</a>",
+    "text": "Var olan kuruluşları bir araya getirerek ortak çalışmalarını daha kolay bulunur, daha erişilebilir ve daha bağlantılı kılabiliriz.",
+    "centre": "Bulunabileceğiniz ortak bir yer",
+    "alt": "Yukarıdan görülen yuvarlak bir masa. Çevresinde kuruluşlar, etkinlikler, kaynaklar, hizmetler, kekeleyen kişiler, aileler ve akranlar oturuyor. Ortadaki masa ortak platform.",
+    "seats": {
+      "organisations": {
+        "name": "Dernekler ve kuruluşlar",
+        "short": "Dernekler",
+        "text": "Uzmanlık, güven ve yılların emeğini getirirler. Adlarını, bağımsızlıklarını, sitelerini ve topluluklarını korurlar."
+      },
+      "events": {
+        "name": "Etkinlikler",
+        "short": "Etkinlik",
+        "text": "Düzenleyen bir kez ekler; o dili konuşanlar kendi saat dilimlerinde görür."
+      },
+      "resources": {
+        "name": "Yazılar ve rehberler",
+        "short": "Rehberler",
+        "text": "Yayımlayanın kendi sitesinde kalır. Platform bulunmalarına yardım eder ve okurları oraya gönderir."
+      },
+      "services": {
+        "name": "Destek hizmetleri",
+        "short": "Destek",
+        "text": "Ne sunacağına ve başvuru alıp almayacağına her kuruluş kendisi karar verir. Onay olmadan hiçbir şey paylaşılmaz."
+      },
+      "people": {
+        "name": "Kekeleyen kişiler",
+        "short": "Kişiler",
+        "text": "İstediklerini, tercih ettikleri dilde, hesap açmadan ararlar."
+      },
+      "families": {
+        "name": "Aileler",
+        "short": "Aileler",
+        "text": "Açık bilgiler ve aynı soruları sormuş başka ebeveynler bulurlar."
+      },
+      "peers": {
+        "name": "Akran bağlantıları",
+        "short": "Akranlar",
+        "text": "Paylaşacak deneyimi olanlar ve onu dinlemek isteyenler, yalnızca ikisi de kabul ederse buluşur."
+      }
+    }
+  },
+  "map": {
+    "title": "<a>Her kıtada</a> iyi işler yapılıyor.",
+    "text": "Amacımız ülkeler, diller ve topluluklar arasında kuruluşları buluşturmak. Bu harita herkese açık olanla başlıyor ve daha kapsamlı bir ağın nasıl görünebileceğini gösteriyor.",
+    "search": "Ad, şehir veya ülke ara",
+    "count": "{count, plural, =0 {Kuruluş yok} one {# kuruluş} other {# kuruluş}}",
+    "results": "Kuruluşlar",
+    "view": "Görünüm",
+    "back": "Tüm kuruluşlar",
+    "where": "Nerede",
+    "country": "Ülke",
+    "status": "Kayıt türü",
+    "type": "Kuruluş türü",
+    "meeting": "Nasıl buluşuyorlar",
+    "google": "Google Haritalar’da aç",
+    "legend": {
+      "confirmed": "Katılmayı yazılı olarak kabul etti. Henüz hiç yok.",
+      "listed": "Herkese açık bilgilerle gösterilen gerçek bir kuruluş. Ortak değildir ve onay anlamına gelmez.",
+      "illustrative": "Tam bir profilin nasıl görünebileceğini göstermek için kurgulandı."
+    },
+    "more": "Tüm listeyi aç",
+    "pick": "Google Haritalar’da görmek için bir kuruluş seçin"
+  },
+  "tour": {
+    "title": "Uygulamada gezintiye çıkın",
+    "text": "Telefondaki her şey çalışıyor. Kendiniz keşfedin ya da tur size başlamak için altı yer göstersin.",
+    "play": "Turu başlat",
+    "pause": "Duraklat",
+    "steps": {
+      "discover": {
+        "name": "Dernekleri keşfedin",
+        "text": "Ülkeye, dile veya destek türüne göre, listede ya da haritada arayın."
+      },
+      "events": {
+        "name": "Etkinliklere bakın",
+        "text": "Düzenleyenin saatini ve kendi saatinizi, ücreti ve erişilebilirliği görün."
+      },
+      "library": {
+        "name": "Bilgi bulun",
+        "text": "Ebeveynler, öğrenciler ve çalışanlar için, asıl kaynağa bağlanan derlemeler."
+      },
+      "community": {
+        "name": "Topluluğa katılın",
+        "text": "Takipçi sayısı ve popülerlik puanı olmayan sohbetler."
+      },
+      "support": {
+        "name": "Destek isteyin",
+        "text": "Yedi kısa soru, her öneri için açık bir neden ve herhangi bir şey paylaşılmadan önce onayınız."
+      },
+      "languages": {
+        "name": "Diller arasında buluşun",
+        "text": "Bir paylaşımı yazıldığı dilde okuyun ya da çevirisini isteyin."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Tek takvim, <a>birçok elden.</a>",
+    "text": "Artık onlarca site ve bülteni kontrol etmek yok. Her kuruluş kendi etkinliklerini ekler, herkes bulabilir.",
+    "fictional": "Kurgusal kuruluşların örnek etkinlikleri.",
+    "all": "Tüm etkinlikler ve takvim",
+    "libraryTitle": "Kaynağına götüren bir kitaplık",
+    "libraryText": "Bu bağlantılar gerçek. Her biri metni yazan kuruluşa götürür, çünkü çalışmaları kendi sözleriyle okunmalı."
+  },
+  "communityHome": {
+    "title": "Açıklamak zorunda kalmadan anlaşılmak",
+    "text": "İnsanlar sıradan bir günün nasıl geçtiğini anlatıyor, birbirine sorular soruyor ve nazikçe farklı düşünebiliyor. Kimi terapi alıyor, kimi almıyor. Herkesin yeri var.",
+    "fictional": "Bu tanıtım için yazılmış kurgusal bir sohbet.",
+    "peerTitle": "Kiminle konuştuğunuz her zaman belli",
+    "peerText": "Akran destekçileri kendi deneyimlerini paylaşır. Terapist değildirler ve uygulama ikisinin karışmasına asla izin vermez.",
+    "roles": {
+      "member": "Katılan herkes",
+      "peer": "Kendi deneyimini paylaşır",
+      "mentor": "Bir kuruluşta eğitim tamamlamıştır",
+      "charity": "Bir kuruluş adına konuşur",
+      "professional": "İlgili bir mesleki yeterliği vardır"
+    }
+  },
+  "supportHome": {
+    "title": "Bulmaktan yardım almaya",
+    "text": "Acele ettirmeyen birkaç soru, uygun kuruluşlara ve her önerinin nedenine götürür. Kişi birini seçer ya da hiçbirini.",
+    "cta": "Destek yolunu deneyin",
+    "choose": "Neyin paylaşılacağına siz karar verirsiniz",
+    "receipt": "Kuruluşun göreceği",
+    "nothing": "Hiçbir şey",
+    "withdraw": "Gerçek bir hizmette bunu istediğiniz an geri çekebilirsiniz.",
+    "share": {
+      "need": {
+        "label": "Ne yardımcı olur",
+        "value": "Bir gruba katılmak"
+      },
+      "language": {
+        "label": "Dil",
+        "value": "Portekizce"
+      },
+      "region": {
+        "label": "Genel bölge",
+        "value": "Güney Amerika"
+      },
+      "age": {
+        "label": "Yaş grubu",
+        "value": "Yetişkin"
+      },
+      "contact": {
+        "label": "Nasıl yanıtlansın",
+        "value": "Kısa mesajla"
+      },
+      "name": {
+        "label": "Ad",
+        "value": "Örnek ad"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Sonradan çevrilmedi. Baştan beri çok dilli.",
+    "text": "Bir dil seçin ve aynı sözü okuyun. Site de uygulama da on beş dilde çalışıyor ve yenileri eklenebilir.",
+    "choose": "Şu dilde göster",
+    "note": "Bu çeviriler taslaktır ve her dili konuşan kişilerce gözden geçirilmelidir. Klinik, onay ve koruma bilgileri yayımlanmadan önce her zaman bir insan tarafından incelenirdi."
+  },
+  "benefits": {
+    "title": "Sizin emeğiniz. Daha geniş bir erişim. Daha güçlü bir <a>küresel topluluk.</a>",
+    "text": "Dünyadaki kekemelik kuruluşları zaten çok değerli destek, kaynak ve fırsatlar sunuyor. Amacımız bu çalışmaları erişilebilir tek bir platformda buluşturmak ve daha çok kişinin var olan desteği keşfetmesine yardım etmek.",
+    "gainTitle": "Katılmanın sunabilecekleri",
+    "gain": {
+      "visible": {
+        "name": "Daha kolay bulunmak",
+        "text": "Sizin dilinizde ya da yakınınızda arama yapan biri, adınızı önceden bilmeden sizi bulabilir."
+      },
+      "events": {
+        "name": "Salonu doldurmak",
+        "text": "Etkinliği bir kez ekleyin; ortak takvimde, takipçilerde ve aramada görünsün."
+      },
+      "reach": {
+        "name": "Daha çok okunmak",
+        "text": "Rehberleriniz sitenizde kalır ve bülteninizin ulaşmadığı okurlara ulaşır."
+      },
+      "enquiries": {
+        "name": "Daha hazırlıklı başvurular almak",
+        "text": "İnsanlar ne sunduğunuzu bilerek ve sorularını sizinle paylaşmayı kabul ederek gelir."
+      },
+      "learn": {
+        "name": "Başkalarıyla çalışmak",
+        "text": "Aynı soruları olan kuruluşlarla tanışın, kampanyaları ve etkinlikleri birlikte planlayın."
+      }
+    },
+    "notTitle": "Ne anlama gelmez",
+    "not": {
+      "independence": "Bağımsızlığınızdan veya kimliğinizden vazgeçmek",
+      "website": "Sitenizin yerini almak",
+      "ownership": "Kaynaklarınızın sahipliğini yitirmek",
+      "services": "Hizmetlerinizin denetimini devretmek",
+      "data": "Gizli bilgileri kendiliğinden paylaşmak",
+      "money": "Mali bir yükümlülük altına girmek"
+    },
+    "honest": "Daha geniş bir kitle, para ya da belirli sayıda başvuru sözü veremeyiz ve verebilirmiş gibi de yapmayız."
+  },
+  "dashboard": {
+    "title": "Kuruluşunuz, kendi ellerinizde",
+    "text": "Bu, katılan bir derneğin neleri yönetebileceğinin çalışan bir tanıtımıdır. Bir etkinlik oluşturun, bu sayfadaki telefonda görünsün.",
+    "englishOnly": "Bu tanıtım şimdilik yalnızca İngilizce.",
+    "cta": "Paneli deneyin"
+  },
+  "invitation": {
+    "title": "Dünyada kekemelik desteğinin geleceğini birlikte şekillendirelim.",
+    "text": "Henüz onaylanmış bir kurucu ortak yok. Bu davetin anlamı da bu: platformu, bu topluluğu en iyi tanıyan kuruluşlarla birlikte tasarlamak.",
+    "cta": "İlginizi bildirin",
+    "cta2": "Dernekler için anlamı",
+    "can": {
+      "feedback": "Öneri hakkında görüş bildirmek",
+      "needs": "Karşılanmayan ihtiyaçları göstermek",
+      "safety": "Erişilebilirlik ve koruma konusunda yol göstermek",
+      "tools": "Kuruluşların kullanacağı araçları biçimlendirmek",
+      "pilot": "İki taraf da kabul ederse gelecekteki bir pilota katılmak"
+    },
+    "none": "Bunu birlikte konuşmak sizi hiçbir şeye bağlamaz."
+  },
+  "founder": {
+    "title": "Basit bir soruyla başladı",
+    "role": "Kurucu",
+    "photo": "Fotoğraf eklenecek",
+    "more": "Kurucu hakkında daha fazlası"
+  },
+  "faq": {
+    "title": "Haklı sorular",
+    "text": "Karara bağlanmamış bir şey varsa bunu söylüyoruz.",
+    "open": "Henüz karar verilmedi",
+    "all": "Tüm soruları okuyun"
+  },
+  "form": {
+    "title": "Bir sohbet başlatın",
+    "text": "Kim olduğunuzu ve neyle ilgilendiğinizi yazın. Yaklaşık iki dakika sürer ve sizi hiçbir şeye bağlamaz.",
+    "after": {
+      "one": "Gönderdiğinizi okur, kişisel olarak yanıtlarız.",
+      "two": "Yazılı ya da görüşerek, hangisini isterseniz öyle konuşuruz.",
+      "three": "Devam edip etmeyeceğimize siz karar verirsiniz."
+    },
+    "or": "Ya da şu adrese yazın",
+    "demoNotice": "Bu form bir tanıtımdır. Yazdığınız hiçbir şey gönderilmez veya saklanmaz.",
+    "organisation": "Kuruluş",
+    "country": "Ülke",
+    "website": "Web sitesi",
+    "contactName": "Adınız",
+    "role": "Göreviniz",
+    "email": "E-posta adresi",
+    "language": "Tercih edilen dil",
+    "interests": "Ne hakkında konuşmak istersiniz?",
+    "interest": {
+      "listing": "Kuruluşumuzun listelenmesi",
+      "events": "Etkinliklerin tanıtımı",
+      "resources": "Kaynak paylaşımı",
+      "enquiries": "Destek başvuruları almak",
+      "community": "Topluluk iş birliği",
+      "pilot": "Bir pilota katılmak",
+      "feedback": "Görüş bildirmek",
+      "international": "Uluslararası iş birlikleri"
+    },
+    "message": "Eklemek istediğiniz başka bir şey",
+    "optional": "isteğe bağlı",
+    "consent": "Bu bilgilerin bu ilgi bildirimini yanıtlamak için kullanılmasını kabul ediyorum.",
+    "privacyDemo": "Tanıtım modunda bilgiler bu tarayıcı sekmesinde kalır ve sekmeyi kapatınca silinir.",
+    "privacyLive": "Bilgileriniz yalnızca size yanıt vermek için kullanılır. Paylaşılmaz ve silinmesini isteyebilirsiniz.",
+    "submit": "Gönder",
+    "submitDemo": "Tanıtımı tamamla",
+    "error": {
+      "organisation": "Kuruluşunuzun adını girin.",
+      "country": "Bir ülke girin.",
+      "website": "example.org gibi bir web adresi girin ya da boş bırakın.",
+      "contactName": "Adınızı girin.",
+      "role": "Görevinizi girin.",
+      "email": "ad@example.org gibi bir e-posta adresi girin.",
+      "interests": "En az bir konu seçin.",
+      "consent": "Yanıt verebilmemiz için kutuyu işaretleyin."
+    },
+    "demoTitle": "Hiçbir şey gönderilmedi",
+    "demoText": "Form çalışıyor ama henüz bir posta kutusuna bağlı değil. Yazdıklarınızın bir kopyasını saklayabilirsiniz.",
+    "sentTitle": "Teşekkürler. Mesajınız gönderildi.",
+    "sentText": "Verdiğiniz e-posta adresine yanıt vereceğiz.",
+    "failedTitle": "Mesajınız gönderilemedi",
+    "failedText": "Yolda bir sorun oldu. Aşağıdan bir kopya saklayıp yeniden deneyin.",
+    "download": "Bir kopya indir",
+    "byEmail": "E-postayla gönder",
+    "again": "Forma dön",
+    "subject": "İlgi bildirimi"
+  },
+  "eventsPage": {
+    "title": "Etkinlikler ve kitaplık",
+    "text": "Kim düzenlerse düzenlesin, her şey tek yerde. Saatler kendi saat diliminizde gösterilir.",
+    "type": "Etkinlik türü",
+    "near": "Ülke",
+    "date": "Ne zaman",
+    "week": "Önümüzdeki 7 gün",
+    "fortnight": "Önümüzdeki 14 gün",
+    "month": "Önümüzdeki 30 gün",
+    "fictional": "Buradaki tüm etkinlikler kurgusal kuruluşların kurgusal örnekleridir.",
+    "count": "{count, plural, =0 {Etkinlik yok} one {# etkinlik} other {# etkinlik}}",
+    "previous": "Önceki ay",
+    "next": "Sonraki ay",
+    "close": "Kapat",
+    "libraryTitle": "Kitaplık",
+    "libraryText": "Bağlantısı olan kayıtlar yayımlayanın sitesindeki aslına götürür. Örnekler işaretlidir.",
+    "collections": "Derlemeler"
+  },
+  "vision": {
+    "title": "Kekeleyen hiç kimsenin yalnız kalmadığı bir dünya.",
+    "text": "Görevimiz, insanlar nerede olursa olsun bilgiye, etkinliklere, akranlara ve desteğe ulaşmayı kolaylaştıran çok dilli bir platformla dünya kekemelik topluluğunu birleştirmek.",
+    "principlesTitle": "Bağlı kaldığımız ilkeler",
+    "principles": {
+      "collaboration": {
+        "name": "Rekabet değil, iş birliği",
+        "text": "Var olan kuruluşları bir araya getirir, emeklerini belirtiriz."
+      },
+      "connection": {
+        "name": "Yerini almak değil, bağlamak",
+        "text": "Dernekler kimliklerini, hizmetlerini ve ilişkilerini korur."
+      },
+      "borders": {
+        "name": "Sınır yok",
+        "text": "Başka bir kıtadaki çevrim içi grup tam aradığınız grup olabilir."
+      },
+      "respect": {
+        "name": "Her deneyim değerlidir",
+        "text": "Kekelemenin tek bir yolu yoktur, buna dair tek bir duygu da. Burada kimsenin düzeltilmesi gerekmez."
+      },
+      "languages": {
+        "name": "Her dil önemlidir",
+        "text": "Önce yerel diller ve kültürler gelir; çeviri bir köprüdür."
+      },
+      "judgement": {
+        "name": "Yargılamadan destek",
+        "text": "İnsanlar istediklerini seçer; hiçbir şey seçmemek de buna dahildir."
+      }
+    },
+    "dayTitle": "Toplulukta bir gün",
+    "dayText": "Beş örnek senaryo. Bunlar tanıklık değildir ve kişiler gerçek değildir."
+  },
+  "appPage": {
+    "safeTitle": "Önce güvenlik",
+    "safeText": "Gerçek bir toplulukta farklı yaşlardan insanlar olabilir. Bunlar gelecekteki bir hizmetin gerekleridir. Henüz yapılmadı ve onaylanmadı.",
+    "safeLink": "Gerçek olan ve canlandırılan",
+    "safe": {
+      "age": "Uygun yaş doğrulamasıyla yaşa uygun deneyimler",
+      "moderation": "Eğitimli moderatörler ve her sohbette bildirme ile engelleme",
+      "messaging": "Yalnızca onayla mesajlaşma, yetişkinlerle çocuklar arasında ise asla",
+      "location": "Hiçbir zaman kesin konum yok",
+      "peers": "Her akran destekçisi için eğitim ve gözetim",
+      "escalation": "Güvenlik kaygısını bildirmek ve acil yardıma ulaşmak için açık adımlar"
+    }
+  },
+  "networkPage": {
+    "correct": "Burada listelenen bir kuruluşu temsil ediyor ve bir şeyin düzeltilmesini ya da kaldırılmasını istiyorsanız bize ulaşın."
+  },
+  "charitiesPage": {
+    "phoneTitle": "İnsanların göreceği de bu",
+    "phoneText": "Telefon ve panel aynı örnek verileri paylaşır. Yukarıda bir etkinlik yayımlayın, sonra burada Etkinlikler altında bulun."
+  },
+  "contactPage": {
+    "title": "Bize ulaşın",
+    "text": "Bu küçük, bağımsız bir girişim. Mesajları kurucusu okur.",
+    "charity": "Bir dernekte çalışıyorsunuz",
+    "charityText": "Başlamak için en iyi yer ilgi bildirim formudur.",
+    "charityCta": "İlginizi bildirin",
+    "write": "Yazmayı tercih ediyorsunuz",
+    "noEmail": "Yakında burada bir e-posta adresi yayımlanacak.",
+    "support": "Destek arıyorsunuz",
+    "supportText": "Platform henüz çalışmıyor, bu yüzden kendimiz destek veremiyoruz. Listede size yardımcı olabilecek kuruluşlar var.",
+    "supportCta": "Listeye bakın",
+    "urgent": "Durum acil",
+    "urgentText": "Bu site bir acil yardım hizmeti değildir. Acil durumda bulunduğunuz yerin acil numarasını arayın."
+  },
+  "photos": {
+    "note": "Temsilî fotoğraf",
+    "laugh": "Yerde oturup birlikte gülen iki kişi, arkalarında kitap okuyan bir üçüncü",
+    "dawn": "Birbirine sarılmış gün doğumunu izleyen dört arkadaş",
+    "table": "Birkaç dilde hoş geldiniz yazan bir masada yemeği paylaşan eller",
+    "hands": "Yakın oturup konuşan iki kişi, elleri kavuşmuş",
+    "friends": "Taş duvarın üstünde gülen üç arkadaş, arkalarında sisli bir orman"
+  },
+  "directory": {
+    "title": "Destek bulun, <a>ülke ülke.</a>",
+    "text": "Kuruluşlarını ve onlara nasıl ulaşacağınızı görmek için bir ülke seçin.",
+    "search": "Ülke veya kuruluş arayın",
+    "all": "Tüm ülkeler",
+    "profile": "Profili gör",
+    "contact": "İletişim",
+    "email": "E-posta",
+    "phone": "Telefon",
+    "helpline": "Yardım hattı",
+    "address": "Adres",
+    "form": "İletişim formu",
+    "openForm": "Formu aç",
+    "about": "Kuruluş hakkında",
+    "noContact": "Kuruluşun kendisinden doğrulayabildiğimiz bir iletişim bilgisi yok.",
+    "checked": "Herkese açık bilgiler, Ocak 2027’de kontrol edildi.",
+    "more": "Diğerleri: {place}",
+    "none": "Bu aramaya uyan bir şey yok.",
+    "correctLink": "Düzeltme isteyin",
+    "map": "Haritada görün"
+  }
+}

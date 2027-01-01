@@ -70,7 +70,7 @@ Website text is in `src/messages/site`, app text in `src/messages/app`, one file
 
 | Real | Simulated |
 | --- | --- |
-| The website, in nine languages (draft translations) | Members, conversations, messages and peer supporters |
+| The website, in fifteen languages (draft translations) | Members, conversations, messages and peer supporters |
 | The map, and real organisations listed from public information with their source | Eleven fictional organisations with full sample profiles |
 | Search, filters and calendar downloads | All events |
 | Links to resources on their publishers' websites | Support matching and enquiries, which go nowhere |

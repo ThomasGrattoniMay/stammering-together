@@ -1,0 +1,491 @@
+{
+  "common": {
+    "skip": "Vai al contenuto",
+    "englishOnly": "Questa parte per ora è disponibile solo in inglese.",
+    "seeInApp": "Guardalo nell’app"
+  },
+  "nav": {
+    "main": "Principale",
+    "vision": "La nostra visione",
+    "app": "Esplora l’app",
+    "network": "Rete globale",
+    "charities": "Per le associazioni",
+    "about": "Chi siamo",
+    "events": "Eventi e biblioteca",
+    "faq": "Domande",
+    "contact": "Contatti",
+    "involved": "Partecipa",
+    "demo": "Informazioni su questa demo",
+    "cta": "Diventa partner fondatore",
+    "open": "Apri il menu",
+    "close": "Chiudi il menu",
+    "language": "Lingua",
+    "theme": "Chiaro o scuro"
+  },
+  "footer": {
+    "nav": "Piè di pagina",
+    "line": "Una piattaforma. Molte organizzazioni. Una comunità globale.",
+    "notice": "Questo sito presenta una piattaforma proposta. Non è un ente registrato, nessuna organizzazione ha ancora aderito e l’app non è in funzione. Persone, messaggi, eventi e dati mostrati nelle dimostrazioni sono inventati. Le organizzazioni reali sono elencate solo in base a informazioni pubbliche."
+  },
+  "phone": {
+    "label": "Dimostrazione interattiva dell’app",
+    "demo": "Dimostrazione, dati di esempio",
+    "reset": "Ricomincia",
+    "expand": "Apri a schermo intero",
+    "close": "Chiudi l’app"
+  },
+  "hero": {
+    "label": "Un’iniziativa per la comunità mondiale della balbuzie",
+    "title": "Unire il mondo della <a>balbuzie.</a>",
+    "text": "Immagina un unico luogo in cui chi balbetta può trovare sostegno, conoscere altre persone e scoprire il lavoro delle associazioni di tutto il mondo. Stiamo costruendo una piattaforma per renderlo possibile.",
+    "cta": "Diventa partner fondatore",
+    "cta2": "Esplora l’app",
+    "note": "Un’iniziativa indipendente in cerca di associazioni fondatrici.",
+    "languages": "Scegli la lingua dell’app",
+    "languagesHint": "Tocca un saluto. L’app cambia lingua."
+  },
+  "mission": {
+    "statement": "Il luogo in cui vivi, la lingua che parli e la tua situazione non dovrebbero decidere se puoi trovare sostegno, o trovarci a vicenda.",
+    "one": "In tutto il mondo associazioni e gruppi di auto-aiuto svolgono già questo lavoro con grande cura. Dall’esterno, molto è difficile da trovare.",
+    "two": "Vogliamo riunire questo lavoro in un’unica piattaforma multilingue, perché più persone scoprano ciò che già esiste."
+  },
+  "challenge": {
+    "title": "Il sostegno esiste. Trovarlo dovrebbe essere più facile.",
+    "text": "Un gruppo qui, un opuscolo là, un video condiviso una volta in chat. Le informazioni utili sono sparse tra molti siti, lingue e paesi, e quasi tutti ne vedono solo una piccola parte.",
+    "evidence": "La balbuzie è comune. Il <link>servizio sanitario britannico (NHS) stima</link> che riguardi circa 1 adulto su 50 e che circa 1 bambino piccolo su 12 attraversi una fase di balbuzie.",
+    "toggle": "Confronta",
+    "today": "Oggi",
+    "together": "Insieme",
+    "todayNote": "Un esempio di dove una persona potrebbe dover cercare.",
+    "togetherNote": "Le stesse sette cose, ognuna ancora dell’organizzazione che l’ha creata.",
+    "slips": {
+      "group": {
+        "what": "Gruppo serale, secondo martedì",
+        "where": "Sul sito di un’associazione"
+      },
+      "leaflet": {
+        "what": "Opuscolo per insegnanti",
+        "where": "Nella sala d’attesa di uno studio"
+      },
+      "post": {
+        "what": "Laboratorio sui colloqui di lavoro",
+        "where": "In un post sui social"
+      },
+      "newsletter": {
+        "what": "Fine settimana per famiglie, ultimi posti",
+        "where": "In una newsletter per i soci"
+      },
+      "chat": {
+        "what": "«Qualcuno conosce un gruppo in arabo?»",
+        "where": "In una chat privata"
+      },
+      "pdf": {
+        "what": "Guida per genitori, in francese",
+        "where": "In un PDF, pagina 14"
+      },
+      "talk": {
+        "what": "Incontro con studenti che balbettano",
+        "where": "Su un canale video"
+      }
+    }
+  },
+  "model": {
+    "title": "Ognuno mantiene il proprio posto. Noi costruiamo <a>il tavolo.</a>",
+    "text": "Riunendo le organizzazioni esistenti possiamo rendere il loro lavoro comune più facile da trovare, più accessibile e più connesso.",
+    "centre": "Un luogo comune in cui farsi trovare",
+    "alt": "Un tavolo rotondo visto dall’alto. Intorno siedono organizzazioni, eventi, risorse, servizi, persone che balbettano, famiglie e pari. La piattaforma condivisa è il tavolo al centro.",
+    "seats": {
+      "organisations": {
+        "name": "Associazioni e organizzazioni",
+        "short": "Associazioni",
+        "text": "Portano competenza, fiducia e anni di lavoro. Mantengono nome, indipendenza, sito e comunità."
+      },
+      "events": {
+        "name": "Eventi",
+        "short": "Eventi",
+        "text": "Inseriti una sola volta da chi li organizza, poi mostrati a chi parla quella lingua, nel proprio fuso orario."
+      },
+      "resources": {
+        "name": "Articoli e guide",
+        "short": "Guide",
+        "text": "Restano sul sito di chi li pubblica. La piattaforma aiuta a trovarli e porta lì i lettori."
+      },
+      "services": {
+        "name": "Servizi di sostegno",
+        "short": "Sostegno",
+        "text": "Ogni organizzazione decide cosa offrire e se accettare richieste. Nulla viene condiviso senza consenso."
+      },
+      "people": {
+        "name": "Persone che balbettano",
+        "short": "Persone",
+        "text": "Cercano ciò che desiderano, nella lingua che preferiscono, senza bisogno di un account."
+      },
+      "families": {
+        "name": "Famiglie",
+        "short": "Famiglie",
+        "text": "Trovano informazioni chiare e altri genitori che si sono fatti le stesse domande."
+      },
+      "peers": {
+        "name": "Contatti tra pari",
+        "short": "Pari",
+        "text": "Persone con un’esperienza da condividere e persone che vorrebbero ascoltarla, in contatto solo se entrambe sono d’accordo."
+      }
+    }
+  },
+  "map": {
+    "title": "Il buon lavoro si fa in <a>ogni continente.</a>",
+    "text": "L’ambizione è collegare organizzazioni di paesi, lingue e comunità diverse. Questa mappa parte da ciò che è già pubblico e mostra come potrebbe essere una rete più completa.",
+    "search": "Cerca per nome, città o paese",
+    "count": "{count, plural, =0 {Nessuna organizzazione} one {# organizzazione} other {# organizzazioni}}",
+    "results": "Organizzazioni",
+    "view": "Vista",
+    "back": "Tutte le organizzazioni",
+    "where": "Dove",
+    "country": "Paese",
+    "status": "Stato della scheda",
+    "type": "Tipo di organizzazione",
+    "meeting": "Come si incontrano",
+    "google": "Apri in Google Maps",
+    "legend": {
+      "confirmed": "Ha accettato per iscritto di partecipare. Per ora nessuna.",
+      "listed": "Un’organizzazione reale, mostrata in base a informazioni pubbliche. Non è partner e non implica alcun sostegno.",
+      "illustrative": "Inventata, per mostrare come potrebbe essere un profilo completo."
+    },
+    "more": "Apri l’elenco completo",
+    "pick": "Scegli un’organizzazione per vederla su Google Maps"
+  },
+  "tour": {
+    "title": "Fai un giro nell’app",
+    "text": "Tutto sul telefono funziona. Esploralo da solo o lascia che la visita ti mostri sei punti di partenza.",
+    "play": "Avvia la visita",
+    "pause": "Pausa",
+    "steps": {
+      "discover": {
+        "name": "Scopri le associazioni",
+        "text": "Cerca per paese, lingua o tipo di sostegno, in elenco o sulla mappa."
+      },
+      "events": {
+        "name": "Esplora gli eventi",
+        "text": "Vedi l’ora dell’organizzatore e la tua, il costo e quanto è accessibile."
+      },
+      "library": {
+        "name": "Trova informazioni",
+        "text": "Raccolte per genitori, studenti e chi lavora, collegate alla fonte originale."
+      },
+      "community": {
+        "name": "Entra nella comunità",
+        "text": "Conversazioni senza numero di follower né punteggi di popolarità."
+      },
+      "support": {
+        "name": "Chiedi sostegno",
+        "text": "Sette brevi domande, motivi chiari per ogni proposta e il consenso prima di condividere qualsiasi cosa."
+      },
+      "languages": {
+        "name": "Comunica tra lingue diverse",
+        "text": "Leggi un messaggio nella lingua in cui è stato scritto o chiedi una traduzione."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Un solo calendario, curato da <a>molte mani.</a>",
+    "text": "Basta controllare decine di siti e newsletter. Ogni organizzazione aggiunge i propri eventi e tutti possono trovarli.",
+    "fictional": "Eventi di esempio di organizzazioni inventate.",
+    "all": "Tutti gli eventi e il calendario",
+    "libraryTitle": "Una biblioteca che rimanda alla fonte",
+    "libraryText": "Questi link sono reali. Ognuno porta all’organizzazione che ha scritto il testo, perché il suo lavoro va letto con le sue parole."
+  },
+  "communityHome": {
+    "title": "Essere capiti, senza dover spiegare",
+    "text": "Le persone raccontano com’è una giornata qualunque, si fanno domande e non sono sempre d’accordo, con gentilezza. Alcune seguono una terapia, altre no. C’è posto per tutte.",
+    "fictional": "Una conversazione inventata, scritta per questa dimostrazione.",
+    "peerTitle": "È sempre chiaro con chi parli",
+    "peerText": "I sostenitori tra pari offrono la propria esperienza. Non sono terapisti, e l’app non lascia mai confondere le due cose.",
+    "roles": {
+      "member": "Chiunque partecipi",
+      "peer": "Condivide la propria esperienza",
+      "mentor": "Ha completato una formazione con un’organizzazione",
+      "charity": "Parla a nome di un’organizzazione",
+      "professional": "Ha un titolo professionale pertinente"
+    }
+  },
+  "supportHome": {
+    "title": "Dal trovare all’essere aiutati",
+    "text": "Poche domande, senza fretta, portano alle organizzazioni adatte, con il motivo di ogni proposta. La persona ne sceglie una, o nessuna.",
+    "cta": "Prova il percorso di sostegno",
+    "choose": "Decidi tu che cosa condividere",
+    "receipt": "Che cosa vedrebbe l’organizzazione",
+    "nothing": "Proprio nulla",
+    "withdraw": "In un servizio reale potresti ritirarlo in qualsiasi momento.",
+    "share": {
+      "need": {
+        "label": "Che cosa aiuterebbe",
+        "value": "Entrare in un gruppo"
+      },
+      "language": {
+        "label": "Lingua",
+        "value": "Portoghese"
+      },
+      "region": {
+        "label": "Area geografica",
+        "value": "America del Sud"
+      },
+      "age": {
+        "label": "Fascia d’età",
+        "value": "Adulto"
+      },
+      "contact": {
+        "label": "Come rispondere",
+        "value": "Per messaggio"
+      },
+      "name": {
+        "label": "Nome",
+        "value": "Nome di esempio"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Non tradotta dopo. Multilingue fin dall’inizio.",
+    "text": "Scegli una lingua e leggi la stessa promessa. Il sito e l’app funzionano in quindici lingue, e se ne possono aggiungere altre.",
+    "choose": "Mostra in",
+    "note": "Queste traduzioni sono bozze da far rivedere a chi parla ciascuna lingua. Le informazioni cliniche, sul consenso e sulla tutela sarebbero sempre controllate da una persona prima della pubblicazione."
+  },
+  "benefits": {
+    "title": "Il vostro lavoro. Più lontano. Una <a>comunità globale</a> più forte.",
+    "text": "Le organizzazioni per la balbuzie offrono già in tutto il mondo sostegno, risorse e opportunità preziose. La nostra ambizione è riunire questo lavoro in un’unica piattaforma accessibile, per aiutare più persone a scoprire il sostegno che già esiste.",
+    "gainTitle": "Che cosa potrebbe offrire la partecipazione",
+    "gain": {
+      "visible": {
+        "name": "Farsi trovare più facilmente",
+        "text": "Chi cerca nella vostra lingua o vicino a voi potrebbe trovarvi senza conoscere già il vostro nome."
+      },
+      "events": {
+        "name": "Riempire la sala",
+        "text": "Aggiungete un evento una volta sola: compare nel calendario comune, a chi vi segue e nella ricerca."
+      },
+      "reach": {
+        "name": "Essere letti di più",
+        "text": "Le vostre guide restano sul vostro sito e raggiungono lettori a cui la newsletter non arriva."
+      },
+      "enquiries": {
+        "name": "Ricevere richieste più preparate",
+        "text": "Le persone arrivano sapendo che cosa offrite e avendo accettato di condividere la loro domanda con voi."
+      },
+      "learn": {
+        "name": "Lavorare con altri",
+        "text": "Incontrate organizzazioni con le stesse domande e preparate insieme campagne o eventi."
+      }
+    },
+    "notTitle": "Che cosa non significherebbe",
+    "not": {
+      "independence": "Rinunciare alla vostra indipendenza o identità",
+      "website": "Sostituire il vostro sito",
+      "ownership": "Perdere la proprietà delle vostre risorse",
+      "services": "Cedere il controllo dei vostri servizi",
+      "data": "Condividere automaticamente informazioni riservate",
+      "money": "Assumere un impegno economico"
+    },
+    "honest": "Non possiamo promettere più pubblico, fondi o un certo numero di richieste, e non faremo finta di poterlo fare."
+  },
+  "dashboard": {
+    "title": "La vostra organizzazione, nelle vostre mani",
+    "text": "Questa è una dimostrazione funzionante di ciò che un’associazione partecipante potrebbe gestire. Create un evento e apparirà nel telefono di questa pagina.",
+    "englishOnly": "Questa dimostrazione per ora è disponibile solo in inglese.",
+    "cta": "Prova il pannello"
+  },
+  "invitation": {
+    "title": "Aiutaci a dare forma al futuro del sostegno alla balbuzie nel mondo.",
+    "text": "Non è stato ancora confermato alcun partner fondatore. È proprio il senso di questo invito: progettare la piattaforma con le organizzazioni che conoscono meglio questa comunità.",
+    "cta": "Manifesta interesse",
+    "cta2": "Che cosa significa per le associazioni",
+    "can": {
+      "feedback": "Dare un parere sulla proposta",
+      "needs": "Segnalare bisogni senza risposta",
+      "safety": "Consigliare su accessibilità e tutela",
+      "tools": "Dare forma agli strumenti per le organizzazioni",
+      "pilot": "Partecipare a un futuro progetto pilota, se entrambe le parti sono d’accordo"
+    },
+    "none": "Parlarne insieme non vi impegna a nulla."
+  },
+  "founder": {
+    "title": "Tutto è iniziato con una semplice domanda",
+    "role": "Fondatore",
+    "photo": "Fotografia in arrivo",
+    "more": "Di più sul fondatore"
+  },
+  "faq": {
+    "title": "Domande legittime",
+    "text": "Se qualcosa non è stato deciso, lo diciamo.",
+    "open": "Non ancora deciso",
+    "all": "Leggi tutte le domande"
+  },
+  "form": {
+    "title": "Iniziamo a parlarne",
+    "text": "Dicci chi sei e che cosa ti interessa. Bastano circa due minuti e non ti impegna a nulla.",
+    "after": {
+      "one": "Leggiamo ciò che invii e rispondiamo di persona.",
+      "two": "Parliamo, per iscritto o in chiamata, come preferisci.",
+      "three": "Decidi tu se andare avanti."
+    },
+    "or": "Oppure scrivi a",
+    "demoNotice": "Questo modulo è una dimostrazione. Nulla di ciò che scrivi viene inviato o conservato.",
+    "organisation": "Organizzazione",
+    "country": "Paese",
+    "website": "Sito web",
+    "contactName": "Il tuo nome",
+    "role": "Il tuo ruolo",
+    "email": "Indirizzo e-mail",
+    "language": "Lingua preferita",
+    "interests": "Di che cosa vorresti parlare?",
+    "interest": {
+      "listing": "Inserire la nostra organizzazione",
+      "events": "Promuovere eventi",
+      "resources": "Condividere risorse",
+      "enquiries": "Ricevere richieste di sostegno",
+      "community": "Collaborazione con la comunità",
+      "pilot": "Partecipare a un progetto pilota",
+      "feedback": "Dare un parere",
+      "international": "Collaborazioni internazionali"
+    },
+    "message": "Altro che vorresti aggiungere",
+    "optional": "facoltativo",
+    "consent": "Accetto che questi dati siano usati per rispondere a questa manifestazione di interesse.",
+    "privacyDemo": "In modalità dimostrazione i dati restano in questa scheda del browser e spariscono quando la chiudi.",
+    "privacyLive": "I tuoi dati servono solo per risponderti. Non vengono condivisi e puoi chiederne la cancellazione.",
+    "submit": "Invia",
+    "submitDemo": "Completa la dimostrazione",
+    "error": {
+      "organisation": "Inserisci il nome della tua organizzazione.",
+      "country": "Inserisci un paese.",
+      "website": "Inserisci un indirizzo web come example.org o lascia vuoto.",
+      "contactName": "Inserisci il tuo nome.",
+      "role": "Inserisci il tuo ruolo.",
+      "email": "Inserisci un indirizzo e-mail come nome@example.org.",
+      "interests": "Scegli almeno un argomento.",
+      "consent": "Spunta la casella perché possiamo rispondere."
+    },
+    "demoTitle": "Non è stato inviato nulla",
+    "demoText": "Il modulo funziona, ma non è ancora collegato a una casella di posta. Puoi conservare una copia di ciò che hai scritto.",
+    "sentTitle": "Grazie. Il tuo messaggio è stato inviato.",
+    "sentText": "Risponderemo all’indirizzo e-mail che hai indicato.",
+    "failedTitle": "Il tuo messaggio non è stato inviato",
+    "failedText": "Qualcosa è andato storto. Conserva una copia qui sotto e riprova.",
+    "download": "Scarica una copia",
+    "byEmail": "Invia per e-mail",
+    "again": "Torna al modulo",
+    "subject": "Manifestazione di interesse"
+  },
+  "eventsPage": {
+    "title": "Eventi e biblioteca",
+    "text": "Tutto in un solo posto, chiunque lo organizzi. Gli orari sono nel tuo fuso orario.",
+    "type": "Tipo di evento",
+    "near": "Paese",
+    "date": "Quando",
+    "week": "Prossimi 7 giorni",
+    "fortnight": "Prossimi 14 giorni",
+    "month": "Prossimi 30 giorni",
+    "fictional": "Tutti gli eventi qui sono esempi inventati di organizzazioni inventate.",
+    "count": "{count, plural, =0 {Nessun evento} one {# evento} other {# eventi}}",
+    "previous": "Mese precedente",
+    "next": "Mese successivo",
+    "close": "Chiudi",
+    "libraryTitle": "La biblioteca",
+    "libraryText": "Le voci con un link portano all’originale sul sito di chi lo ha pubblicato. Gli esempi sono segnalati.",
+    "collections": "Raccolte"
+  },
+  "vision": {
+    "title": "Un mondo in cui nessuno che balbetta sia isolato.",
+    "text": "La nostra missione è unire la comunità mondiale della balbuzie con una piattaforma multilingue che renda più facile raggiungere informazioni, eventi, contatti tra pari e sostegno, ovunque ci si trovi.",
+    "principlesTitle": "I nostri principi",
+    "principles": {
+      "collaboration": {
+        "name": "Collaborazione, non competizione",
+        "text": "Riuniamo organizzazioni esistenti e riconosciamo il loro lavoro."
+      },
+      "connection": {
+        "name": "Connessione, non sostituzione",
+        "text": "Le associazioni mantengono identità, servizi e relazioni."
+      },
+      "borders": {
+        "name": "Senza confini",
+        "text": "Un gruppo online in un altro continente può essere proprio quello giusto."
+      },
+      "respect": {
+        "name": "Ogni esperienza conta",
+        "text": "Non c’è un solo modo di balbettare né un solo modo di viverlo. Qui nessuno ha bisogno di essere aggiustato."
+      },
+      "languages": {
+        "name": "Ogni lingua conta",
+        "text": "Lingue e culture locali vengono prima, con la traduzione come ponte."
+      },
+      "judgement": {
+        "name": "Sostegno senza giudizio",
+        "text": "Ognuno sceglie ciò che vuole, anche niente."
+      }
+    },
+    "dayTitle": "Una giornata nella comunità",
+    "dayText": "Cinque scenari illustrativi. Non sono testimonianze e le persone non sono reali."
+  },
+  "appPage": {
+    "safeTitle": "La sicurezza viene prima di tutto",
+    "safeText": "Una comunità attiva potrebbe includere persone di età diverse. Questi sono requisiti per un servizio futuro. Non sono ancora stati realizzati né approvati.",
+    "safeLink": "Che cosa è reale e che cosa è simulato",
+    "safe": {
+      "age": "Esperienze adatte all’età, con una verifica dell’età adeguata",
+      "moderation": "Moderatori formati, con segnalazione e blocco in ogni conversazione",
+      "messaging": "Messaggi solo con il consenso, e mai tra adulti e minori",
+      "location": "Mai posizioni precise",
+      "peers": "Formazione e supervisione per ogni sostenitore tra pari",
+      "escalation": "Passaggi chiari per segnalare un problema di tutela e per ottenere aiuto urgente"
+    }
+  },
+  "networkPage": {
+    "correct": "Se rappresenti un’organizzazione presente qui e vuoi correggere o rimuovere qualcosa, contattaci."
+  },
+  "charitiesPage": {
+    "phoneTitle": "Ed ecco che cosa vedrebbero le persone",
+    "phoneText": "Il telefono e il pannello condividono gli stessi dati di esempio. Pubblica un evento qui sopra, poi trovalo qui in Eventi."
+  },
+  "contactPage": {
+    "title": "Contattaci",
+    "text": "È una piccola iniziativa indipendente. I messaggi sono letti dal fondatore.",
+    "charity": "Lavori con un’associazione",
+    "charityText": "Il modulo di manifestazione di interesse è il punto migliore da cui iniziare.",
+    "charityCta": "Manifesta interesse",
+    "write": "Preferisci scrivere",
+    "noEmail": "Presto sarà pubblicato qui un indirizzo e-mail.",
+    "support": "Cerchi sostegno",
+    "supportText": "La piattaforma non è ancora attiva, quindi non possiamo offrire sostegno direttamente. L’elenco riporta organizzazioni che potrebbero aiutarti.",
+    "supportCta": "Vedi l’elenco",
+    "urgent": "È urgente",
+    "urgentText": "Questo sito non è un servizio di emergenza. In caso di emergenza, chiama il numero di emergenza del luogo in cui ti trovi."
+  },
+  "photos": {
+    "note": "Fotografia illustrativa",
+    "laugh": "Due persone sedute sul pavimento ridono insieme mentre una terza legge dietro di loro",
+    "dawn": "Quattro amici abbracciati guardano l’alba",
+    "table": "Mani che condividono un pasto a una tavola con la parola benvenuto scritta in più lingue",
+    "hands": "Due persone sedute vicine in conversazione, con le mani giunte",
+    "friends": "Tre amici ridono su un muretto di pietra, con un bosco nella nebbia alle spalle"
+  },
+  "directory": {
+    "title": "Trova sostegno, <a>paese per paese.</a>",
+    "text": "Scegli un paese per vedere le sue organizzazioni e come contattarle.",
+    "search": "Cerca un paese o un’organizzazione",
+    "all": "Tutti i paesi",
+    "profile": "Vedi il profilo",
+    "contact": "Contatti",
+    "email": "E-mail",
+    "phone": "Telefono",
+    "helpline": "Linea di ascolto",
+    "address": "Indirizzo",
+    "form": "Modulo di contatto",
+    "openForm": "Apri il modulo",
+    "about": "Sull’organizzazione",
+    "noContact": "Nessun contatto che abbiamo potuto confermare con l’organizzazione stessa.",
+    "checked": "Dati pubblici, verificati a gennaio 2027.",
+    "more": "Altre: {place}",
+    "none": "Nessun risultato per questa ricerca.",
+    "correctLink": "Chiedi una correzione",
+    "map": "Vedile sulla mappa"
+  }
+}

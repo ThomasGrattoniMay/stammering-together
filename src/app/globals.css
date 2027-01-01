@@ -106,8 +106,8 @@
   --color-clay-soft: var(--clay-soft);
   --color-clay-ink: var(--clay-ink);
   --color-line: var(--line);
-  --font-sans: var(--font-geist), var(--font-arabic), var(--font-devanagari), "PingFang SC", "Hiragino Sans", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif;
-  --font-serif: var(--font-news), var(--font-arabic), var(--font-devanagari), "Songti SC", "Hiragino Mincho ProN", "Noto Serif CJK SC", serif;
+  --font-sans: var(--font-geist), var(--font-arabic), var(--font-devanagari), var(--font-bengali), "PingFang SC", "Hiragino Sans", "Noto Sans CJK SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-serif: var(--font-news), var(--font-arabic), var(--font-devanagari), var(--font-bengali), "Songti SC", "Hiragino Mincho ProN", "Noto Serif CJK SC", serif;
 }
 
 /* ---------------------------------------------------------------- Base --- */
@@ -127,7 +127,7 @@
 .accent { font-family: var(--font-serif); font-style: italic; letter-spacing: -0.04em; color: var(--accent-ink); }
 .theme-moon, :root[data-theme="light"] .theme-sun { display: none; }
 :root[data-theme="light"] .theme-moon { display: block; }
-:is(:lang(ar), :lang(hi), :lang(zh), :lang(ja)) .accent { font-style: normal; font-weight: inherit; letter-spacing: 0; }
+:is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(zh), :lang(ja)) .accent { font-style: normal; font-weight: inherit; letter-spacing: 0; }
 :lang(en) .accent { font-style: italic; }
 
 /* ---------------------------------------------------------------- Type --- */
@@ -143,11 +143,11 @@
   .lead { font-size: clamp(1.1rem, 1.02rem + 0.35vw, 1.3rem); line-height: 1.55; color: var(--charcoal); text-wrap: pretty; }
   .prose-serif { font-family: var(--font-serif); font-size: clamp(1.25rem, 1.1rem + 0.6vw, 1.6rem); line-height: 1.5; text-wrap: pretty; }
   :is(.display, .h1, .h2, .h3) { overflow-wrap: break-word; }
-  @media (max-width: 480px) { :lang(de) :is(.display, .h1, .h2) { hyphens: auto; } }
-  :is(:lang(ar), :lang(hi)) :is(.display, .h1, .h2, .h3, .statement) { letter-spacing: 0; line-height: 1.25; font-weight: 500; }
-  :is(:lang(ar), :lang(hi), :lang(zh), :lang(ja)) .display { font-size: clamp(2.5rem, 1.3rem + 3.9vw, 5.2rem); }
+  @media (max-width: 480px) { :is(:lang(de), :lang(nl), :lang(pl), :lang(tr)) :is(.display, .h1, .h2) { hyphens: auto; } }
+  :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn)) :is(.display, .h1, .h2, .h3, .statement) { letter-spacing: 0; line-height: 1.25; font-weight: 500; }
+  :is(:lang(ar), :lang(ur), :lang(hi), :lang(bn), :lang(zh), :lang(ja)) .display { font-size: clamp(2.5rem, 1.3rem + 3.9vw, 5.2rem); }
   :is(:lang(zh), :lang(ja)) :is(.display, .h1, .h2, .h3, .statement) { letter-spacing: -0.01em; line-height: 1.25; font-weight: 400; word-break: auto-phrase; overflow-wrap: anywhere; }
-  :is(:lang(de), :lang(fr), :lang(es), :lang(pt)) .display { font-size: clamp(2.6rem, 1.3rem + 4.3vw, 5.7rem); }
+  :is(:lang(de), :lang(fr), :lang(es), :lang(pt), :lang(it), :lang(nl), :lang(pl), :lang(tr)) .display { font-size: clamp(2.6rem, 1.3rem + 4.3vw, 5.7rem); }
 
   .btn { display: inline-flex; min-height: 3.25rem; align-items: center; justify-content: center; gap: 0.6rem; border-radius: 2px; padding: 0.85rem 1.75rem; font-size: 0.97rem; line-height: 1.2; font-weight: 500; letter-spacing: 0.005em; transition: background-color 0.18s, border-color 0.18s, color 0.18s; }
   .btn-ink { background: var(--solid); color: var(--on-solid); }
@@ -283,4 +283,4 @@
   .hero .btn { min-height: 2.75rem; padding-block: 0.5rem; }
   .hero .lead + div { margin-top: 1.25rem; }
 }
-:lang(ar) .hero .display { max-width: 9em; }
+:is(:lang(ar), :lang(ur)) .hero .display { max-width: 9em; }

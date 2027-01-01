@@ -161,6 +161,7 @@ export function SupportPreview() {
 }
 
 const taglines: Record<Locale, string> = {
+  it: "Una piattaforma. Molte organizzazioni. Una comunità globale.", nl: "Eén platform. Veel organisaties. Eén wereldwijde gemeenschap.", pl: "Jedna platforma. Wiele organizacji. Jedna światowa społeczność.", tr: "Tek platform. Birçok kuruluş. Tek bir küresel topluluk.", ur: "ایک پلیٹ فارم۔ بہت سی تنظیمیں۔ ایک عالمی برادری۔", bn: "একটি মঞ্চ। বহু সংগঠন। একটি বিশ্ব সম্প্রদায়।",
   en: "One platform. Many organisations. One global community.", fr: "Une plateforme. De nombreuses organisations. Une communauté mondiale.", es: "Una plataforma. Muchas organizaciones. Una comunidad mundial.",
   pt: "Uma plataforma. Muitas organizações. Uma comunidade global.", de: "Eine Plattform. Viele Organisationen. Eine weltweite Gemeinschaft.", hi: "एक मंच। अनेक संगठन। एक वैश्विक समुदाय।", ar: "منصة واحدة. منظمات كثيرة. مجتمع عالمي واحد.",
   zh: "一个平台，众多组织，一个全球社区。", ja: "ひとつの場に、たくさんの団体。世界でひとつのコミュニティ。",

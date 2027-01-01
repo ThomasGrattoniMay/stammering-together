@@ -12,7 +12,7 @@ Things only you can settle. The first group matters before you show the site to 
 - [ ] **Real organisations.** They are listed from public information, labelled as not being partners. Decide whether to keep them, contact them first, or show only the fictional examples. Answer removal requests quickly.
 - [ ] **Logos.** Profiles show initials, because a logo suggests a partnership and usually needs permission. Ask each organisation, then add its file (see README).
 - [ ] **Organisation details.** Names, emails and phone numbers were checked in January 2027. Ask each organisation to confirm its own profile. Some are known only by name.
-- [ ] **Translations.** All eight are drafts that no speaker has reviewed. Ask someone who stammers, in each language, especially about the words for stammering itself.
+- [ ] **Translations.** All fourteen are drafts that no speaker has reviewed. Ask someone who stammers, in each language, especially about the words for stammering itself.
 - [ ] **Google Maps.** The map has two tabs: Google's free frame, one place at a time, and OpenStreetMap with every pin. All pins on Google's map at once need your own key and billing account. Google receives visitors' IP addresses when a map loads, so mention it in the privacy notice.
 - [ ] **Search engines.** The site asks not to be listed until you set `NEXT_PUBLIC_ALLOW_INDEXING` to `true`.
 - [ ] **Accessibility statement.** Automated checks pass. They do not replace testing with screen reader users and with people who stammer.

@@ -65,7 +65,7 @@ test.describe("languages", () => {
     await expect(page.locator("html")).toHaveAttribute("dir", "rtl");
     await expect(page.locator("html")).toHaveAttribute("lang", "ar");
   });
-  for (const locale of ["fr", "es", "pt", "de", "hi", "ar", "zh", "ja"]) test(`${locale} home page is translated and fits a small phone`, async ({ page }) => {
+  for (const locale of ["fr", "es", "pt", "de", "it", "nl", "pl", "tr", "ar", "ur", "hi", "bn", "zh", "ja"]) test(`${locale} home page is translated and fits a small phone`, async ({ page }) => {
     await page.setViewportSize({ width: 360, height: 740 });
     await page.goto(at(locale));
     await expect(page.locator("h1")).not.toContainText("Connecting");
