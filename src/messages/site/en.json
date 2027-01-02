@@ -579,5 +579,22 @@
     "none": "Nothing matches that search.",
     "correctLink": "Ask for a correction",
     "map": "See them on the map"
+  },
+  "voices": {
+    "title": "Many voices. <a>One community.</a>",
+    "experiences": "Different experiences.",
+    "countries": "Different countries.",
+    "languages": "Different languages.",
+    "shared": "One shared community.",
+    "hint": "Choose a person to hear from them.",
+    "note": "Fictional people. Illustrative photographs.",
+    "invite": "Every voice has a story. We’d love to hear yours.",
+    "inviteText": "Sharing stories is planned for the future. Nobody’s words or photograph would appear without their clear consent, and they could change or remove them at any time.",
+    "inviteCta": "See how sharing could work",
+    "read": "Read {name}’s story",
+    "close": "Back to everyone",
+    "previous": "Previous person",
+    "next": "Next person",
+    "alt": "Photographs of eleven people whose faces cannot be recognised. They come together in a ring, like the StamConnect logo, with one place left open."
   }
 }

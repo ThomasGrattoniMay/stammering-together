@@ -497,5 +497,22 @@
     "none": "Keine Treffer für diese Suche.",
     "correctLink": "Um eine Korrektur bitten",
     "map": "Auf der Karte ansehen"
+  },
+  "voices": {
+    "title": "Viele Stimmen. <a>Eine Gemeinschaft.</a>",
+    "experiences": "Verschiedene Erfahrungen.",
+    "countries": "Verschiedene Länder.",
+    "languages": "Verschiedene Sprachen.",
+    "shared": "Eine gemeinsame Welt.",
+    "hint": "Wählen Sie eine Person und hören Sie ihr zu.",
+    "note": "Erfundene Personen. Symbolfotos.",
+    "invite": "Jede Stimme hat eine Geschichte. Wir würden gern Ihre hören.",
+    "inviteText": "Das Teilen von Geschichten ist für die Zukunft geplant. Worte oder Fotos einer Person würden nie ohne ihre klare Einwilligung erscheinen, und sie könnte sie jederzeit ändern oder entfernen.",
+    "inviteCta": "So könnte das Teilen funktionieren",
+    "read": "Geschichte von {name} lesen",
+    "close": "Zurück zu allen",
+    "previous": "Vorherige Person",
+    "next": "Nächste Person",
+    "alt": "Fotos von elf Menschen, deren Gesichter nicht zu erkennen sind. Sie fügen sich zu einem Ring zusammen wie im StamConnect-Logo, ein Platz bleibt frei."
   }
 }

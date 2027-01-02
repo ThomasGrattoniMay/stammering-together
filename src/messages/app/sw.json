@@ -323,5 +323,41 @@
     "clear": "Futa",
     "failed": "Ramani haikuweza kupakiwa. Orodha ina mashirika yaleyale.",
     "cluster": "Mashirika {count} hapa. Kuza ramani."
+  },
+  "stories": {
+    "title": "Hadithi",
+    "intro": "Watu kwa maneno yao wenyewe, kwa lugha yao wenyewe.",
+    "sample": "Mtu wa kubuni, aliyetungwa kwa ajili ya onyesho hili.",
+    "advice": "Ningemwambia mtu nini",
+    "share": "Shiriki hadithi yako",
+    "shareIntro": "Tazama jinsi inavyoweza kufanya kazi. Hakuna unachochagua hapa kinachohifadhiwa au kutumwa.",
+    "name": "Tukuite nani?",
+    "nameOwn": "Jina langu la kwanza",
+    "nameOther": "Jina nitakalochagua",
+    "nameNone": "Bila jina",
+    "picture": "Ungependa picha?",
+    "pictureFace": "Picha yangu",
+    "pictureOther": "Picha isiyoonyesha uso wangu",
+    "pictureNone": "Bila picha",
+    "who": "Nani anaweza kuisoma?",
+    "whoAll": "Mtu yeyote",
+    "whoMembers": "Watu wa jamii hii",
+    "agree": "Nakubali hadithi yangu ichapishwe baada ya mimi kuidhinisha toleo la mwisho.",
+    "agreeText": "Ungeweza kuibadilisha au kuiondoa wakati wowote. Kwa walio chini ya miaka 18, mzazi au mlezi pia angehitajika.",
+    "send": "Tuma ikaguliwe",
+    "done": "Hakuna kilichotumwa. Katika huduma halisi, mtu angeipitia hadithi pamoja nawe kabla ya mwingine yeyote kuisoma.",
+    "quotes": {
+      "maya": "Kupata watu wanaoelewa ninayopitia kulinisaidia nisijihisi peke yangu.",
+      "gwen": "Nimekuwa na kigugumizi kwa miaka sabini na mmoja, na bado nina mengi ya kusema.",
+      "caio": "Jukwaani huzungumza kati ya nyimbo, na vituo ni vyangu.",
+      "ines": "Ninafundisha, nina kigugumizi, na wanafunzi wangu hujifunza kusikiliza.",
+      "ren": "Kuandika na kuzungumza, vyote ni sauti yangu.",
+      "neema": "Nilitaka kupata kikundi karibu, kwa hiyo nikaanzisha kimoja.",
+      "karim": "Mwanangu ana kigugumizi, nami pia. Tunalizungumzia wakati wa kifungua kinywa.",
+      "lucia": "Nilisafiri siku mbili ili niwe katika chumba ambacho kila mtu alisubiri.",
+      "jiwoo": "Kwenye usaili nilisema: nina kigugumizi, tafadhali nipeni muda. Wakanipa.",
+      "deniz": "Mbao hazina haraka. Nami niliacha kuharakisha.",
+      "putri": "Nilitafuta msaada kwa mwaka mmoja kabla ya kupata ukurasa sahihi."
+    }
   }
 }

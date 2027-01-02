@@ -323,5 +323,41 @@
     "clear": "Wyczyść",
     "failed": "Nie udało się wczytać mapy. Lista pokazuje te same organizacje.",
     "cluster": "Organizacje w tym miejscu: {count}. Przybliż."
+  },
+  "stories": {
+    "title": "Historie",
+    "intro": "Ludzie własnymi słowami, we własnym języku.",
+    "sample": "Postać fikcyjna, wymyślona na potrzeby tej demonstracji.",
+    "advice": "Co bym komuś powiedział(a)",
+    "share": "Podziel się swoją historią",
+    "shareIntro": "Zobacz, jak mogłoby to działać. Nic, co tu wybierzesz, nie jest zapisywane ani wysyłane.",
+    "name": "Jak mamy się do Ciebie zwracać?",
+    "nameOwn": "Moje imię",
+    "nameOther": "Imię, które wybiorę",
+    "nameNone": "Bez imienia",
+    "picture": "Czy chcesz dodać zdjęcie?",
+    "pictureFace": "Moje zdjęcie",
+    "pictureOther": "Zdjęcie bez mojej twarzy",
+    "pictureNone": "Bez zdjęcia",
+    "who": "Kto może ją przeczytać?",
+    "whoAll": "Każdy",
+    "whoMembers": "Osoby ze społeczności",
+    "agree": "Zgadzam się na publikację mojej historii po zatwierdzeniu przeze mnie ostatecznej wersji.",
+    "agreeText": "W każdej chwili można by ją zmienić lub usunąć. W przypadku osób poniżej 18 lat potrzebna byłaby też zgoda rodzica lub opiekuna.",
+    "send": "Wyślij do sprawdzenia",
+    "done": "Nic nie zostało wysłane. W działającej usłudze ktoś omówiłby z Tobą historię, zanim inni mogliby ją przeczytać.",
+    "quotes": {
+      "maya": "Poznanie ludzi, którzy rozumieją moje doświadczenia, sprawiło, że czuję się mniej samotna.",
+      "gwen": "Jąkam się od siedemdziesięciu jeden lat i wciąż mam dużo do powiedzenia.",
+      "caio": "Na scenie mówię między piosenkami, a pauzy należą do mnie.",
+      "ines": "Uczę, jąkam się, a moi uczniowie uczą się słuchać.",
+      "ren": "Pisanie i mówienie to jednakowo mój głos.",
+      "neema": "Chciałam znaleźć grupę w okolicy, więc sama ją założyłam.",
+      "karim": "Mój syn się jąka i ja też. Rozmawiamy o tym przy śniadaniu.",
+      "lucia": "Jechałam dwa dni, żeby być w sali, w której wszyscy czekali.",
+      "jiwoo": "Na rozmowie powiedziałam: jąkam się, więc proszę dać mi czas. I dali.",
+      "deniz": "Drewno się nie spieszy. Ja też przestałem się spieszyć.",
+      "putri": "Szukałam wsparcia przez rok, zanim trafiłam na właściwą stronę."
+    }
   }
 }

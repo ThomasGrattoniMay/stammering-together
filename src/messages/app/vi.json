@@ -323,5 +323,41 @@
     "clear": "Xóa",
     "failed": "Không tải được bản đồ. Danh sách có cùng các tổ chức.",
     "cluster": "{count} tổ chức ở đây. Hãy phóng to."
+  },
+  "stories": {
+    "title": "Câu chuyện",
+    "intro": "Mọi người kể bằng lời và ngôn ngữ của chính mình.",
+    "sample": "Một nhân vật hư cấu, được tạo ra cho bản minh họa này.",
+    "advice": "Điều tôi muốn nói với ai đó",
+    "share": "Chia sẻ câu chuyện của bạn",
+    "shareIntro": "Xem cách chia sẻ có thể diễn ra. Không lựa chọn nào của bạn ở đây được lưu hay gửi đi.",
+    "name": "Chúng tôi nên gọi bạn là gì?",
+    "nameOwn": "Tên của tôi",
+    "nameOther": "Một cái tên tôi chọn",
+    "nameNone": "Không tên",
+    "picture": "Bạn có muốn dùng ảnh không?",
+    "pictureFace": "Ảnh của tôi",
+    "pictureOther": "Ảnh không lộ mặt tôi",
+    "pictureNone": "Không có ảnh",
+    "who": "Ai có thể đọc?",
+    "whoAll": "Bất kỳ ai",
+    "whoMembers": "Người trong cộng đồng",
+    "agree": "Tôi đồng ý cho đăng câu chuyện sau khi tôi đã duyệt bản cuối cùng.",
+    "agreeText": "Bạn có thể sửa hoặc gỡ bỏ bất cứ lúc nào. Người dưới 18 tuổi cũng cần có cha mẹ hoặc người giám hộ.",
+    "send": "Gửi để xem lại",
+    "done": "Chưa có gì được gửi. Trong dịch vụ thật, sẽ có người cùng bạn xem lại câu chuyện trước khi người khác đọc được.",
+    "quotes": {
+      "maya": "Tìm được những người hiểu trải nghiệm của mình giúp tôi bớt cô đơn.",
+      "gwen": "Tôi nói lắp đã bảy mươi mốt năm, và vẫn còn rất nhiều điều để nói.",
+      "caio": "Trên sân khấu tôi trò chuyện giữa các bài hát, và những khoảng lặng là của tôi.",
+      "ines": "Tôi dạy học, tôi nói lắp, và học trò của tôi học cách lắng nghe.",
+      "ren": "Viết và nói đều là tiếng nói của tôi.",
+      "neema": "Tôi muốn tìm một nhóm gần nhà, nên tôi đã tự lập một nhóm.",
+      "karim": "Con trai tôi nói lắp và tôi cũng vậy. Chúng tôi nói về điều đó trong bữa sáng.",
+      "lucia": "Tôi đã đi hai ngày đường để được ở trong một căn phòng nơi mọi người đều chờ đợi.",
+      "jiwoo": "Khi phỏng vấn tôi nói: tôi nói lắp, xin cho tôi thời gian. Họ đã làm vậy.",
+      "deniz": "Gỗ không vội vàng. Tôi cũng thôi vội vàng.",
+      "putri": "Tôi tìm sự hỗ trợ suốt một năm mới thấy đúng trang mình cần."
+    }
   }
 }

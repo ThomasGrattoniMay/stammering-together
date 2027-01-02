@@ -497,5 +497,22 @@
     "none": "Bu aramaya uyan bir şey yok.",
     "correctLink": "Düzeltme isteyin",
     "map": "Haritada görün"
+  },
+  "voices": {
+    "title": "Birçok ses. <a>Tek topluluk.</a>",
+    "experiences": "Farklı deneyimler.",
+    "countries": "Farklı ülkeler.",
+    "languages": "Farklı diller.",
+    "shared": "Ortak tek bir topluluk.",
+    "hint": "Dinlemek için bir kişi seçin.",
+    "note": "Kurgusal kişiler. Temsilî fotoğraflar.",
+    "invite": "Her sesin bir hikâyesi var. Sizinkini duymak isteriz.",
+    "inviteText": "Hikâye paylaşımı gelecek için planlanıyor. Hiç kimsenin sözleri ya da fotoğrafı açık onayı olmadan yayımlanmaz, kişi bunları istediği zaman değiştirebilir veya kaldırabilir.",
+    "inviteCta": "Paylaşımın nasıl işleyebileceğini görün",
+    "read": "Hikâyeyi okuyun: {name}",
+    "close": "Herkese dön",
+    "previous": "Önceki kişi",
+    "next": "Sonraki kişi",
+    "alt": "Yüzleri tanınmayan on bir kişinin fotoğrafları. StamConnect logosu gibi bir halka oluşturuyorlar ve bir yer boş kalıyor."
   }
 }

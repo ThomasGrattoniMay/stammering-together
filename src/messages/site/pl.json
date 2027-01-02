@@ -497,5 +497,22 @@
     "none": "Brak wyników tego wyszukiwania.",
     "correctLink": "Poproś o poprawkę",
     "map": "Zobacz je na mapie"
+  },
+  "voices": {
+    "title": "Wiele głosów. <a>Jedna społeczność.</a>",
+    "experiences": "Różne doświadczenia.",
+    "countries": "Różne kraje.",
+    "languages": "Różne języki.",
+    "shared": "Jedna wspólna społeczność.",
+    "hint": "Wybierz osobę i posłuchaj, co mówi.",
+    "note": "Postacie fikcyjne. Zdjęcia ilustracyjne.",
+    "invite": "Każdy głos ma swoją historię. Chętnie usłyszymy Twoją.",
+    "inviteText": "Dzielenie się historiami planujemy na przyszłość. Niczyje słowa ani zdjęcie nie pojawiłyby się bez wyraźnej zgody, a każdy mógłby je w dowolnej chwili zmienić lub usunąć.",
+    "inviteCta": "Zobacz, jak mogłoby to działać",
+    "read": "Przeczytaj historię: {name}",
+    "close": "Wróć do wszystkich",
+    "previous": "Poprzednia osoba",
+    "next": "Następna osoba",
+    "alt": "Zdjęcia jedenastu osób, których twarzy nie da się rozpoznać. Łączą się w pierścień, jak logo StamConnect, z jednym wolnym miejscem."
   }
 }

@@ -323,5 +323,41 @@
     "clear": "Cancella",
     "failed": "Impossibile caricare la mappa. L’elenco mostra le stesse organizzazioni.",
     "cluster": "{count} organizzazioni qui. Ingrandisci."
+  },
+  "stories": {
+    "title": "Storie",
+    "intro": "Persone con le loro parole, nella loro lingua.",
+    "sample": "Una persona immaginaria, inventata per questa dimostrazione.",
+    "advice": "Che cosa direi a qualcuno",
+    "share": "Condividi la tua storia",
+    "shareIntro": "Scopri come potrebbe funzionare. Nulla di ciò che scegli qui viene salvato o inviato.",
+    "name": "Come vuoi che ti chiamiamo?",
+    "nameOwn": "Il mio nome",
+    "nameOther": "Un nome scelto da me",
+    "nameNone": "Nessun nome",
+    "picture": "Vuoi un’immagine?",
+    "pictureFace": "Una mia fotografia",
+    "pictureOther": "Una fotografia senza il mio volto",
+    "pictureNone": "Nessuna immagine",
+    "who": "Chi può leggerla?",
+    "whoAll": "Chiunque",
+    "whoMembers": "Le persone della comunità",
+    "agree": "Accetto che la mia storia sia pubblicata dopo che avrò approvato la versione finale.",
+    "agreeText": "Potresti modificarla o rimuoverla in qualsiasi momento. Per chi ha meno di 18 anni servirebbe anche un genitore o tutore.",
+    "send": "Invia per la revisione",
+    "done": "Non è stato inviato nulla. In un servizio reale, una persona rivedrebbe la storia con te prima che altri possano leggerla.",
+    "quotes": {
+      "maya": "Trovare persone che capiscono le mie esperienze mi ha aiutata a sentirmi meno sola.",
+      "gwen": "Balbetto da settantuno anni e ho ancora molto da dire.",
+      "caio": "Sul palco parlo tra una canzone e l’altra, e le pause sono mie.",
+      "ines": "Insegno, balbetto, e i miei alunni imparano ad ascoltare.",
+      "ren": "Scrivere e parlare sono entrambi la mia voce.",
+      "neema": "Volevo trovare un gruppo vicino, così ne ho creato uno.",
+      "karim": "Mio figlio balbetta e anch’io. Ne parliamo a colazione.",
+      "lucia": "Ho viaggiato due giorni per essere in una stanza dove tutti aspettavano.",
+      "jiwoo": "Al colloquio ho detto: balbetto, datemi tempo, per favore. E me l’hanno dato.",
+      "deniz": "Il legno non ha fretta. Anch’io ho smesso di averne.",
+      "putri": "Ho cercato sostegno per un anno prima di trovare la pagina giusta."
+    }
   }
 }

@@ -10,6 +10,7 @@ import { useDemo, tabs, type Screen, type Tab } from "./store";
 import { cx } from "./ui";
 import { DiscoverScreen, EventScreen, OrganisationScreen, ResourceScreen, SearchScreen } from "./screens-discover";
 import { CommunityScreen, ConversationScreen, HomeScreen, MessagesScreen, NotificationsScreen, PeerScreen, ProfileScreen, ThreadScreen } from "./screens-social";
+import { ShareScreen, StoryScreen } from "./screens-stories";
 import { SupportScreen } from "./screens-support";
 
 const icons: Record<Tab, typeof House> = { home: House, discover: Compass, community: UsersRound, messages: MessageCircle, profile: UserRound };
@@ -28,6 +29,8 @@ function renderScreen(s: Screen) {
     case "event": return <EventScreen id={s.id} />;
     case "resource": return <ResourceScreen id={s.id} />;
     case "thread": return <ThreadScreen id={s.id} />;
+    case "story": return <StoryScreen id={s.id} />;
+    case "share": return <ShareScreen />;
     case "peer": return <PeerScreen id={s.id} />;
     case "conversation": return <ConversationScreen id={s.id} />;
   }

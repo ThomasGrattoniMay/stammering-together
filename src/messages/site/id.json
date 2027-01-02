@@ -497,5 +497,22 @@
     "none": "Tidak ada yang cocok dengan pencarian itu.",
     "correctLink": "Minta perbaikan",
     "map": "Lihat di peta"
+  },
+  "voices": {
+    "title": "Banyak suara. <a>Satu komunitas.</a>",
+    "experiences": "Pengalaman yang berbeda.",
+    "countries": "Negara yang berbeda.",
+    "languages": "Bahasa yang berbeda.",
+    "shared": "Satu komunitas bersama.",
+    "hint": "Pilih seseorang untuk mendengarnya.",
+    "note": "Orang-orang fiktif. Foto ilustrasi.",
+    "invite": "Setiap suara punya cerita. Kami ingin mendengar cerita Anda.",
+    "inviteText": "Berbagi cerita direncanakan untuk masa depan. Kata-kata atau foto seseorang tidak akan muncul tanpa persetujuan yang jelas, dan ia dapat mengubah atau menghapusnya kapan saja.",
+    "inviteCta": "Lihat bagaimana ini bisa berjalan",
+    "read": "Baca cerita {name}",
+    "close": "Kembali ke semua orang",
+    "previous": "Orang sebelumnya",
+    "next": "Orang berikutnya",
+    "alt": "Foto sebelas orang yang wajahnya tidak dapat dikenali. Mereka berkumpul membentuk cincin seperti logo StamConnect, dengan satu tempat yang masih terbuka."
   }
 }

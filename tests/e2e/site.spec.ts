@@ -176,7 +176,7 @@ test.describe("table", () => {
     await seat("There is a place for your organisation at this table.").focus();
     await page.keyboard.press("Enter");
     await expect(page.locator(".table-words").getByRole("link", { name: "Become a founding partner" })).toBeVisible();
-    await page.getByText("Read as a list").click();
+    await page.locator(".table-list summary").click();
     await expect(page.locator(".table-list dt")).toHaveCount(8);
   });
 });
@@ -187,6 +187,46 @@ test("the table's words stay clear of the chairs in a short, wide window", async
   await page.locator(".table-run").scrollIntoViewIfNeeded();
   const words = (await page.locator(".table-words").boundingBox())!, space = (await page.locator(".table-space").boundingBox())!;
   expect(words.x + words.width).toBeLessThanOrEqual(space.x);
+});
+
+test.describe("many voices", () => {
+  test("a portrait opens in place, leads on to the next, and closes with Escape", async ({ page }) => {
+    await page.goto(at("en", ""));
+    const tile = (name: RegExp) => page.locator(".voices-tiles").getByRole("button", { name });
+    await expect(page.locator(".voices-tile")).toHaveCount(12);
+    await page.locator(".voices-run").scrollIntoViewIfNeeded();
+    await expect(page.locator(".voices canvas[data-ready]")).toBeVisible({ timeout: 15000 });
+    await tile(/^Gwen/).focus();
+    await page.keyboard.press("Enter");
+    const panel = page.locator(".voices-panel");
+    await expect(panel).toContainText("seventy-one years");
+    await expect(panel).toContainText("A fictional person");
+    await expect(panel).toBeFocused();
+    await panel.getByRole("button", { name: "Next person" }).click();
+    await expect(panel).toContainText("Caio");
+    await panel.getByRole("button", { name: "Read Caio’s story" }).click();
+    await expect(page.locator("#tour").getByTestId("phone")).toContainText("Caio");
+  });
+  test("Escape puts the portrait back and returns the focus", async ({ page }) => {
+    await page.emulateMedia({ reducedMotion: "reduce" });
+    await page.goto(at("en", ""));
+    await page.locator(".voices-run").scrollIntoViewIfNeeded();
+    await expect(page.locator(".voices canvas[data-ready]")).toBeVisible({ timeout: 15000 });
+    await page.getByRole("button", { name: /^Every voice has a story/ }).click();
+    await expect(page.locator(".voices-panel")).toContainText("planned for the future");
+    await page.keyboard.press("Escape");
+    await expect(page.locator(".voices-panel")).toBeHidden();
+    await expect(page.getByRole("button", { name: /^Every voice has a story/ })).toBeFocused();
+  });
+  test("the app shows how sharing a story could work, and sends nothing", async ({ page }) => {
+    await page.goto(at("en", "app") + "#share");
+    const phone = page.getByTestId("phone").first(), send = phone.getByRole("button", { name: "Send for review" });
+    await expect(send).toBeDisabled();
+    for (const choice of ["A name I choose", "No picture", "People in the community"]) await phone.getByText(choice, { exact: true }).click();
+    await phone.getByRole("checkbox").check();
+    await send.click();
+    await expect(phone.getByRole("status")).toContainText("Nothing was sent");
+  });
 });
 
 test.describe("map", () => {

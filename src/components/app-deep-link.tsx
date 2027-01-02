@@ -4,6 +4,7 @@ import { useDemo, type Screen } from "@/prototype/store";
 
 const targets: Record<string, Screen> = {
   support: { screen: "support" }, events: { screen: "discover", view: "events" }, library: { screen: "discover", view: "library" }, peers: { screen: "community", view: "peers" },
+  stories: { screen: "community", view: "stories" }, share: { screen: "share" },
   "thread-son": { screen: "thread", id: "t-son" }, interview: { screen: "event", id: "ev-interview" }, "first-evening": { screen: "event", id: "ev-first-evening" },
 };
 

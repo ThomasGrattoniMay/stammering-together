@@ -323,5 +323,41 @@
     "clear": "Hapus",
     "failed": "Peta tidak dapat dimuat. Daftar berisi organisasi yang sama.",
     "cluster": "{count} organisasi di sini. Perbesar."
+  },
+  "stories": {
+    "title": "Cerita",
+    "intro": "Orang-orang dengan kata-kata dan bahasa mereka sendiri.",
+    "sample": "Orang fiktif yang dibuat untuk demonstrasi ini.",
+    "advice": "Yang ingin saya katakan kepada seseorang",
+    "share": "Bagikan cerita Anda",
+    "shareIntro": "Lihat bagaimana ini bisa berjalan. Tidak ada pilihan Anda di sini yang disimpan atau dikirim.",
+    "name": "Kami panggil Anda siapa?",
+    "nameOwn": "Nama depan saya",
+    "nameOther": "Nama pilihan saya",
+    "nameNone": "Tanpa nama",
+    "picture": "Ingin memakai gambar?",
+    "pictureFace": "Foto saya",
+    "pictureOther": "Foto tanpa wajah saya",
+    "pictureNone": "Tanpa gambar",
+    "who": "Siapa yang boleh membacanya?",
+    "whoAll": "Siapa saja",
+    "whoMembers": "Orang-orang di komunitas",
+    "agree": "Saya setuju cerita saya diterbitkan setelah saya menyetujui versi akhirnya.",
+    "agreeText": "Anda dapat mengubah atau menghapusnya kapan saja. Untuk yang berusia di bawah 18 tahun, orang tua atau wali juga diperlukan.",
+    "send": "Kirim untuk ditinjau",
+    "done": "Tidak ada yang dikirim. Dalam layanan nyata, seseorang akan membahas cerita Anda bersama Anda sebelum orang lain dapat membacanya.",
+    "quotes": {
+      "maya": "Menemukan orang yang memahami pengalaman saya membuat saya merasa tidak terlalu sendirian.",
+      "gwen": "Saya gagap selama tujuh puluh satu tahun, dan masih banyak yang ingin saya katakan.",
+      "caio": "Di panggung saya berbicara di antara lagu, dan jedanya milik saya.",
+      "ines": "Saya mengajar, saya gagap, dan murid-murid saya belajar mendengarkan.",
+      "ren": "Menulis dan berbicara, keduanya adalah suara saya.",
+      "neema": "Saya ingin menemukan kelompok di dekat rumah, jadi saya memulainya sendiri.",
+      "karim": "Anak saya gagap, saya juga. Kami membicarakannya saat sarapan.",
+      "lucia": "Saya menempuh perjalanan dua hari untuk berada di ruangan tempat semua orang menunggu.",
+      "jiwoo": "Saat wawancara saya berkata: saya gagap, mohon beri saya waktu. Mereka memberikannya.",
+      "deniz": "Kayu tidak terburu-buru. Saya pun berhenti terburu-buru.",
+      "putri": "Saya mencari dukungan selama setahun sebelum menemukan halaman yang tepat."
+    }
   }
 }

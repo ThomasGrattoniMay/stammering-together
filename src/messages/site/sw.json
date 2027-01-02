@@ -497,5 +497,22 @@
     "none": "Hakuna kinacholingana na utafutaji huo.",
     "correctLink": "Omba marekebisho",
     "map": "Tazama kwenye ramani"
+  },
+  "voices": {
+    "title": "Sauti nyingi. <a>Jamii moja.</a>",
+    "experiences": "Uzoefu tofauti.",
+    "countries": "Nchi tofauti.",
+    "languages": "Lugha tofauti.",
+    "shared": "Jamii moja ya pamoja.",
+    "hint": "Chagua mtu ili umsikilize.",
+    "note": "Watu wa kubuni. Picha za kielelezo.",
+    "invite": "Kila sauti ina hadithi. Tungependa kusikia yako.",
+    "inviteText": "Kushiriki hadithi kumepangwa kwa siku zijazo. Maneno au picha ya mtu hayangeonekana bila idhini yake ya wazi, na angeweza kuyabadilisha au kuyaondoa wakati wowote.",
+    "inviteCta": "Tazama jinsi inavyoweza kufanya kazi",
+    "read": "Soma hadithi ya {name}",
+    "close": "Rudi kwa wote",
+    "previous": "Mtu aliyetangulia",
+    "next": "Mtu anayefuata",
+    "alt": "Picha za watu kumi na mmoja ambao nyuso zao hazitambuliki. Wanaungana kuwa pete, kama nembo ya StamConnect, na nafasi moja imeachwa wazi."
   }
 }

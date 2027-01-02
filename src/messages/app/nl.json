@@ -323,5 +323,41 @@
     "clear": "Wissen",
     "failed": "De kaart kon niet worden geladen. De lijst toont dezelfde organisaties.",
     "cluster": "{count} organisaties hier. Zoom in."
+  },
+  "stories": {
+    "title": "Verhalen",
+    "intro": "Mensen in hun eigen woorden, in hun eigen taal.",
+    "sample": "Een verzonnen persoon, bedacht voor deze demonstratie.",
+    "advice": "Wat ik iemand zou vertellen",
+    "share": "Deel uw verhaal",
+    "shareIntro": "Bekijk hoe delen zou kunnen werken. Niets wat u hier kiest, wordt opgeslagen of verzonden.",
+    "name": "Hoe mogen we u noemen?",
+    "nameOwn": "Mijn voornaam",
+    "nameOther": "Een naam die ik kies",
+    "nameNone": "Geen naam",
+    "picture": "Wilt u een foto?",
+    "pictureFace": "Een foto van mij",
+    "pictureOther": "Een foto zonder mijn gezicht",
+    "pictureNone": "Geen foto",
+    "who": "Wie mag het lezen?",
+    "whoAll": "Iedereen",
+    "whoMembers": "Mensen in de gemeenschap",
+    "agree": "Ik ga akkoord met publicatie van mijn verhaal zodra ik de definitieve versie heb goedgekeurd.",
+    "agreeText": "U zou het altijd kunnen wijzigen of verwijderen. Bij jongeren onder de 18 zou ook een ouder of voogd nodig zijn.",
+    "send": "Versturen ter beoordeling",
+    "done": "Er is niets verzonden. In een echte dienst zou iemand uw verhaal met u doornemen voordat anderen het kunnen lezen.",
+    "quotes": {
+      "maya": "Mensen vinden die mijn ervaringen begrijpen, hielp me om me minder alleen te voelen.",
+      "gwen": "Ik stotter al eenenzeventig jaar en ik heb nog genoeg te zeggen.",
+      "caio": "Op het podium praat ik tussen de liedjes, en de pauzes zijn van mij.",
+      "ines": "Ik geef les, ik stotter, en mijn leerlingen leren luisteren.",
+      "ren": "Schrijven en spreken zijn allebei mijn stem.",
+      "neema": "Ik zocht een groep in de buurt, dus begon ik er zelf een.",
+      "karim": "Mijn zoon stottert en ik ook. We praten erover bij het ontbijt.",
+      "lucia": "Ik reisde twee dagen om in een zaal te zijn waar iedereen wachtte.",
+      "jiwoo": "In het gesprek zei ik: ik stotter, geef me alstublieft de tijd. Dat deden ze.",
+      "deniz": "Hout heeft geen haast. Ik ben ook opgehouden met haasten.",
+      "putri": "Ik zocht een jaar naar steun voordat ik de juiste pagina vond."
+    }
   }
 }

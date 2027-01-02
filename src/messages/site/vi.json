@@ -497,5 +497,22 @@
     "none": "Không có kết quả phù hợp.",
     "correctLink": "Yêu cầu chỉnh sửa",
     "map": "Xem trên bản đồ"
+  },
+  "voices": {
+    "title": "Nhiều tiếng nói. <a>Một cộng đồng.</a>",
+    "experiences": "Những trải nghiệm khác nhau.",
+    "countries": "Những đất nước khác nhau.",
+    "languages": "Những ngôn ngữ khác nhau.",
+    "shared": "Một cộng đồng chung.",
+    "hint": "Hãy chọn một người để lắng nghe.",
+    "note": "Nhân vật hư cấu. Ảnh minh họa.",
+    "invite": "Mỗi tiếng nói đều có một câu chuyện. Chúng tôi rất muốn nghe câu chuyện của bạn.",
+    "inviteText": "Việc chia sẻ câu chuyện được dự định cho tương lai. Lời nói hay ảnh của một người sẽ không xuất hiện nếu họ chưa đồng ý rõ ràng, và họ có thể sửa hoặc gỡ bỏ bất cứ lúc nào.",
+    "inviteCta": "Xem cách chia sẻ có thể diễn ra",
+    "read": "Đọc câu chuyện của {name}",
+    "close": "Trở lại với mọi người",
+    "previous": "Người trước",
+    "next": "Người tiếp theo",
+    "alt": "Ảnh của mười một người không thể nhận ra khuôn mặt. Họ hợp lại thành một vòng tròn như logo StamConnect, còn một chỗ để trống."
   }
 }

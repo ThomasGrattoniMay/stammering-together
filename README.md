@@ -98,6 +98,7 @@ The phone and the dashboard share one store (`src/prototype/store.ts`), which is
 ## Look and pictures
 
 - The table section ("Everyone keeps their own seat") is photographed from a 3D scene in `scripts/table/scene.py` and cut into layers in `public/table/`. To change a chair, an object or the light, edit that file and run `scripts/table/build.sh` (about 25 minutes). The scroll sequence is in `src/components/home/table-scene.ts`, the words and buttons in `model.tsx`.
+- "Many voices" on the homepage and Stories in the app share `src/data/stories.ts`. To add a real person, get their written consent, then replace one of the sample people there, their quotation in each `src/messages/app/*.json`, and their photographs in `public/people/`.
 - Colours live at the top of `src/app/globals.css`. A section takes its surface from one class: `night`, `cinema` and `emerald` are always dark, `day` is always ivory.
 - The globe is drawn with three.js in `src/components/home/solid-globe.ts`. Browsers without 3D get the flat version in `flat-globe.ts`. Visitors who ask for less motion get a still globe they can turn by hand.
 - Photographs are licensed, illustrative and labelled on the page. Credits are in `public/photos/CREDITS.md`.

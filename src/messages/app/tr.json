@@ -323,5 +323,41 @@
     "clear": "Temizle",
     "failed": "Harita yüklenemedi. Liste aynı kuruluşları gösterir.",
     "cluster": "Burada {count} kuruluş var. Yakınlaştırın."
+  },
+  "stories": {
+    "title": "Hikâyeler",
+    "intro": "İnsanlar, kendi sözleriyle ve kendi dillerinde.",
+    "sample": "Bu tanıtım için uydurulmuş kurgusal bir kişi.",
+    "advice": "Birine ne söylerdim",
+    "share": "Hikâyenizi paylaşın",
+    "shareIntro": "Paylaşımın nasıl işleyebileceğini görün. Burada seçtiğiniz hiçbir şey kaydedilmez veya gönderilmez.",
+    "name": "Size nasıl hitap edelim?",
+    "nameOwn": "Adım",
+    "nameOther": "Seçtiğim bir ad",
+    "nameNone": "Adsız",
+    "picture": "Bir görsel ister misiniz?",
+    "pictureFace": "Benim fotoğrafım",
+    "pictureOther": "Yüzümün görünmediği bir fotoğraf",
+    "pictureNone": "Görsel yok",
+    "who": "Kimler okuyabilir?",
+    "whoAll": "Herkes",
+    "whoMembers": "Topluluktaki kişiler",
+    "agree": "Son hâlini onayladıktan sonra hikâyemin yayımlanmasını kabul ediyorum.",
+    "agreeText": "İstediğiniz zaman değiştirebilir veya kaldırabilirsiniz. 18 yaşından küçükler için bir ebeveyn ya da vasi de gerekir.",
+    "send": "İncelemeye gönder",
+    "done": "Hiçbir şey gönderilmedi. Gerçek bir hizmette, başkaları okumadan önce bir kişi hikâyenizi sizinle birlikte gözden geçirirdi.",
+    "quotes": {
+      "maya": "Yaşadıklarımı anlayan insanlar bulmak kendimi daha az yalnız hissetmemi sağladı.",
+      "gwen": "Yetmiş bir yıldır kekeliyorum ve hâlâ söyleyecek çok şeyim var.",
+      "caio": "Sahnede şarkılar arasında konuşuyorum ve duraklamalar bana ait.",
+      "ines": "Öğretmenim, kekeliyorum ve öğrencilerim dinlemeyi öğreniyor.",
+      "ren": "Yazmak da konuşmak da benim sesim.",
+      "neema": "Yakınımda bir grup bulmak istedim, sonra kendim kurdum.",
+      "karim": "Oğlum kekeliyor, ben de. Bunu kahvaltıda konuşuyoruz.",
+      "lucia": "Herkesin beklediği bir salonda olmak için iki gün yol gittim.",
+      "jiwoo": "Görüşmede şöyle dedim: Kekeliyorum, lütfen bana zaman tanıyın. Tanıdılar.",
+      "deniz": "Ahşabın acelesi yoktur. Ben de acele etmeyi bıraktım.",
+      "putri": "Doğru sayfayı bulana kadar bir yıl destek aradım."
+    }
   }
 }

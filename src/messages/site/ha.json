@@ -497,5 +497,22 @@
     "none": "Babu abin da ya dace da wannan nema.",
     "correctLink": "Nemi gyara",
     "map": "Duba a taswira"
+  },
+  "voices": {
+    "title": "Muryoyi da yawa. <a>Al’umma ɗaya.</a>",
+    "experiences": "Abubuwan da aka fuskanta daban-daban.",
+    "countries": "Ƙasashe daban-daban.",
+    "languages": "Harsuna daban-daban.",
+    "shared": "Al’umma ɗaya ta kowa.",
+    "hint": "Zaɓi mutum don jin abin da yake faɗa.",
+    "note": "Mutanen ƙirƙira. Hotunan misali.",
+    "invite": "Kowace murya tana da labari. Muna son jin naku.",
+    "inviteText": "An shirya raba labarai don nan gaba. Ba za a nuna kalmomi ko hoton kowa ba tare da cikakken izininsa ba, kuma zai iya canza su ko cire su a kowane lokaci.",
+    "inviteCta": "Duba yadda zai iya aiki",
+    "read": "Karanta labarin {name}",
+    "close": "Koma ga kowa",
+    "previous": "Mutumin da ya gabata",
+    "next": "Mutum na gaba",
+    "alt": "Hotunan mutane goma sha ɗaya waɗanda ba a iya gane fuskokinsu. Suna haɗuwa su zama zobe, kamar tambarin StamConnect, da wuri ɗaya a buɗe."
   }
 }

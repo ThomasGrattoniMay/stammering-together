@@ -323,5 +323,41 @@
     "clear": "Goge",
     "failed": "An kasa loda taswirar. Jerin yana da ƙungiyoyin ɗaya.",
     "cluster": "Ƙungiyoyi {count} a nan. Kusantar da taswirar."
+  },
+  "stories": {
+    "title": "Labarai",
+    "intro": "Mutane da kalmominsu, a harshensu.",
+    "sample": "Mutumin ƙirƙira, da aka ƙirƙiro don wannan gwaji.",
+    "advice": "Abin da zan gaya wa wani",
+    "share": "Raba labarinku",
+    "shareIntro": "Duba yadda zai iya aiki. Babu abin da kuka zaɓa a nan da ake adanawa ko aikawa.",
+    "name": "Me za mu kira ku?",
+    "nameOwn": "Sunana na farko",
+    "nameOther": "Sunan da na zaɓa",
+    "nameNone": "Babu suna",
+    "picture": "Kuna son hoto?",
+    "pictureFace": "Hotona",
+    "pictureOther": "Hoto ba tare da fuskata ba",
+    "pictureNone": "Babu hoto",
+    "who": "Wa zai iya karantawa?",
+    "whoAll": "Kowa",
+    "whoMembers": "Mutanen al’umma",
+    "agree": "Na yarda a wallafa labarina bayan na amince da sigar ƙarshe.",
+    "agreeText": "Za ku iya canza shi ko cire shi a kowane lokaci. Ga waɗanda ba su kai shekara 18 ba, za a buƙaci iyaye ko mai kula.",
+    "send": "Aika don dubawa",
+    "done": "Ba a aika komai ba. A sabis na gaske, wani zai duba labarin tare da ku kafin wani ya iya karantawa.",
+    "quotes": {
+      "maya": "Samun mutanen da suka fahimci abin da nake fuskanta ya sa na rage jin kaɗaici.",
+      "gwen": "Na yi shekara saba’in da ɗaya ina in’ina, kuma har yanzu ina da abin faɗa da yawa.",
+      "caio": "A kan dandamali ina magana tsakanin waƙoƙi, kuma dakatawar tawa ce.",
+      "ines": "Ina koyarwa, ina in’ina, kuma ɗalibaina suna koyon sauraro.",
+      "ren": "Rubutu da magana duk muryata ne.",
+      "neema": "Na so in sami ƙungiya a kusa, sai na kafa ɗaya.",
+      "karim": "Ɗana yana in’ina, ni ma haka. Muna magana a kai lokacin karin kumallo.",
+      "lucia": "Na yi tafiyar kwana biyu don in kasance a ɗakin da kowa yake jira.",
+      "jiwoo": "A wurin hira na ce: ina in’ina, don Allah ku ba ni lokaci. Sun ba ni.",
+      "deniz": "Itace ba ya gaggawa. Ni ma na daina gaggawa.",
+      "putri": "Na nemi tallafi na shekara guda kafin in sami shafin da ya dace."
+    }
   }
 }

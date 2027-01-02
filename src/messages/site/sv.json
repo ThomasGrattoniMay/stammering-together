@@ -497,5 +497,22 @@
     "none": "Inget matchar sökningen.",
     "correctLink": "Begär en rättelse",
     "map": "Visa på kartan"
+  },
+  "voices": {
+    "title": "Många röster. <a>En gemenskap.</a>",
+    "experiences": "Olika erfarenheter.",
+    "countries": "Olika länder.",
+    "languages": "Olika språk.",
+    "shared": "En delad gemenskap.",
+    "hint": "Välj en person och hör vad hen berättar.",
+    "note": "Påhittade personer. Illustrativa fotografier.",
+    "invite": "Varje röst har en berättelse. Vi vill gärna höra din.",
+    "inviteText": "Att dela berättelser är planerat för framtiden. Ingens ord eller foto skulle visas utan tydligt samtycke, och var och en skulle när som helst kunna ändra eller ta bort dem.",
+    "inviteCta": "Se hur det skulle kunna fungera",
+    "read": "Läs berättelsen från {name}",
+    "close": "Tillbaka till alla",
+    "previous": "Föregående person",
+    "next": "Nästa person",
+    "alt": "Fotografier av elva personer vars ansikten inte går att känna igen. De samlas i en ring, som StamConnects logotyp, med en plats kvar."
   }
 }

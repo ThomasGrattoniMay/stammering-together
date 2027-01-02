@@ -323,5 +323,41 @@
     "clear": "Rensa",
     "failed": "Kartan kunde inte laddas. Listan har samma organisationer.",
     "cluster": "{count} organisationer här. Zooma in."
+  },
+  "stories": {
+    "title": "Berättelser",
+    "intro": "Människor med egna ord, på sitt eget språk.",
+    "sample": "En påhittad person, skapad för den här demonstrationen.",
+    "advice": "Vad jag skulle säga till någon",
+    "share": "Dela din berättelse",
+    "shareIntro": "Se hur det skulle kunna fungera. Inget du väljer här sparas eller skickas.",
+    "name": "Vad ska vi kalla dig?",
+    "nameOwn": "Mitt förnamn",
+    "nameOther": "Ett namn jag väljer",
+    "nameNone": "Inget namn",
+    "picture": "Vill du ha en bild?",
+    "pictureFace": "Ett foto av mig",
+    "pictureOther": "Ett foto utan mitt ansikte",
+    "pictureNone": "Ingen bild",
+    "who": "Vem får läsa den?",
+    "whoAll": "Alla",
+    "whoMembers": "Personer i gemenskapen",
+    "agree": "Jag godkänner att min berättelse publiceras när jag har godkänt den slutliga versionen.",
+    "agreeText": "Du skulle när som helst kunna ändra eller ta bort den. För personer under 18 år skulle även en vårdnadshavare behövas.",
+    "send": "Skicka för granskning",
+    "done": "Inget skickades. I en riktig tjänst skulle någon gå igenom berättelsen med dig innan andra kan läsa den.",
+    "quotes": {
+      "maya": "Att hitta människor som förstår mina erfarenheter fick mig att känna mig mindre ensam.",
+      "gwen": "Jag har stammat i sjuttioett år och har fortfarande mycket att säga.",
+      "caio": "På scenen pratar jag mellan låtarna, och pauserna är mina.",
+      "ines": "Jag undervisar, jag stammar, och mina elever lär sig lyssna.",
+      "ren": "Att skriva och att tala är båda min röst.",
+      "neema": "Jag ville hitta en grupp i närheten, så jag startade en.",
+      "karim": "Min son stammar och det gör jag också. Vi pratar om det vid frukosten.",
+      "lucia": "Jag reste i två dagar för att vara i ett rum där alla väntade.",
+      "jiwoo": "På intervjun sa jag: jag stammar, så ge mig tid. Det gjorde de.",
+      "deniz": "Trä har ingen brådska. Jag slutade också ha bråttom.",
+      "putri": "Jag letade efter stöd i ett år innan jag hittade rätt sida."
+    }
   }
 }

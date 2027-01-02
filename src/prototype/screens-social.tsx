@@ -9,6 +9,7 @@ import type { ForumSpaceId, MemberRole, ResourceTopic } from "@/data/types";
 import { localeInfo, locales, type Locale } from "@/i18n/locales";
 import { filterEvents } from "@/lib/filters";
 import { useDemo, type Screen } from "./store";
+import { Stories, StoryStrip } from "./screens-stories";
 import { Chip, cx, Divider, Empty, EventRow, Monogram, Note, OrganisationRow, PrimaryButton, ResourceRow, Rows, SaveButton, Section, Segments, TopBar, Translatable, useAgo, useLocalNames } from "./ui";
 
 /* ---------------------------------------------------------------- Home --- */
@@ -44,6 +45,7 @@ export function HomeScreen() {
         </div>
       </div>
       <Section title={t("home.upcoming")} onMore={() => open({ screen: "discover", view: "events" })}><Rows>{filterEvents(events, {}).slice(0, 3).map((e) => <EventRow key={e.id} event={e} />)}</Rows></Section>
+      <Section title={t("stories.title")} onMore={() => open({ screen: "community", view: "stories" })}><StoryStrip /></Section>
       <Section title={t("home.discussions")} onMore={() => selectTab("community")}><Rows>{threads.slice(0, 2).map((x) => <ThreadRow key={x.id} id={x.id} />)}</Rows></Section>
       <Section title={t("home.organisations")} onMore={() => open({ screen: "discover", view: "organisations" })}><Rows>{organisations.slice(1, 4).map((o) => <OrganisationRow key={o.id} organisation={o} />)}</Rows></Section>
       <Section title={t("home.articles")} onMore={() => open({ screen: "discover", view: "library" })}><Rows>{articles.map((r) => <ResourceRow key={r.id} resource={r} />)}</Rows></Section>
@@ -84,7 +86,7 @@ function ThreadRow({ id }: { id: string }) {
   );
 }
 
-export function CommunityScreen({ view = "conversations" }: { view?: "conversations" | "peers" }) {
+export function CommunityScreen({ view = "conversations" }: { view?: "conversations" | "stories" | "peers" }) {
   const t = useTranslations();
   const replace = useDemo((s) => s.replace);
   const blocked = useDemo((s) => s.blocked);
@@ -94,8 +96,8 @@ export function CommunityScreen({ view = "conversations" }: { view?: "conversati
   return (
     <>
       <TopBar title={t("community.title")} large />
-      <Segments label={t("community.title")} value={view} onChange={(v) => replace({ screen: "community", view: v })} options={[{ value: "conversations", label: t("community.conversations") }, { value: "peers", label: t("community.peers") }]} />
-      {view === "peers" ? <Peers /> : (
+      <Segments label={t("community.title")} value={view} onChange={(v) => replace({ screen: "community", view: v })} options={[{ value: "conversations", label: t("community.conversations") }, { value: "stories", label: t("stories.title") }, { value: "peers", label: t("community.peers") }]} />
+      {view === "peers" ? <Peers /> : view === "stories" ? <Stories /> : (
         <>
           <div className="px-5 pt-3"><input type="search" value={query} onChange={(e) => setQuery(e.target.value)} aria-label={t("common.search")} placeholder={t("common.search")} className="field h-10 w-full px-3 text-[14px]" /></div>
           <div className="scroll-row flex gap-2 px-5 py-2"><Chip active={!space} onClick={() => setSpace("")}>{t("common.all")}</Chip>{forumSpaces.map((s) => <Chip key={s} active={space === s} onClick={() => setSpace(space === s ? "" : s)}>{t(`space.${s}`)}</Chip>)}</div>

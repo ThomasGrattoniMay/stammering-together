@@ -497,5 +497,22 @@
     "none": "Niets gevonden voor deze zoekopdracht.",
     "correctLink": "Vraag om een correctie",
     "map": "Bekijk ze op de kaart"
+  },
+  "voices": {
+    "title": "Vele stemmen. <a>Eén gemeenschap.</a>",
+    "experiences": "Verschillende ervaringen.",
+    "countries": "Verschillende landen.",
+    "languages": "Verschillende talen.",
+    "shared": "Eén gedeelde gemeenschap.",
+    "hint": "Kies iemand om te horen wat diegene vertelt.",
+    "note": "Verzonnen personen. Illustratieve foto’s.",
+    "invite": "Elke stem heeft een verhaal. We horen dat van u graag.",
+    "inviteText": "Verhalen delen is gepland voor de toekomst. Niemands woorden of foto zouden verschijnen zonder duidelijke toestemming, en iedereen zou ze altijd kunnen wijzigen of verwijderen.",
+    "inviteCta": "Bekijk hoe delen zou kunnen werken",
+    "read": "Lees het verhaal van {name}",
+    "close": "Terug naar iedereen",
+    "previous": "Vorige persoon",
+    "next": "Volgende persoon",
+    "alt": "Foto’s van elf mensen van wie het gezicht niet te herkennen is. Samen vormen ze een ring, zoals het logo van StamConnect, met één open plek."
   }
 }

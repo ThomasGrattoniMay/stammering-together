@@ -12,10 +12,10 @@ export const tabs: Tab[] = ["home", "discover", "community", "messages", "profil
 
 export type DiscoverView = "organisations" | "events" | "library";
 export type Screen =
-  | { screen: "home" } | { screen: "discover"; view?: DiscoverView } | { screen: "community"; view?: "conversations" | "peers" }
+  | { screen: "home" } | { screen: "discover"; view?: DiscoverView } | { screen: "community"; view?: "conversations" | "stories" | "peers" }
   | { screen: "messages" } | { screen: "profile" } | { screen: "search" } | { screen: "notifications" } | { screen: "support" }
   | { screen: "organisation"; id: string } | { screen: "event"; id: string } | { screen: "resource"; id: string }
-  | { screen: "thread"; id: string } | { screen: "peer"; id: string } | { screen: "conversation"; id: string };
+  | { screen: "thread"; id: string } | { screen: "story"; id: string } | { screen: "share" } | { screen: "peer"; id: string } | { screen: "conversation"; id: string };
 
 const roots: Record<Tab, Screen> = {
   home: { screen: "home" }, discover: { screen: "discover" }, community: { screen: "community" }, messages: { screen: "messages" }, profile: { screen: "profile" },
@@ -23,7 +23,7 @@ const roots: Record<Tab, Screen> = {
 /** The tab that a screen belongs to when it is opened from outside the phone. */
 const homeTab: Record<Screen["screen"], Tab> = {
   home: "home", search: "home", notifications: "home", support: "home", discover: "discover", organisation: "discover", event: "discover", resource: "discover",
-  community: "community", thread: "community", peer: "community", messages: "messages", conversation: "messages", profile: "profile",
+  community: "community", thread: "community", story: "community", share: "community", peer: "community", messages: "messages", conversation: "messages", profile: "profile",
 };
 
 export const emptyRequest: SupportRequest = { who: null, region: null, language: null, age: null, need: null, mode: null, contact: null };

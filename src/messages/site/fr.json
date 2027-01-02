@@ -497,5 +497,22 @@
     "none": "Aucun résultat pour cette recherche.",
     "correctLink": "Demander une correction",
     "map": "Les voir sur la carte"
+  },
+  "voices": {
+    "title": "Plusieurs voix. <a>Une communauté.</a>",
+    "experiences": "Des expériences différentes.",
+    "countries": "Des pays différents.",
+    "languages": "Des langues différentes.",
+    "shared": "Une communauté partagée.",
+    "hint": "Choisissez une personne pour l’écouter.",
+    "note": "Personnes fictives. Photographies d’illustration.",
+    "invite": "Chaque voix a une histoire. Nous aimerions entendre la vôtre.",
+    "inviteText": "Le partage de récits est prévu pour l’avenir. Les mots ou la photo d’une personne n’apparaîtraient jamais sans son accord clair, et elle pourrait les modifier ou les retirer à tout moment.",
+    "inviteCta": "Voir comment le partage pourrait fonctionner",
+    "read": "Lire l’histoire de {name}",
+    "close": "Revenir à tout le monde",
+    "previous": "Personne précédente",
+    "next": "Personne suivante",
+    "alt": "Photographies de onze personnes dont le visage n’est pas reconnaissable. Elles se rassemblent en un anneau, comme le logo StamConnect, avec une place laissée libre."
   }
 }
