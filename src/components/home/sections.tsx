@@ -6,6 +6,7 @@ import { Link } from "@/i18n/routing";
 import { localeInfo, locales, type Locale } from "@/i18n/locales";
 import { organisationById } from "@/data/organisations";
 import { memberById, threadById } from "@/data/community";
+import { dateFormat } from "@/lib/intl";
 import { eventStart } from "@/lib/dates";
 import { filterEvents } from "@/lib/filters";
 import { useNames, useToday } from "@/lib/hooks";
@@ -61,7 +62,7 @@ export function EventsPreview() {
           <ul>
             {list.map((e) => {
               const start = today && eventStart(e, today);
-              const part = (o: Intl.DateTimeFormatOptions) => (start ? new Intl.DateTimeFormat(tag, o).format(start) : " ");
+              const part = (o: Intl.DateTimeFormatOptions) => (start ? dateFormat(tag, o).format(start) : " ");
               return (
                 <li key={e.id} className="border-b border-line">
                   <Link href={`/events#${e.id}`} className="group grid grid-cols-[4.5rem_minmax(0,1fr)] gap-x-5 py-6 sm:grid-cols-[6rem_minmax(0,1fr)_auto] sm:items-center">
@@ -161,6 +162,7 @@ export function SupportPreview() {
 }
 
 const taglines: Record<Locale, string> = {
+  ms: "Satu platform. Banyak organisasi. Satu komuniti global.", af: "Een platform. Baie organisasies. Een wêreldwye gemeenskap.", fil: "Isang platform. Maraming organisasyon. Isang pandaigdigang komunidad.", fa: "یک پلتفرم. سازمان‌های بسیار. یک جامعهٔ جهانی.", zu: "Inkundla eyodwa. Izinhlangano eziningi. Umphakathi owodwa womhlaba wonke.", ne: "एउटै मञ्च। धेरै संस्था। एउटै विश्व समुदाय।", ta: "ஒரே தளம். பல அமைப்புகள். ஒரே உலகச் சமூகம்.", th: "หนึ่งแพลตฟอร์ม หลายองค์กร หนึ่งชุมชนโลก", am: "አንድ መድረክ። ብዙ ድርጅቶች። አንድ ዓለም አቀፍ ማኅበረሰብ።",
   sv: "En plattform. Många organisationer. En global gemenskap.", sw: "Jukwaa moja. Mashirika mengi. Jumuiya moja ya dunia.", ha: "Dandali ɗaya. Ƙungiyoyi da yawa. Al’ummar duniya ɗaya.", id: "Satu wadah. Banyak organisasi. Satu komunitas dunia.", vi: "Một nền tảng. Nhiều tổ chức. Một cộng đồng toàn cầu.", ko: "하나의 플랫폼. 많은 단체. 하나의 세계 공동체.",
   it: "Una piattaforma. Molte organizzazioni. Una comunità globale.", nl: "Eén platform. Veel organisaties. Eén wereldwijde gemeenschap.", pl: "Jedna platforma. Wiele organizacji. Jedna światowa społeczność.", tr: "Tek platform. Birçok kuruluş. Tek bir küresel topluluk.", ur: "ایک پلیٹ فارم۔ بہت سی تنظیمیں۔ ایک عالمی برادری۔", bn: "একটি মঞ্চ। বহু সংগঠন। একটি বিশ্ব সম্প্রদায়।",
   en: "One platform. Many organisations. One global community.", fr: "Une plateforme. De nombreuses organisations. Une communauté mondiale.", es: "Una plataforma. Muchas organizaciones. Una comunidad mundial.",

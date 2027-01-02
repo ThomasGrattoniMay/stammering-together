@@ -256,7 +256,7 @@
   },
   "languagesHome": {
     "title": "Not translated afterwards. Multilingual from the start.",
-    "text": "Choose a language and read the same promise. The website and the app both work in twenty-one languages, and more can be added.",
+    "text": "Choose a language and read the same promise. The website and the app both work in thirty languages, and more can be added.",
     "choose": "Show in",
     "note": "These translations are drafts that need review by people who speak each language. Clinical, consent and safeguarding information would always be reviewed by a person before publication."
   },
@@ -414,7 +414,7 @@
     },
     "app": {
       "title": "Explore the app",
-      "description": "Try the interactive demonstration: find charities, events, information, community and support in twenty-one languages."
+      "description": "Try the interactive demonstration: find charities, events, information, community and support in thirty languages."
     },
     "network": {
       "title": "Global network",
@@ -521,7 +521,7 @@
     "text": "We would rather be clear than impressive.",
     "works": {
       "title": "Works today",
-      "one": "The website, in twenty-one languages, including right-to-left Arabic and Urdu. The translations are drafts.",
+      "one": "The website, in thirty languages, including right-to-left Arabic, Persian and Urdu. The translations are drafts.",
       "two": "The map and directory, with real organisations listed from public information.",
       "three": "Search, filters, calendar downloads and links to original resources.",
       "four": "Every control in the phone and the dashboard, using data in your browser."

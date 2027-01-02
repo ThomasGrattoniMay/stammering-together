@@ -1,0 +1,518 @@
+{
+  "common": {
+    "skip": "Gaan na inhoud",
+    "englishOnly": "Hierdie deel is voorlopig net in Engels beskikbaar.",
+    "seeInApp": "Sien dit in die app"
+  },
+  "nav": {
+    "main": "Hoof",
+    "vision": "Ons visie",
+    "app": "Verken die app",
+    "network": "Wêreldwye netwerk",
+    "charities": "Vir liefdadigheidsorganisasies",
+    "about": "Oor ons",
+    "events": "Geleenthede en biblioteek",
+    "faq": "Vrae",
+    "contact": "Kontak",
+    "involved": "Raak betrokke",
+    "demo": "Oor hierdie demonstrasie",
+    "cta": "Word ’n stigtersvennoot",
+    "open": "Maak kieslys oop",
+    "close": "Maak kieslys toe",
+    "language": "Taal"
+  },
+  "footer": {
+    "nav": "Voetskrif",
+    "line": "Een platform. Baie organisasies. Een wêreldwye gemeenskap.",
+    "notice": "Hierdie webwerf demonstreer ’n voorgestelde platform. Dit is nie ’n geregistreerde liefdadigheidsorganisasie nie, geen organisasie het nog aangesluit nie, en die app is nie in werking nie. Mense, boodskappe, geleenthede en syfers in die demonstrasies is fiktief. Werklike organisasies word slegs uit openbare inligting gelys."
+  },
+  "phone": {
+    "label": "Interaktiewe demonstrasie van die app",
+    "demo": "Demonstrasie, voorbeelddata",
+    "reset": "Stel terug",
+    "expand": "Maak volskerm oop",
+    "close": "Maak die app toe"
+  },
+  "hero": {
+    "label": "’n Inisiatief vir die wêreldwye hakkelgemeenskap",
+    "title": "Ons verbind die wêreld van <a>hakkel.</a>",
+    "text": "Stel jou een plek voor waar mense wat hakkel ondersteuning kan ontdek, met ander kan verbind en die werk van liefdadigheidsorganisasies regoor die wêreld kan verken. Ons bou ’n platform om daardie visie moontlik te maak.",
+    "cta": "Word ’n stigtersvennoot",
+    "cta2": "Verken die app",
+    "note": "’n Onafhanklike inisiatief op soek na organisasies as stigtersvennote.",
+    "languages": "Kies die taal van die app",
+    "languagesHint": "Tik op ’n groet. Die app verander van taal."
+  },
+  "mission": {
+    "statement": "Waar jy woon, die taal wat jy praat en jou omstandighede behoort nie te bepaal of jy ondersteuning, of mekaar, kan vind nie.",
+    "one": "Regoor die wêreld doen liefdadigheidsorganisasies en selfhelpgroepe reeds hierdie werk met groot sorg. Baie daarvan is van buite af moeilik om te vind.",
+    "two": "Ons wil daardie werk op een veeltalige platform saambring, sodat meer mense ontdek wat reeds bestaan."
+  },
+  "challenge": {
+    "title": "Ondersteuning bestaan. Dit behoort makliker te wees om te vind.",
+    "text": "’n Groep hier, ’n pamflet daar, ’n video wat een keer in ’n klets gedeel is. Nuttige inligting is oor baie webwerwe, tale en lande versprei, en die meeste mense sien net ’n klein deel daarvan.",
+    "evidence": "Hakkel is algemeen. Die <link>NHS skat</link> dat dit ongeveer 1 uit 50 volwassenes raak, en dat ongeveer 1 uit 12 jong kinders deur ’n fase daarvan gaan.",
+    "toggle": "Vergelyk",
+    "today": "Vandag",
+    "together": "Saam",
+    "todayNote": "’n Illustrasie van waar een persoon dalk moet soek.",
+    "togetherNote": "Dieselfde sewe dinge, elk steeds die eiendom van die organisasie wat dit gemaak het.",
+    "slips": {
+      "group": {
+        "what": "Aandgroep, tweede Dinsdag",
+        "where": "Op ’n organisasie se webwerf"
+      },
+      "leaflet": {
+        "what": "Pamflet vir onderwysers",
+        "where": "In ’n kliniek se wagkamer"
+      },
+      "post": {
+        "what": "Werkswinkel oor werksonderhoude",
+        "where": "In ’n plasing op sosiale media"
+      },
+      "newsletter": {
+        "what": "Gesinsnaweek, laaste plekke",
+        "where": "In ’n nuusbrief vir lede"
+      },
+      "chat": {
+        "what": "“Ken iemand ’n groep in Arabies?”",
+        "where": "In ’n private groepklets"
+      },
+      "pdf": {
+        "what": "Gids vir ouers, in Frans",
+        "where": "In ’n PDF, bladsy 14"
+      },
+      "talk": {
+        "what": "Praatjie deur studente wat hakkel",
+        "where": "Op ’n videokanaal"
+      }
+    }
+  },
+  "model": {
+    "seat": "Almal behou hul eie stoel.",
+    "table": "Ons bou <a>die tafel.</a>",
+    "text": "Deur bestaande organisasies saam te bring, kan ons hul gesamentlike werk makliker vindbaar, toegankliker en beter verbind maak.",
+    "alt": "’n Ronde tafel van bo gesien. Rondom dit sit organisasies, geleenthede, hulpbronne, dienste, mense wat hakkel, gesinne en gelykes. Die gedeelde platform is die tafel in die middel.",
+    "invite": "Daar is plek vir jou organisasie aan hierdie tafel.",
+    "hint": "Kies ’n stoel om te sien wat dit bydra.",
+    "list": "Lees as ’n lys",
+    "previous": "Vorige stoel",
+    "next": "Volgende stoel",
+    "seats": {
+      "organisations": {
+        "name": "Liefdadigheids- en ander organisasies",
+        "short": "Organisasies",
+        "text": "Bring kundigheid, vertroue en jare se werk. Hulle behou hul naam, onafhanklikheid, webwerf en gemeenskap.",
+        "reach": "Jare se plaaslike kennis kan mense ver buite een land help."
+      },
+      "events": {
+        "name": "Geleenthede",
+        "short": "Geleenthede",
+        "text": "Een keer deur die organiseerder gelys, en dan gewys aan mense wat daardie taal praat, in hul eie tydsone.",
+        "reach": "’n Aand in Leeds kan iemand verwelkom wat uit Lagos luister."
+      },
+      "resources": {
+        "name": "Artikels en gidse",
+        "short": "Gidse",
+        "text": "Bly op die uitgewer se eie webwerf. Die platform help mense om dit te vind en stuur lesers daarheen.",
+        "reach": "’n Gids wat een keer geskryf is, kan in baie tale gevind word."
+      },
+      "services": {
+        "name": "Ondersteuningsdienste",
+        "short": "Ondersteuning",
+        "text": "Elke organisasie besluit wat hy aanbied en of hy navrae aanvaar. Niks word sonder toestemming gedeel nie.",
+        "reach": "Iemand wat hulp nodig het, kan uitvind wie dit aanbied, waar hulle ook al woon."
+      },
+      "people": {
+        "name": "Mense wat hakkel",
+        "short": "Mense",
+        "text": "Soek wat hulle wil hê, in die taal wat hulle verkies, sonder dat hulle ’n rekening nodig het om rond te kyk.",
+        "reach": "Niemand hoef alleen te soek nie, of in ’n taal wat nie hul eie is nie."
+      },
+      "families": {
+        "name": "Gesinne",
+        "short": "Gesinne",
+        "text": "Vind duidelike inligting en ander ouers wat dieselfde vrae gevra het.",
+        "reach": "Een ouer se vraag kan baie ander help."
+      },
+      "peers": {
+        "name": "Verbindings tussen gelykes",
+        "short": "Gelykes",
+        "text": "Mense met ervaring om te deel, en mense wat dit graag wil hoor, slegs verbind wanneer albei instem.",
+        "reach": "Iemand wat verstaan, woon dalk op ’n ander kontinent."
+      }
+    }
+  },
+  "map": {
+    "title": "Goeie werk gebeur op <a>elke kontinent.</a>",
+    "text": "Die ambisie is om organisasies oor lande, tale en gemeenskappe heen te verbind. Hierdie kaart begin met wat reeds openbaar is, en wys hoe ’n voller netwerk kan lyk.",
+    "search": "Soek op naam, stad of land",
+    "count": "{count, plural, =0 {Geen organisasies nie} one {# organisasie} other {# organisasies}}",
+    "results": "Organisasies",
+    "view": "Aansig",
+    "back": "Alle organisasies",
+    "where": "Waar",
+    "country": "Land",
+    "status": "Inskrywing",
+    "type": "Soort organisasie",
+    "meeting": "Hoe hulle ontmoet",
+    "google": "Maak in Google Maps oop",
+    "legend": {
+      "confirmed": "Het skriftelik ingestem om deel te neem. Daar is nog geen nie.",
+      "listed": "’n Werklike organisasie, uit openbare inligting gewys. Nie ’n vennoot nie, en geen goedkeuring word geïmpliseer nie.",
+      "illustrative": "Fiktief, om te wys hoe ’n volledige profiel kan lyk."
+    },
+    "more": "Maak die volledige gids oop",
+    "pick": "Kies ’n organisasie om dit op Google Maps te sien"
+  },
+  "tour": {
+    "title": "Neem die app vir ’n stappie",
+    "text": "Alles op die foon werk. Verken dit self, of laat die toer jou ses plekke wys om te begin.",
+    "play": "Speel die toer",
+    "pause": "Onderbreek",
+    "steps": {
+      "discover": {
+        "name": "Ontdek organisasies",
+        "text": "Soek op land, taal of soort ondersteuning, as ’n lys of op ’n kaart."
+      },
+      "events": {
+        "name": "Verken geleenthede",
+        "text": "Sien die organiseerder se tyd en jou eie, wat dit kos en hoe toeganklik dit is."
+      },
+      "library": {
+        "name": "Vind inligting",
+        "text": "Versamelings vir ouers, studente en mense by die werk, gekoppel aan die oorspronklike bron."
+      },
+      "community": {
+        "name": "Sluit by die gemeenskap aan",
+        "text": "Gesprekke sonder volgertellings of gewildheidspunte."
+      },
+      "support": {
+        "name": "Vra vir ondersteuning",
+        "text": "Sewe kort vrae, duidelike redes vir elke voorstel, en toestemming voordat enigiets gedeel word."
+      },
+      "languages": {
+        "name": "Verbind oor tale heen",
+        "text": "Lees ’n plasing in die taal waarin dit geskryf is, of vra vir ’n vertaling."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Een kalender, deur <a>baie hande</a> bygehou.",
+    "text": "Dit is nie meer nodig om ’n dosyn webwerwe en nuusbriewe na te gaan nie. Elke organisasie voeg sy eie geleenthede by, en almal kan dit vind.",
+    "fictional": "Voorbeeldgeleenthede deur fiktiewe organisasies.",
+    "all": "Alle geleenthede en die kalender",
+    "libraryTitle": "’n Biblioteek wat na die bron wys",
+    "libraryText": "Hierdie skakels is werklik. Elkeen lei na die organisasie wat dit geskryf het, want hul werk behoort in hul eie woorde gelees te word."
+  },
+  "communityHome": {
+    "title": "Verstaan word, sonder om te verduidelik",
+    "text": "Mense deel hoe ’n gewone dag is, vra mekaar dinge en verskil vriendelik. Sommige is in terapie en ander nie. Albei hoort hier.",
+    "fictional": "’n Fiktiewe gesprek wat vir hierdie demonstrasie geskryf is.",
+    "peerTitle": "Altyd duidelik met wie jy praat",
+    "peerText": "Portuurondersteuners bied eie ervaring. Hulle is nie terapeute nie, en die app laat die twee nooit verwar word nie.",
+    "roles": {
+      "member": "Enigiemand wat deelneem",
+      "peer": "Deel eie ervaring",
+      "mentor": "Het opleiding by ’n organisasie voltooi",
+      "charity": "Praat namens ’n organisasie",
+      "professional": "Het ’n toepaslike kwalifikasie"
+    }
+  },
+  "supportHome": {
+    "title": "Van vind tot gehelp word",
+    "text": "’n Paar rustige vrae lei na organisasies wat pas, met die rede vir elke voorstel. Die persoon kies een, of geen.",
+    "cta": "Probeer die ondersteuningsreis",
+    "choose": "Jy besluit wat gedeel word",
+    "receipt": "Wat die organisasie sou sien",
+    "nothing": "Niks nie",
+    "withdraw": "In ’n lewendige diens kan jy dit enige tyd terugtrek.",
+    "share": {
+      "need": {
+        "label": "Wat sou help",
+        "value": "Sluit by ’n groep aan"
+      },
+      "language": {
+        "label": "Taal",
+        "value": "Portugees"
+      },
+      "region": {
+        "label": "Breë streek",
+        "value": "Suid-Amerika"
+      },
+      "age": {
+        "label": "Ouderdomsgroep",
+        "value": "Volwassene"
+      },
+      "contact": {
+        "label": "Hoe om te antwoord",
+        "value": "Per teksboodskap"
+      },
+      "name": {
+        "label": "Voornaam",
+        "value": "Voorbeeldnaam"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Nie agterna vertaal nie. Van die begin af veeltalig.",
+    "text": "Kies ’n taal en lees dieselfde belofte. Die webwerf en die app werk albei in dertig tale, en meer kan bygevoeg word.",
+    "choose": "Wys in",
+    "note": "Hierdie vertalings is konsepte wat deur sprekers van elke taal nagegaan moet word. Kliniese, toestemmings- en beskermingsinligting sal altyd voor publikasie deur ’n mens nagegaan word."
+  },
+  "benefits": {
+    "title": "Jou werk. ’n Wyer bereik. ’n Sterker <a>wêreldwye gemeenskap.</a>",
+    "text": "Hakkelorganisasies regoor die wêreld bied reeds onskatbare ondersteuning, hulpbronne en geleenthede. Ons ambisie is om daardie werk op een toeganklike platform saam te bring, sodat meer mense die ondersteuning ontdek wat reeds bestaan.",
+    "gainTitle": "Wat deelname kan bied",
+    "gain": {
+      "visible": {
+        "name": "Wees makliker om te vind",
+        "text": "Iemand wat in jou taal of naby jou soek, kan jou organisasie vind sonder om reeds die naam te ken."
+      },
+      "events": {
+        "name": "Maak die saal vol",
+        "text": "Voeg ’n geleentheid een keer by en dit verskyn in die gedeelde kalender, in volgers se voere en in soektogte."
+      },
+      "reach": {
+        "name": "Word wyer gelees",
+        "text": "Jou gidse bly op jou webwerf, en bereik lesers op plekke waar jou nuusbrief nie kom nie."
+      },
+      "enquiries": {
+        "name": "Ontvang beter voorbereide navrae",
+        "text": "Mense kom met kennis van wat jy aanbied en het ingestem om hul vraag met jou te deel."
+      },
+      "learn": {
+        "name": "Werk saam met ander",
+        "text": "Ontmoet organisasies met dieselfde vrae, en beplan veldtogte of geleenthede saam."
+      }
+    },
+    "notTitle": "Wat dit nie beteken nie",
+    "not": {
+      "independence": "Om jou onafhanklikheid of identiteit prys te gee",
+      "website": "Om jou webwerf te vervang",
+      "ownership": "Om eienaarskap van jou hulpbronne te verloor",
+      "services": "Om beheer oor jou dienste oor te gee",
+      "data": "Om vertroulike inligting outomaties te deel",
+      "money": "Om ’n finansiële verbintenis aan te gaan"
+    },
+    "honest": "Ons kan nie groei in gehoor, befondsing of ’n aantal navrae belowe nie, en ons sal nie voorgee nie."
+  },
+  "dashboard": {
+    "title": "Jou organisasie, in jou hande",
+    "text": "Dit is ’n werkende demonstrasie van wat ’n deelnemende organisasie kan bestuur. Skep ’n geleentheid en dit verskyn op die foon op hierdie bladsy.",
+    "englishOnly": "Hierdie demonstrasie is voorlopig net in Engels beskikbaar.",
+    "cta": "Probeer die paneelbord"
+  },
+  "invitation": {
+    "title": "Help om die toekoms van wêreldwye hakkelondersteuning te vorm.",
+    "text": "Geen stigtersvennote is nog bevestig nie. Dit is juis die punt van hierdie uitnodiging: om die platform te ontwerp saam met die organisasies wat hierdie gemeenskap die beste ken.",
+    "cta": "Toon belangstelling",
+    "cta2": "Wat dit vir organisasies beteken",
+    "can": {
+      "feedback": "Gee terugvoer oor die voorstel",
+      "needs": "Wys op behoeftes waarin nie voorsien word nie",
+      "safety": "Gee raad oor toeganklikheid en beskerming",
+      "tools": "Vorm die gereedskap wat organisasies sal gebruik",
+      "pilot": "Sluit aan by ’n toekomstige loodsprojek, as albei kante instem"
+    },
+    "none": "Om dit saam te verken, verbind jou tot niks nie."
+  },
+  "founder": {
+    "title": "Dit het met ’n eenvoudige vraag begin",
+    "role": "Stigter",
+    "photo": "Foto volg later",
+    "more": "Meer oor die stigter"
+  },
+  "faq": {
+    "title": "Billike vrae",
+    "text": "Waar iets nog nie besluit is nie, sê ons so.",
+    "open": "Nog nie besluit nie",
+    "all": "Lees al die vrae"
+  },
+  "form": {
+    "title": "Begin ’n gesprek",
+    "text": "Vertel ons wie jy is en wat jou interesseer. Dit neem sowat twee minute en verbind jou tot niks nie.",
+    "after": {
+      "one": "Ons lees wat jy stuur en antwoord persoonlik.",
+      "two": "Ons gesels, skriftelik of per oproep, wat jy ook al verkies.",
+      "three": "Jy besluit of jy verder wil gaan."
+    },
+    "or": "Of skryf aan",
+    "demoNotice": "Hierdie vorm is ’n demonstrasie. Niks wat jy tik, word gestuur of gestoor nie.",
+    "organisation": "Organisasie",
+    "country": "Land",
+    "website": "Webwerf",
+    "contactName": "Jou naam",
+    "role": "Jou rol",
+    "email": "E-posadres",
+    "language": "Voorkeurtaal",
+    "interests": "Waaroor wil jy graag praat?",
+    "interest": {
+      "listing": "Lys ons organisasie",
+      "events": "Bevorder geleenthede",
+      "resources": "Deel hulpbronne",
+      "enquiries": "Ontvang navrae oor ondersteuning",
+      "community": "Samewerking in die gemeenskap",
+      "pilot": "Neem deel aan ’n loodsprojek",
+      "feedback": "Gee terugvoer",
+      "international": "Internasionale vennootskappe"
+    },
+    "message": "Enigiets wat jy wil byvoeg",
+    "optional": "opsioneel",
+    "consent": "Ek stem in dat hierdie besonderhede gebruik mag word om op hierdie blyk van belangstelling te antwoord.",
+    "privacyDemo": "In demonstrasiemodus bly die besonderhede in hierdie blaaieroortjie en verdwyn wanneer jy dit toemaak.",
+    "privacyLive": "Jou besonderhede word slegs gebruik om jou te antwoord. Dit word nie gedeel nie, en jy kan vra dat dit uitgevee word.",
+    "submit": "Stuur",
+    "submitDemo": "Voltooi die demonstrasie",
+    "error": {
+      "organisation": "Voer die naam van jou organisasie in.",
+      "country": "Voer ’n land in.",
+      "website": "Voer ’n webadres in soos example.org, of laat dit leeg.",
+      "contactName": "Voer jou naam in.",
+      "role": "Voer jou rol in.",
+      "email": "Voer ’n e-posadres in soos name@example.org.",
+      "interests": "Kies ten minste een onderwerp.",
+      "consent": "Merk die blokkie sodat ons kan antwoord."
+    },
+    "demoTitle": "Niks is gestuur nie",
+    "demoText": "Die vorm werk, maar is nog nie aan ’n inkassie gekoppel nie. Jy kan ’n afskrif hou van wat jy geskryf het.",
+    "sentTitle": "Dankie. Jou boodskap is gestuur.",
+    "sentText": "Ons sal antwoord na die e-posadres wat jy gegee het.",
+    "failedTitle": "Jou boodskap is nie gestuur nie",
+    "failedText": "Iets het langs die pad verkeerd geloop. Hou ’n afskrif hieronder en probeer asseblief weer.",
+    "download": "Laai ’n afskrif af",
+    "byEmail": "Stuur dit per e-pos",
+    "again": "Terug na die vorm",
+    "subject": "Blyk van belangstelling"
+  },
+  "eventsPage": {
+    "title": "Geleenthede en biblioteek",
+    "text": "Alles op een plek, wie dit ook al organiseer. Tye word in jou eie tydsone gewys.",
+    "type": "Soort geleentheid",
+    "near": "Land",
+    "date": "Wanneer",
+    "week": "Volgende 7 dae",
+    "fortnight": "Volgende 14 dae",
+    "month": "Volgende 30 dae",
+    "fictional": "Alle geleenthede hier is fiktiewe voorbeelde deur fiktiewe organisasies.",
+    "count": "{count, plural, =0 {Geen geleenthede nie} one {# geleentheid} other {# geleenthede}}",
+    "previous": "Vorige maand",
+    "next": "Volgende maand",
+    "close": "Maak toe",
+    "libraryTitle": "Die biblioteek",
+    "libraryText": "Inskrywings met ’n skakel lei na die oorspronklike op die uitgewer se webwerf. Voorbeelde is gemerk.",
+    "collections": "Versamelings"
+  },
+  "vision": {
+    "title": "’n Wêreld waar niemand wat hakkel geïsoleer is nie.",
+    "text": "Ons missie is om die wêreldwye hakkelgemeenskap te verenig deur ’n veeltalige platform wat inligting, geleenthede, verbindings en ondersteuning makliker bereikbaar maak, waar mense ook al is.",
+    "principlesTitle": "Waarby ons hou",
+    "principles": {
+      "collaboration": {
+        "name": "Samewerking, nie mededinging nie",
+        "text": "Ons bring bestaande organisasies saam en gee erkenning vir hul werk."
+      },
+      "connection": {
+        "name": "Verbinding, nie vervanging nie",
+        "text": "Organisasies behou hul identiteit, hul dienste en hul verhoudings."
+      },
+      "borders": {
+        "name": "Geen grense nie",
+        "text": "’n Aanlyn groep op ’n ander kontinent is dalk presies die regte een."
+      },
+      "respect": {
+        "name": "Elke ervaring tel",
+        "text": "Daar is nie net een manier om te hakkel nie en nie net een manier om daaroor te voel nie. Niemand hier hoef reggemaak te word nie."
+      },
+      "languages": {
+        "name": "Elke taal is belangrik",
+        "text": "Plaaslike tale en kulture kom eerste, met vertaling as ’n brug."
+      },
+      "judgement": {
+        "name": "Ondersteuning sonder oordeel",
+        "text": "Mense kies wat hulle wil hê, ook niks nie."
+      }
+    },
+    "dayTitle": "’n Dag in die gemeenskap",
+    "dayText": "Vyf illustratiewe scenario’s. Dit is nie getuigskrifte nie, en die mense is nie werklik nie."
+  },
+  "appPage": {
+    "safeTitle": "Veiligheid moet eerste kom",
+    "safeText": "’n Lewendige gemeenskap kan mense van verskillende ouderdomme insluit. Hierdie is vereistes vir ’n toekomstige diens. Dit is nog nie gebou of goedgekeur nie.",
+    "safeLink": "Wat werklik is en wat gesimuleer is",
+    "safe": {
+      "age": "Ervarings wat by ouderdom pas, met gepaste ouderdomsbevestiging",
+      "moderation": "Opgeleide moderators, met aanmelding en blokkering by elke gesprek",
+      "messaging": "Boodskappe slegs met toestemming, en geen tussen volwassenes en kinders nie",
+      "location": "Geen presiese liggings nie, ooit",
+      "peers": "Opleiding en toesig vir elke portuurondersteuner",
+      "escalation": "Duidelike stappe om ’n beskermingsbekommernis te opper en dringende hulp te bereik"
+    }
+  },
+  "networkPage": {
+    "correct": "As jy ’n organisasie verteenwoordig wat hier gelys is en iets reggestel of verwyder wil hê, kontak ons asseblief."
+  },
+  "charitiesPage": {
+    "phoneTitle": "En dít is wat mense sou sien",
+    "phoneText": "Die foon en die paneelbord deel dieselfde voorbeelddata. Publiseer ’n geleentheid hierbo, en vind dit dan hier onder Geleenthede."
+  },
+  "contactPage": {
+    "title": "Kontak ons",
+    "text": "Hierdie is ’n klein, onafhanklike inisiatief. Boodskappe word deur die stigter gelees.",
+    "charity": "Jy werk saam met ’n organisasie",
+    "charityText": "Die belangstellingsvorm is die beste plek om te begin.",
+    "charityCta": "Toon belangstelling",
+    "write": "Jy wil liewer skryf",
+    "noEmail": "’n E-posadres sal binnekort hier gepubliseer word.",
+    "support": "Jy soek ondersteuning",
+    "supportText": "Die platform loop nog nie, so ons kan nie self ondersteuning bied nie. Die gids lys organisasies wat dalk kan help.",
+    "supportCta": "Sien die gids",
+    "urgent": "Dit is dringend",
+    "urgentText": "Hierdie webwerf is nie ’n nooddiens nie. In ’n noodgeval, skakel die noodnommer waar jy is."
+  },
+  "photos": {
+    "note": "Illustratiewe foto",
+    "laugh": "Twee mense sit op ’n vloer en lag saam terwyl ’n derde agter hulle lees",
+    "dawn": "Vier vriende met hul arms om mekaar kyk na die sonsopkoms",
+    "hands": "Twee mense sit naby mekaar en gesels, met gevoude hande",
+    "friends": "Drie vriende op ’n klipmuur lag, met ’n mistige woud agter hulle"
+  },
+  "directory": {
+    "title": "Vind ondersteuning, <a>land vir land.</a>",
+    "text": "Kies ’n land om sy organisasies te sien en hoe om hulle te bereik.",
+    "search": "Soek vir ’n land of organisasie",
+    "all": "Alle lande",
+    "profile": "Bekyk profiel",
+    "contact": "Kontak",
+    "email": "E-pos",
+    "phone": "Telefoon",
+    "helpline": "Hulplyn",
+    "address": "Adres",
+    "form": "Kontakvorm",
+    "openForm": "Maak die vorm oop",
+    "about": "Oor die organisasie",
+    "noContact": "Geen kontakbesonderhede wat ons by die organisasie self kon bevestig nie.",
+    "checked": "Openbare besonderhede, in Januarie 2027 nagegaan.",
+    "more": "Meer in {place}",
+    "none": "Niks pas by daardie soektog nie.",
+    "correctLink": "Vra vir ’n regstelling",
+    "map": "Sien hulle op die kaart"
+  },
+  "voices": {
+    "title": "Baie stemme. <a>Een gemeenskap.</a>",
+    "experiences": "Verskillende ervarings.",
+    "countries": "Verskillende lande.",
+    "languages": "Verskillende tale.",
+    "shared": "Een gedeelde gemeenskap.",
+    "hint": "Kies iemand om van hulle te hoor.",
+    "note": "Fiktiewe mense. Illustratiewe foto’s.",
+    "invite": "Elke stem het ’n storie. Ons hoor graag joune.",
+    "inviteText": "Die deel van stories word vir die toekoms beplan. Niemand se woorde of foto sou sonder hul duidelike toestemming verskyn nie, en hulle kan dit enige tyd verander of verwyder.",
+    "inviteCta": "Sien hoe deel kan werk",
+    "read": "Lees {name} se storie",
+    "close": "Terug na almal",
+    "previous": "Vorige persoon",
+    "next": "Volgende persoon",
+    "alt": "Foto’s van elf mense wie se gesigte nie herken kan word nie. Hulle kom in ’n ring bymekaar, soos die StamConnect-logo, met een oop plek."
+  }
+}

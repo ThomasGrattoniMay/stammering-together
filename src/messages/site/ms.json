@@ -1,0 +1,518 @@
+{
+  "common": {
+    "skip": "Langkau ke kandungan",
+    "englishOnly": "Bahagian ini buat masa ini hanya tersedia dalam bahasa Inggeris.",
+    "seeInApp": "Lihat dalam aplikasi"
+  },
+  "nav": {
+    "main": "Utama",
+    "vision": "Visi kami",
+    "app": "Terokai aplikasi",
+    "network": "Rangkaian global",
+    "charities": "Untuk badan amal",
+    "about": "Perihal",
+    "events": "Acara dan perpustakaan",
+    "faq": "Soalan",
+    "contact": "Hubungi",
+    "involved": "Sertai kami",
+    "demo": "Perihal demonstrasi ini",
+    "cta": "Jadi rakan pengasas",
+    "open": "Buka menu",
+    "close": "Tutup menu",
+    "language": "Bahasa"
+  },
+  "footer": {
+    "nav": "Pengaki",
+    "line": "Satu platform. Banyak organisasi. Satu komuniti global.",
+    "notice": "Laman web ini menunjukkan cadangan sebuah platform. Ia bukan badan amal berdaftar, belum ada organisasi yang menyertainya, dan aplikasi ini belum beroperasi. Orang, mesej, acara dan angka dalam demonstrasi adalah rekaan. Organisasi sebenar disenaraikan daripada maklumat awam sahaja."
+  },
+  "phone": {
+    "label": "Demonstrasi aplikasi interaktif",
+    "demo": "Demonstrasi, data contoh",
+    "reset": "Set semula",
+    "expand": "Buka skrin penuh",
+    "close": "Tutup aplikasi"
+  },
+  "hero": {
+    "label": "Inisiatif untuk komuniti gagap sedunia",
+    "title": "Menghubungkan dunia <a>gagap.</a>",
+    "text": "Bayangkan satu tempat di mana orang yang gagap boleh mencari sokongan, berhubung dengan orang lain dan meneroka kerja badan amal di seluruh dunia. Kami membina platform untuk menjadikan visi itu mungkin.",
+    "cta": "Jadi rakan pengasas",
+    "cta2": "Terokai aplikasi",
+    "note": "Inisiatif bebas yang mencari badan amal sebagai rakan pengasas.",
+    "languages": "Pilih bahasa aplikasi",
+    "languagesHint": "Sentuh satu ucapan. Bahasa aplikasi akan bertukar."
+  },
+  "mission": {
+    "statement": "Tempat tinggal, bahasa dan keadaan hidup anda tidak sepatutnya menentukan sama ada anda dapat mencari sokongan, atau mencari satu sama lain.",
+    "one": "Di seluruh dunia, badan amal dan kumpulan bantu diri sudah melakukan kerja ini dengan penuh teliti. Sebahagian besarnya sukar ditemui dari luar.",
+    "two": "Kami mahu menyatukan kerja itu pada satu platform berbilang bahasa, supaya lebih ramai orang menemui apa yang sudah ada."
+  },
+  "challenge": {
+    "title": "Sokongan memang wujud. Mencarinya patut lebih mudah.",
+    "text": "Satu kumpulan di sini, satu risalah di sana, satu video yang pernah dikongsi dalam sembang. Maklumat berguna bertaburan di banyak laman web, bahasa dan negara, dan kebanyakan orang hanya melihat sebahagian kecil daripadanya.",
+    "evidence": "Gagap adalah perkara biasa. <link>NHS menganggarkan</link> bahawa kira-kira 1 daripada 50 orang dewasa mengalaminya, dan kira-kira 1 daripada 12 kanak-kanak kecil melalui satu fasa gagap.",
+    "toggle": "Bandingkan",
+    "today": "Hari ini",
+    "together": "Bersama",
+    "todayNote": "Gambaran tempat-tempat yang mungkin perlu dicari oleh seseorang.",
+    "togetherNote": "Tujuh perkara yang sama, masing-masing masih milik organisasi yang menghasilkannya.",
+    "slips": {
+      "group": {
+        "what": "Kumpulan malam, Selasa kedua",
+        "where": "Di laman web badan amal"
+      },
+      "leaflet": {
+        "what": "Risalah untuk guru",
+        "where": "Di ruang menunggu klinik"
+      },
+      "post": {
+        "what": "Bengkel temu duga kerja",
+        "where": "Dalam hantaran media sosial"
+      },
+      "newsletter": {
+        "what": "Hujung minggu keluarga, tempat terakhir",
+        "where": "Dalam surat berita ahli"
+      },
+      "chat": {
+        "what": "“Ada sesiapa tahu kumpulan dalam bahasa Arab?”",
+        "where": "Dalam kumpulan sembang peribadi"
+      },
+      "pdf": {
+        "what": "Panduan untuk ibu bapa, dalam bahasa Perancis",
+        "where": "Dalam PDF, halaman 14"
+      },
+      "talk": {
+        "what": "Ceramah oleh pelajar yang gagap",
+        "where": "Di saluran video"
+      }
+    }
+  },
+  "model": {
+    "seat": "Setiap orang mengekalkan tempat duduk sendiri.",
+    "table": "Kami membina <a>mejanya.</a>",
+    "text": "Dengan menyatukan organisasi yang sedia ada, kita dapat menjadikan kerja bersama mereka lebih mudah ditemui, lebih mudah diakses dan lebih terhubung.",
+    "alt": "Sebuah meja bulat dilihat dari atas. Di sekelilingnya ada organisasi, acara, sumber, perkhidmatan, orang yang gagap, keluarga dan rakan sebaya. Platform bersama ialah meja di tengah.",
+    "invite": "Ada tempat untuk organisasi anda di meja ini.",
+    "hint": "Pilih tempat duduk untuk melihat sumbangannya.",
+    "list": "Baca sebagai senarai",
+    "previous": "Tempat duduk sebelumnya",
+    "next": "Tempat duduk seterusnya",
+    "seats": {
+      "organisations": {
+        "name": "Badan amal dan organisasi",
+        "short": "Badan amal",
+        "text": "Membawa kepakaran, kepercayaan dan kerja bertahun-tahun. Mereka mengekalkan nama, kebebasan, laman web dan komuniti mereka.",
+        "reach": "Pengetahuan tempatan bertahun-tahun boleh membantu orang jauh di luar satu negara."
+      },
+      "events": {
+        "name": "Acara",
+        "short": "Acara",
+        "text": "Disenaraikan sekali oleh penganjur, kemudian ditunjukkan kepada orang yang bertutur bahasa itu, mengikut zon waktu mereka.",
+        "reach": "Satu malam di Leeds boleh mengalu-alukan pendengar dari Lagos."
+      },
+      "resources": {
+        "name": "Artikel dan panduan",
+        "short": "Panduan",
+        "text": "Kekal di laman web penerbit sendiri. Platform membantu orang menemuinya dan menghantar pembaca ke sana.",
+        "reach": "Panduan yang ditulis sekali boleh ditemui dalam banyak bahasa."
+      },
+      "services": {
+        "name": "Perkhidmatan sokongan",
+        "short": "Sokongan",
+        "text": "Setiap organisasi menentukan apa yang ditawarkan dan sama ada menerima pertanyaan. Tiada apa-apa dikongsi tanpa persetujuan.",
+        "reach": "Seseorang yang memerlukan bantuan boleh tahu siapa yang menawarkannya, di mana pun mereka tinggal."
+      },
+      "people": {
+        "name": "Orang yang gagap",
+        "short": "Orang",
+        "text": "Mencari apa yang mereka mahu, dalam bahasa pilihan mereka, tanpa memerlukan akaun untuk melayari.",
+        "reach": "Tiada sesiapa perlu mencari seorang diri, atau dalam bahasa yang bukan bahasanya."
+      },
+      "families": {
+        "name": "Keluarga",
+        "short": "Keluarga",
+        "text": "Mencari maklumat yang jelas dan ibu bapa lain yang pernah bertanya soalan yang sama.",
+        "reach": "Soalan seorang ibu atau bapa boleh membantu ramai yang lain."
+      },
+      "peers": {
+        "name": "Hubungan sebaya",
+        "short": "Rakan sebaya",
+        "text": "Orang yang ada pengalaman untuk dikongsi dan orang yang ingin mendengarnya, dihubungkan hanya apabila kedua-duanya bersetuju.",
+        "reach": "Seseorang yang memahami mungkin tinggal di benua lain."
+      }
+    }
+  },
+  "map": {
+    "title": "Kerja baik berlaku di <a>setiap benua.</a>",
+    "text": "Hasratnya adalah menghubungkan organisasi merentas negara, bahasa dan komuniti. Peta ini bermula dengan maklumat yang sudah umum, dan menunjukkan rupa rangkaian yang lebih lengkap.",
+    "search": "Cari mengikut nama, bandar atau negara",
+    "count": "{count, plural, =0 {Tiada organisasi} other {# organisasi}}",
+    "results": "Organisasi",
+    "view": "Paparan",
+    "back": "Semua organisasi",
+    "where": "Di mana",
+    "country": "Negara",
+    "status": "Penyenaraian",
+    "type": "Jenis organisasi",
+    "meeting": "Cara mereka bertemu",
+    "google": "Buka dalam Google Maps",
+    "legend": {
+      "confirmed": "Telah bersetuju secara bertulis untuk menyertai. Belum ada lagi.",
+      "listed": "Organisasi sebenar, ditunjukkan daripada maklumat awam. Bukan rakan, dan tiada sokongan tersirat.",
+      "illustrative": "Rekaan, untuk menunjukkan rupa profil yang lengkap."
+    },
+    "more": "Buka direktori penuh",
+    "pick": "Pilih organisasi untuk melihatnya di Google Maps"
+  },
+  "tour": {
+    "title": "Cuba aplikasi ini",
+    "text": "Semua yang ada pada telefon ini berfungsi. Terokai sendiri, atau biarkan lawatan menunjukkan enam tempat untuk bermula.",
+    "play": "Mainkan lawatan",
+    "pause": "Jeda",
+    "steps": {
+      "discover": {
+        "name": "Temui badan amal",
+        "text": "Cari mengikut negara, bahasa atau jenis sokongan, sebagai senarai atau pada peta."
+      },
+      "events": {
+        "name": "Terokai acara",
+        "text": "Lihat waktu penganjur dan waktu anda, kosnya dan kebolehcapaiannya."
+      },
+      "library": {
+        "name": "Cari maklumat",
+        "text": "Koleksi untuk ibu bapa, pelajar dan pekerja, dipautkan kepada sumber asal."
+      },
+      "community": {
+        "name": "Sertai komuniti",
+        "text": "Perbualan tanpa kiraan pengikut atau skor populariti."
+      },
+      "support": {
+        "name": "Minta sokongan",
+        "text": "Tujuh soalan ringkas, sebab yang jelas bagi setiap cadangan, dan persetujuan sebelum apa-apa dikongsi."
+      },
+      "languages": {
+        "name": "Berhubung merentas bahasa",
+        "text": "Baca hantaran dalam bahasa asalnya, atau minta terjemahan."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Satu kalendar, dijaga oleh <a>banyak tangan.</a>",
+    "text": "Tidak perlu lagi memeriksa berpuluh laman web dan surat berita. Setiap organisasi menambah acaranya sendiri, dan semua orang boleh menemuinya.",
+    "fictional": "Acara contoh oleh organisasi rekaan.",
+    "all": "Semua acara dan kalendar",
+    "libraryTitle": "Perpustakaan yang menunjuk ke sumber asal",
+    "libraryText": "Pautan ini sebenar. Setiap satu membawa kepada organisasi yang menulisnya, kerana kerja mereka patut dibaca dalam kata-kata mereka sendiri."
+  },
+  "communityHome": {
+    "title": "Difahami, tanpa perlu menjelaskan",
+    "text": "Orang berkongsi bagaimana hari biasa mereka, bertanya dan berbeza pendapat dengan baik. Ada yang menjalani terapi, ada yang tidak. Kedua-duanya diterima.",
+    "fictional": "Perbualan rekaan yang ditulis untuk demonstrasi ini.",
+    "peerTitle": "Sentiasa jelas dengan siapa anda bercakap",
+    "peerText": "Penyokong sebaya menawarkan pengalaman hidup. Mereka bukan ahli terapi, dan aplikasi tidak akan mengelirukan kedua-duanya.",
+    "roles": {
+      "member": "Sesiapa yang mengambil bahagian",
+      "peer": "Berkongsi pengalaman hidup",
+      "mentor": "Telah menamatkan latihan dengan sebuah organisasi",
+      "charity": "Bercakap bagi pihak organisasi",
+      "professional": "Mempunyai kelayakan berkaitan"
+    }
+  },
+  "supportHome": {
+    "title": "Daripada mencari kepada dibantu",
+    "text": "Beberapa soalan tanpa tergesa-gesa membawa kepada organisasi yang sesuai, dengan sebab bagi setiap cadangan. Orang itu memilih satu, atau tidak langsung.",
+    "cta": "Cuba perjalanan sokongan",
+    "choose": "Anda menentukan apa yang dikongsi",
+    "receipt": "Apa yang akan dilihat oleh organisasi",
+    "nothing": "Tiada apa-apa langsung",
+    "withdraw": "Dalam perkhidmatan sebenar anda boleh menarik balik pada bila-bila masa.",
+    "share": {
+      "need": {
+        "label": "Apa yang akan membantu",
+        "value": "Menyertai kumpulan"
+      },
+      "language": {
+        "label": "Bahasa",
+        "value": "Portugis"
+      },
+      "region": {
+        "label": "Wilayah umum",
+        "value": "Amerika Selatan"
+      },
+      "age": {
+        "label": "Kumpulan umur",
+        "value": "Dewasa"
+      },
+      "contact": {
+        "label": "Cara membalas",
+        "value": "Melalui mesej teks"
+      },
+      "name": {
+        "label": "Nama pertama",
+        "value": "Nama contoh"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Bukan diterjemah kemudian. Berbilang bahasa sejak mula.",
+    "text": "Pilih bahasa dan baca janji yang sama. Laman web dan aplikasi berfungsi dalam tiga puluh bahasa, dan lebih banyak boleh ditambah.",
+    "choose": "Tunjukkan dalam",
+    "note": "Terjemahan ini ialah draf yang perlu disemak oleh penutur setiap bahasa. Maklumat klinikal, persetujuan dan perlindungan akan sentiasa disemak oleh manusia sebelum diterbitkan."
+  },
+  "benefits": {
+    "title": "Kerja anda. Jangkauan lebih luas. <a>Komuniti global</a> yang lebih kukuh.",
+    "text": "Organisasi gagap di seluruh dunia sudah menyediakan sokongan, sumber dan peluang yang tidak ternilai. Hasrat kami adalah menghimpunkan kerja itu pada satu platform yang mudah diakses, supaya lebih ramai orang menemui sokongan yang sudah ada.",
+    "gainTitle": "Apa yang boleh diperoleh dengan menyertai",
+    "gain": {
+      "visible": {
+        "name": "Lebih mudah ditemui",
+        "text": "Seseorang yang mencari dalam bahasa anda, atau berhampiran anda, boleh menemui organisasi anda tanpa mengetahui namanya."
+      },
+      "events": {
+        "name": "Penuhkan bilik",
+        "text": "Tambah acara sekali sahaja dan ia muncul dalam kalendar bersama, suapan pengikut dan carian."
+      },
+      "reach": {
+        "name": "Dibaca lebih meluas",
+        "text": "Panduan anda kekal di laman web anda, dan sampai kepada pembaca di tempat yang tidak dicapai oleh surat berita anda."
+      },
+      "enquiries": {
+        "name": "Terima pertanyaan yang lebih bersedia",
+        "text": "Orang datang dengan mengetahui apa yang anda tawarkan dan sudah bersetuju berkongsi soalan mereka."
+      },
+      "learn": {
+        "name": "Bekerjasama dengan yang lain",
+        "text": "Bertemu organisasi yang menghadapi soalan yang sama, dan merancang kempen atau acara bersama."
+      }
+    },
+    "notTitle": "Apa yang tidak dimaksudkan",
+    "not": {
+      "independence": "Melepaskan kebebasan atau identiti anda",
+      "website": "Menggantikan laman web anda",
+      "ownership": "Kehilangan pemilikan sumber anda",
+      "services": "Menyerahkan kawalan perkhidmatan anda",
+      "data": "Berkongsi maklumat sulit secara automatik",
+      "money": "Membuat komitmen kewangan"
+    },
+    "honest": "Kami tidak boleh menjanjikan pertambahan khalayak, dana atau bilangan pertanyaan, dan kami tidak akan berpura-pura."
+  },
+  "dashboard": {
+    "title": "Organisasi anda, di tangan anda",
+    "text": "Ini demonstrasi yang berfungsi tentang apa yang boleh diuruskan oleh badan amal yang menyertai. Cipta acara dan ia muncul pada telefon di halaman ini.",
+    "englishOnly": "Demonstrasi ini buat masa ini hanya dalam bahasa Inggeris.",
+    "cta": "Cuba papan pemuka"
+  },
+  "invitation": {
+    "title": "Bantu membentuk masa depan sokongan gagap global.",
+    "text": "Belum ada rakan pengasas yang disahkan. Itulah tujuan jemputan ini: mereka bentuk platform bersama organisasi yang paling mengenali komuniti ini.",
+    "cta": "Nyatakan minat",
+    "cta2": "Maknanya untuk badan amal",
+    "can": {
+      "feedback": "Beri maklum balas tentang cadangan",
+      "needs": "Tunjukkan keperluan yang belum dipenuhi",
+      "safety": "Beri nasihat tentang kebolehcapaian dan perlindungan",
+      "tools": "Bentuk alat yang akan digunakan oleh organisasi",
+      "pilot": "Sertai projek rintis akan datang, jika kedua-dua pihak bersetuju"
+    },
+    "none": "Meneroka perkara ini bersama tidak mengikat anda kepada apa-apa."
+  },
+  "founder": {
+    "title": "Ia bermula dengan soalan mudah",
+    "role": "Pengasas",
+    "photo": "Gambar akan menyusul",
+    "more": "Lagi tentang pengasas"
+  },
+  "faq": {
+    "title": "Soalan yang wajar",
+    "text": "Jika sesuatu belum diputuskan, kami menyatakannya.",
+    "open": "Belum diputuskan",
+    "all": "Baca semua soalan"
+  },
+  "form": {
+    "title": "Mulakan perbualan",
+    "text": "Beritahu kami siapa anda dan apa yang menarik minat anda. Ia mengambil kira-kira dua minit dan tidak mengikat anda.",
+    "after": {
+      "one": "Kami membaca apa yang anda hantar dan membalas secara peribadi.",
+      "two": "Kita berbincang, secara bertulis atau melalui panggilan, mengikut pilihan anda.",
+      "three": "Anda memutuskan sama ada mahu meneruskan."
+    },
+    "or": "Atau tulis kepada",
+    "demoNotice": "Borang ini ialah demonstrasi. Apa yang anda taip tidak dihantar atau disimpan.",
+    "organisation": "Organisasi",
+    "country": "Negara",
+    "website": "Laman web",
+    "contactName": "Nama anda",
+    "role": "Peranan anda",
+    "email": "Alamat e-mel",
+    "language": "Bahasa pilihan",
+    "interests": "Apa yang ingin anda bincangkan?",
+    "interest": {
+      "listing": "Menyenaraikan organisasi kami",
+      "events": "Mempromosikan acara",
+      "resources": "Berkongsi sumber",
+      "enquiries": "Menerima pertanyaan sokongan",
+      "community": "Kerjasama komuniti",
+      "pilot": "Menyertai projek rintis",
+      "feedback": "Memberi maklum balas",
+      "international": "Perkongsian antarabangsa"
+    },
+    "message": "Apa-apa yang ingin anda tambah",
+    "optional": "pilihan",
+    "consent": "Saya bersetuju butiran ini digunakan untuk membalas pernyataan minat ini.",
+    "privacyDemo": "Dalam mod demonstrasi, butiran kekal dalam tab pelayar ini dan hilang apabila anda menutupnya.",
+    "privacyLive": "Butiran anda digunakan hanya untuk membalas anda. Ia tidak dikongsi, dan anda boleh meminta supaya dipadam.",
+    "submit": "Hantar",
+    "submitDemo": "Lengkapkan demonstrasi",
+    "error": {
+      "organisation": "Masukkan nama organisasi anda.",
+      "country": "Masukkan negara.",
+      "website": "Masukkan alamat web seperti example.org, atau biarkan kosong.",
+      "contactName": "Masukkan nama anda.",
+      "role": "Masukkan peranan anda.",
+      "email": "Masukkan alamat e-mel seperti name@example.org.",
+      "interests": "Pilih sekurang-kurangnya satu topik.",
+      "consent": "Tandakan kotak supaya kami boleh membalas."
+    },
+    "demoTitle": "Tiada apa-apa dihantar",
+    "demoText": "Borang ini berfungsi, tetapi belum disambungkan kepada peti masuk. Anda boleh menyimpan salinan tulisan anda.",
+    "sentTitle": "Terima kasih. Mesej anda telah dihantar.",
+    "sentText": "Kami akan membalas ke alamat e-mel yang anda beri.",
+    "failedTitle": "Mesej anda tidak dihantar",
+    "failedText": "Ada sesuatu yang tidak kena. Simpan salinan di bawah dan sila cuba lagi.",
+    "download": "Muat turun salinan",
+    "byEmail": "Hantar melalui e-mel",
+    "again": "Kembali ke borang",
+    "subject": "Pernyataan minat"
+  },
+  "eventsPage": {
+    "title": "Acara dan perpustakaan",
+    "text": "Semuanya di satu tempat, tidak kira siapa penganjurnya. Waktu ditunjukkan mengikut zon waktu anda.",
+    "type": "Jenis acara",
+    "near": "Negara",
+    "date": "Bila",
+    "week": "7 hari akan datang",
+    "fortnight": "14 hari akan datang",
+    "month": "30 hari akan datang",
+    "fictional": "Semua acara di sini ialah contoh rekaan oleh organisasi rekaan.",
+    "count": "{count, plural, =0 {Tiada acara} other {# acara}}",
+    "previous": "Bulan sebelumnya",
+    "next": "Bulan seterusnya",
+    "close": "Tutup",
+    "libraryTitle": "Perpustakaan",
+    "libraryText": "Entri yang berpautan membawa kepada sumber asal di laman web penerbit. Contoh ditandakan.",
+    "collections": "Koleksi"
+  },
+  "vision": {
+    "title": "Dunia di mana tiada orang yang gagap terasing.",
+    "text": "Misi kami adalah menyatukan komuniti gagap global melalui platform berbilang bahasa yang menjadikan maklumat, acara, hubungan sebaya dan sokongan lebih mudah dicapai, di mana pun orang berada.",
+    "principlesTitle": "Pegangan kami",
+    "principles": {
+      "collaboration": {
+        "name": "Kerjasama, bukan persaingan",
+        "text": "Kami menyatukan organisasi sedia ada dan menghargai kerja mereka."
+      },
+      "connection": {
+        "name": "Hubungan, bukan penggantian",
+        "text": "Badan amal mengekalkan identiti, perkhidmatan dan hubungan mereka."
+      },
+      "borders": {
+        "name": "Tanpa sempadan",
+        "text": "Kumpulan dalam talian di benua lain mungkin yang paling sesuai."
+      },
+      "respect": {
+        "name": "Setiap pengalaman bermakna",
+        "text": "Tiada satu cara sahaja untuk gagap dan tiada satu cara sahaja untuk merasakannya. Tiada sesiapa di sini perlu dibaiki."
+      },
+      "languages": {
+        "name": "Setiap bahasa penting",
+        "text": "Bahasa dan budaya tempatan didahulukan, dengan terjemahan sebagai jambatan."
+      },
+      "judgement": {
+        "name": "Sokongan tanpa menghakimi",
+        "text": "Orang memilih apa yang mereka mahu, termasuk tiada apa-apa."
+      }
+    },
+    "dayTitle": "Sehari dalam komuniti",
+    "dayText": "Lima senario ilustrasi. Ia bukan testimoni, dan orangnya bukan sebenar."
+  },
+  "appPage": {
+    "safeTitle": "Keselamatan mesti diutamakan",
+    "safeText": "Komuniti sebenar boleh merangkumi orang pelbagai umur. Ini ialah keperluan untuk perkhidmatan masa depan. Ia belum dibina atau diluluskan.",
+    "safeLink": "Apa yang sebenar dan apa yang disimulasikan",
+    "safe": {
+      "age": "Pengalaman yang sesuai dengan umur, dengan pengesahan umur yang sewajarnya",
+      "moderation": "Moderator terlatih, dengan laporan dan sekatan pada setiap perbualan",
+      "messaging": "Mesej hanya dengan persetujuan, dan tiada antara orang dewasa dan kanak-kanak",
+      "location": "Tiada lokasi tepat, sama sekali",
+      "peers": "Latihan dan penyeliaan untuk setiap penyokong sebaya",
+      "escalation": "Langkah jelas untuk membangkitkan kebimbangan perlindungan dan mendapatkan bantuan segera"
+    }
+  },
+  "networkPage": {
+    "correct": "Jika anda mewakili organisasi yang disenaraikan di sini dan mahu sesuatu dibetulkan atau dibuang, sila hubungi kami."
+  },
+  "charitiesPage": {
+    "phoneTitle": "Dan inilah yang akan dilihat orang",
+    "phoneText": "Telefon dan papan pemuka berkongsi data contoh yang sama. Terbitkan acara di atas, kemudian cari di sini di bawah Acara."
+  },
+  "contactPage": {
+    "title": "Hubungi kami",
+    "text": "Ini inisiatif kecil dan bebas. Mesej dibaca oleh pengasasnya.",
+    "charity": "Anda bekerja dengan badan amal",
+    "charityText": "Borang pernyataan minat ialah tempat terbaik untuk bermula.",
+    "charityCta": "Nyatakan minat",
+    "write": "Anda lebih suka menulis",
+    "noEmail": "Alamat e-mel akan diterbitkan di sini tidak lama lagi.",
+    "support": "Anda sedang mencari sokongan",
+    "supportText": "Platform ini belum beroperasi, jadi kami sendiri tidak dapat memberi sokongan. Direktori menyenaraikan organisasi yang mungkin dapat membantu.",
+    "supportCta": "Lihat direktori",
+    "urgent": "Ia mendesak",
+    "urgentText": "Laman web ini bukan perkhidmatan kecemasan. Dalam kecemasan, hubungi nombor kecemasan di tempat anda."
+  },
+  "photos": {
+    "note": "Gambar ilustrasi",
+    "laugh": "Dua orang duduk di lantai, ketawa bersama sementara orang ketiga membaca di belakang",
+    "dawn": "Empat sahabat berpelukan bahu, melihat matahari terbit",
+    "hands": "Dua orang duduk rapat sedang berbual, tangan terlipat",
+    "friends": "Tiga sahabat di atas tembok batu, ketawa, dengan hutan berkabus di belakang"
+  },
+  "directory": {
+    "title": "Cari sokongan, <a>negara demi negara.</a>",
+    "text": "Pilih negara untuk melihat organisasinya dan cara menghubunginya.",
+    "search": "Cari negara atau organisasi",
+    "all": "Semua negara",
+    "profile": "Lihat profil",
+    "contact": "Hubungi",
+    "email": "E-mel",
+    "phone": "Telefon",
+    "helpline": "Talian bantuan",
+    "address": "Alamat",
+    "form": "Borang hubungan",
+    "openForm": "Buka borang",
+    "about": "Perihal organisasi",
+    "noContact": "Tiada butiran hubungan yang dapat kami sahkan dengan organisasi itu sendiri.",
+    "checked": "Butiran awam, disemak pada Januari 2027.",
+    "more": "Lagi di {place}",
+    "none": "Tiada padanan untuk carian itu.",
+    "correctLink": "Minta pembetulan",
+    "map": "Lihat pada peta"
+  },
+  "voices": {
+    "title": "Banyak suara. <a>Satu komuniti.</a>",
+    "experiences": "Pengalaman berbeza.",
+    "countries": "Negara berbeza.",
+    "languages": "Bahasa berbeza.",
+    "shared": "Satu komuniti bersama.",
+    "hint": "Pilih seseorang untuk mendengarnya.",
+    "note": "Orang rekaan. Gambar ilustrasi.",
+    "invite": "Setiap suara ada cerita. Kami ingin mendengar cerita anda.",
+    "inviteText": "Perkongsian cerita dirancang untuk masa depan. Kata-kata atau gambar seseorang tidak akan dipaparkan tanpa persetujuan jelas mereka, dan mereka boleh mengubah atau membuangnya pada bila-bila masa.",
+    "inviteCta": "Lihat bagaimana perkongsian boleh berfungsi",
+    "read": "Baca cerita {name}",
+    "close": "Kembali kepada semua orang",
+    "previous": "Orang sebelumnya",
+    "next": "Orang seterusnya",
+    "alt": "Gambar sebelas orang yang wajahnya tidak dapat dikenali. Mereka berkumpul membentuk gelang seperti logo StamConnect, dengan satu tempat dibiarkan terbuka."
+  }
+}

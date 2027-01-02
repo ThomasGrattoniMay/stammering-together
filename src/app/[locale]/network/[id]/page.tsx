@@ -1,3 +1,4 @@
+import { placeNames } from "@/lib/intl";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { useLocale, useTranslations } from "next-intl";
@@ -36,8 +37,8 @@ function Profile({ organisation: o }: { organisation: Organisation }) {
   const m = useTranslations("map");
   const n = useTranslations("networkPage");
   const tag = localeInfo[useLocale() as Locale].tag;
-  const country = o.country ? new Intl.DisplayNames([tag], { type: "region" }).of(o.country)! : a("org.international");
-  const language = new Intl.DisplayNames([tag], { type: "language" });
+  const names = placeNames(tag);
+  const country = o.country ? names.country(o.country) : a("org.international");
   const place = [o.city, country].filter(Boolean).join(", ");
   const c = o.contact ?? {};
   const code = o.country ?? "WORLD";
@@ -48,7 +49,7 @@ function Profile({ organisation: o }: { organisation: Organisation }) {
     [a("discover.support"), o.support.map((s) => a(`supportType.${s}`)).join(", ")],
     [a("discover.age"), o.ages.map((x) => a(`age.${x}`)).join(", ")],
     [m("meeting"), o.modes.map((x) => a(`common.${x}`)).join(", ")],
-    [a("org.languages"), o.languages.map((l) => language.of(l)).join(", ")],
+    [a("org.languages"), o.languages.map((l) => names.language(l)).join(", ")],
   ];
   return (
     <>

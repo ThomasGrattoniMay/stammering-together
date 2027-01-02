@@ -5,7 +5,7 @@ import { useDemo } from "@/prototype/store";
 import { DeviceFrame } from "../phone";
 import { Mark } from "../brand";
 
-const greetings: [Locale, string][] = [["en", "Hello"], ["fr", "Bonjour"], ["es", "Hola"], ["pt", "Olá"], ["de", "Hallo"], ["it", "Ciao"], ["nl", "Hallo"], ["sv", "Hej"], ["pl", "Cześć"], ["tr", "Merhaba"], ["sw", "Habari"], ["ha", "Sannu"], ["ar", "مرحبًا"], ["ur", "السلام علیکم"], ["hi", "नमस्ते"], ["bn", "নমস্কার"], ["id", "Halo"], ["vi", "Xin chào"], ["zh", "你好"], ["ja", "こんにちは"], ["ko", "안녕하세요"]];
+const greetings: [Locale, string][] = [["en", "Hello"], ["fr", "Bonjour"], ["es", "Hola"], ["pt", "Olá"], ["de", "Hallo"], ["it", "Ciao"], ["nl", "Hallo"], ["sv", "Hej"], ["pl", "Cześć"], ["tr", "Merhaba"], ["af", "Hallo"], ["sw", "Habari"], ["ha", "Sannu"], ["zu", "Sawubona"], ["am", "ሰላም"], ["ar", "مرحبًا"], ["fa", "سلام"], ["ur", "السلام علیکم"], ["hi", "नमस्ते"], ["ne", "नमस्ते"], ["bn", "নমস্কার"], ["ta", "வணக்கம்"], ["id", "Halo"], ["ms", "Helo"], ["fil", "Kumusta"], ["vi", "Xin chào"], ["th", "สวัสดี"], ["zh", "你好"], ["ja", "こんにちは"], ["ko", "안녕하세요"]];
 
 /** The second handset chooses the language of the first one. */
 export function LanguagePhone() {

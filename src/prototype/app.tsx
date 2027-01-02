@@ -80,7 +80,7 @@ function Shell() {
           const on = tab === x;
           return (
             <button key={x} type="button" aria-current={on ? "page" : undefined} onClick={() => selectTab(x)} className={cx("flex min-h-12 min-w-0 flex-col items-center justify-center gap-0.5 rounded-lg text-[10.5px] leading-none font-medium", on ? "text-ink" : "text-muted hover:text-ink")}>
-              <Icon className={cx("size-[21px]", on && "fill-straw")} strokeWidth={on ? 2.1 : 1.8} aria-hidden /><span className="py-0.5 whitespace-nowrap">{t(x)}</span>
+              <Icon className={cx("size-[21px]", on && "fill-straw")} strokeWidth={on ? 2.1 : 1.8} aria-hidden /><span className={cx("py-0.5 whitespace-nowrap", t(x).length > 5 && "text-[9.6px] tracking-[-0.02em]")}>{t(x)}</span>
             </button>
           );
         })}

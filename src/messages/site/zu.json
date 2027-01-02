@@ -1,0 +1,518 @@
+{
+  "common": {
+    "skip": "Yeqela kokuqukethwe",
+    "englishOnly": "Okwamanje le ngxenye itholakala ngesiNgisi kuphela.",
+    "seeInApp": "Kubone ku-app"
+  },
+  "nav": {
+    "main": "Okuyinhloko",
+    "vision": "Umbono wethu",
+    "app": "Hlola i-app",
+    "network": "Inethiwekhi yomhlaba",
+    "charities": "Okwezinhlangano",
+    "about": "Mayelana nathi",
+    "events": "Imicimbi nomtapo",
+    "faq": "Imibuzo",
+    "contact": "Xhumana nathi",
+    "involved": "Bamba iqhaza",
+    "demo": "Mayelana nalesi sibonisi",
+    "cta": "Yiba uzakwethu ongumsunguli",
+    "open": "Vula imenyu",
+    "close": "Vala imenyu",
+    "language": "Ulimi"
+  },
+  "footer": {
+    "nav": "Unyaweni lwekhasi",
+    "line": "Inkundla eyodwa. Izinhlangano eziningi. Umphakathi owodwa womhlaba wonke.",
+    "notice": "Le webhusayithi ibonisa inkundla ehlongozwayo. Akuyona inhlangano yosizo ebhalisiwe, ayikho inhlangano esijoyinile, futhi i-app ayikasebenzi. Abantu, imilayezo, imicimbi nezinombolo ezisezibonisweni kuqanjiwe. Izinhlangano zangempela zibhalwe ngokolwazi olusobala emphakathini kuphela."
+  },
+  "phone": {
+    "label": "Isibonisi se-app osisebenzisayo",
+    "demo": "Isibonisi, idatha eyisampula",
+    "reset": "Setha kabusha",
+    "expand": "Vula isikrini esigcwele",
+    "close": "Vala i-app"
+  },
+  "hero": {
+    "label": "Umzamo womphakathi womhlaba wonke wabantu abangingizayo",
+    "title": "Sixhumanisa umhlaba <a>wokungingiza.</a>",
+    "text": "Cabanga indawo eyodwa lapho abantu abangingizayo bengathola khona ukusekelwa, baxhumane nabanye futhi babone umsebenzi wezinhlangano emhlabeni wonke. Sakha inkundla yokwenza lowo mbono ube yiqiniso.",
+    "cta": "Yiba uzakwethu ongumsunguli",
+    "cta2": "Hlola i-app",
+    "note": "Umzamo ozimele ofuna izinhlangano ezizoba ngozakwethu abangabasunguli.",
+    "languages": "Khetha ulimi lwe-app",
+    "languagesHint": "Thepha isibingelelo. I-app izoshintsha ulimi."
+  },
+  "mission": {
+    "statement": "Indawo ohlala kuyo, ulimi olukhulumayo nesimo sakho akufanele kunqume ukuthi uyakuthola yini ukusekelwa, noma nitholane yini.",
+    "one": "Emhlabeni wonke, izinhlangano namaqembu okuzisiza sezivele ziwenza lo msebenzi ngokunakekela okukhulu. Eziningi zazo kunzima ukuzithola uma ungaphandle.",
+    "two": "Sifuna ukuhlanganisa lowo msebenzi enkundleni eyodwa enezilimi eziningi, ukuze abantu abaningi bathole lokho osekukhona kakade."
+  },
+  "challenge": {
+    "title": "Ukusekelwa kukhona. Kufanele kube lula ukukuthola.",
+    "text": "Iqembu lapha, ipheshana laphaya, ividiyo eyabiwa kanye engxoxweni. Ulwazi oluwusizo luhlakazeke kumawebhusayithi, ezilimini nasemazweni amaningi, futhi abantu abaningi babona ingxenye encane yalo.",
+    "evidence": "Ukungingiza kuvamile. <link>I-NHS ilinganisela</link> ukuthi kuthinta cishe umuntu omdala oyedwa kwabangu-50, nokuthi cishe ingane encane eyodwa kweziyi-12 idlula esigabeni sakho.",
+    "toggle": "Qhathanisa",
+    "today": "Namuhla",
+    "together": "Ndawonye",
+    "todayNote": "Umfanekiso wezindawo umuntu okungenzeka kudingeke afune kuzo.",
+    "togetherNote": "Izinto eziyisikhombisa ezifanayo, ngayinye iseyeyenhlangano eyenzile.",
+    "slips": {
+      "group": {
+        "what": "Iqembu lakusihlwa, uLwesibili wesibili",
+        "where": "Kuwebhusayithi yenhlangano"
+      },
+      "leaflet": {
+        "what": "Ipheshana lothisha",
+        "where": "Egunjini lokulinda lomtholampilo"
+      },
+      "post": {
+        "what": "Iwekishophu yezingxoxo zomsebenzi",
+        "where": "Kokuthunyelwe kunkundla yezokuxhumana"
+      },
+      "newsletter": {
+        "what": "Impelasonto yomndeni, izindawo zokugcina",
+        "where": "Encwadini yezindaba yamalungu"
+      },
+      "chat": {
+        "what": "“Kukhona owazi iqembu elikhuluma isi-Arabhu?”",
+        "where": "Engxoxweni yeqembu eyimfihlo"
+      },
+      "pdf": {
+        "what": "Umhlahlandlela wabazali, ngesiFulentshi",
+        "where": "Kuyi-PDF, ikhasi 14"
+      },
+      "talk": {
+        "what": "Inkulumo yabafundi abangingizayo",
+        "where": "Esiteshini samavidiyo"
+      }
+    }
+  },
+  "model": {
+    "seat": "Wonke umuntu ugcina isihlalo sakhe.",
+    "table": "Sakha <a>itafula.</a>",
+    "text": "Ngokuhlanganisa izinhlangano ezikhona, singenza umsebenzi wazo wokubambisana utholakale kalula, ufinyeleleke futhi uxhumane kakhudlwana.",
+    "alt": "Itafula eliyindilinga libukwa ngaphezulu. Lizungezwe yizinhlangano, imicimbi, izinsiza, amasevisi, abantu abangingizayo, imindeni nontanga. Inkundla eyabiwayo iyitafula eliphakathi.",
+    "invite": "Inhlangano yakho inendawo kuleli tafula.",
+    "hint": "Khetha isihlalo ubone ukuthi siletha ini.",
+    "list": "Funda njengohlu",
+    "previous": "Isihlalo sangaphambili",
+    "next": "Isihlalo esilandelayo",
+    "seats": {
+      "organisations": {
+        "name": "Izinhlangano zosizo nezinye izinhlangano",
+        "short": "Izinhlangano",
+        "text": "Ziletha ubuchwepheshe, ukwethenjwa neminyaka yomsebenzi. Zigcina igama, ukuzimela, iwebhusayithi nomphakathi wazo.",
+        "reach": "Iminyaka yolwazi lwendawo ingasiza abantu abakude kakhulu nezwe elilodwa."
+      },
+      "events": {
+        "name": "Imicimbi",
+        "short": "Imicimbi",
+        "text": "Ibhalwa kanye ngumhleli, bese iboniswa abantu abakhuluma lolo limi, ngesikhathi sakubo.",
+        "reach": "Umcimbi wakusihlwa e-Leeds ungamukela umuntu olalele ese-Lagos."
+      },
+      "resources": {
+        "name": "Izihloko nemihlahlandlela",
+        "short": "Imihlahlandlela",
+        "text": "Ihlala kuwebhusayithi yomshicileli. Inkundla isiza abantu bayithole futhi ithumela abafundi khona.",
+        "reach": "Umhlahlandlela obhalwe kanye ungatholakala ngezilimi eziningi."
+      },
+      "services": {
+        "name": "Amasevisi okusekela",
+        "short": "Ukusekelwa",
+        "text": "Inhlangano ngayinye inquma ukuthi inikezani nokuthi iyayamukela yini imibuzo. Akukho okwabiwa ngaphandle kwemvume.",
+        "reach": "Umuntu odinga usizo angathola ukuthi ubani olunikezayo, noma ngabe uhlala kuphi."
+      },
+      "people": {
+        "name": "Abantu abangingizayo",
+        "short": "Abantu",
+        "text": "Bafuna abakufunayo, ngolimi abaluthandayo, bengadingi i-akhawunti ukuze babuke.",
+        "reach": "Akekho okufanele afune eyedwa, noma ngolimi okungelona olwakhe."
+      },
+      "families": {
+        "name": "Imindeni",
+        "short": "Imindeni",
+        "text": "Ithola ulwazi olucacile nabanye abazali abake babuza imibuzo efanayo.",
+        "reach": "Umbuzo womzali oyedwa ungasiza abanye abaningi."
+      },
+      "peers": {
+        "name": "Ukuxhumana nontanga",
+        "short": "Ontanga",
+        "text": "Abantu abanolwazi lwempilo abangabelana ngalo, nabantu abangathanda ukulizwa, bexhunyaniswa kuphela uma bobabili bevuma.",
+        "reach": "Umuntu oqondayo angase abe kwelinye izwekazi."
+      }
+    }
+  },
+  "map": {
+    "title": "Umsebenzi omuhle wenzeka <a>kuwo wonke amazwekazi.</a>",
+    "text": "Inhloso ukuxhumanisa izinhlangano emazweni, ezilimini nasemiphakathini ehlukene. Le mephu iqala ngalokho osekusobala emphakathini, futhi ibonisa ukuthi inethiwekhi egcwele kakhudlwana ingabukeka kanjani.",
+    "search": "Sesha ngegama, idolobha noma izwe",
+    "count": "{count, plural, =0 {Azikho izinhlangano} one {inhlangano engu-#} other {izinhlangano ezingu-#}}",
+    "results": "Izinhlangano",
+    "view": "Ukubuka",
+    "back": "Zonke izinhlangano",
+    "where": "Kuphi",
+    "country": "Izwe",
+    "status": "Ukufakwa ohlwini",
+    "type": "Uhlobo lwenhlangano",
+    "meeting": "Indlela ezihlangana ngayo",
+    "google": "Vula ku-Google Maps",
+    "legend": {
+      "confirmed": "Ivume ngokubhala ukubamba iqhaza. Ayikho okwamanje.",
+      "listed": "Inhlangano yangempela, iboniswa ngolwazi olusobala emphakathini. Ayiyena uzakwethu, futhi akusho ukuthi iyasivumela.",
+      "illustrative": "Iqanjiwe, ukubonisa ukuthi iphrofayela egcwele ingabukeka kanjani."
+    },
+    "more": "Vula uhlu olugcwele",
+    "pick": "Khetha inhlangano ukuze uyibone ku-Google Maps"
+  },
+  "tour": {
+    "title": "Zulazula ku-app",
+    "text": "Konke okusefonini kuyasebenza. Zihlolele, noma uvumele uhambo lukubonise izindawo eziyisithupha ongaqala kuzo.",
+    "play": "Dlala uhambo",
+    "pause": "Misa kancane",
+    "steps": {
+      "discover": {
+        "name": "Thola izinhlangano",
+        "text": "Sesha ngezwe, ulimi noma uhlobo lokusekelwa, njengohlu noma emephini."
+      },
+      "events": {
+        "name": "Hlola imicimbi",
+        "text": "Bona isikhathi somhleli nesakho, izindleko nokuthi ufinyeleleka kanjani."
+      },
+      "library": {
+        "name": "Thola ulwazi",
+        "text": "Amaqoqo abazali, abafundi nabantu abasebenzayo, axhunywe kumthombo wokuqala."
+      },
+      "community": {
+        "name": "Joyina umphakathi",
+        "text": "Izingxoxo ezingenazo izinombolo zabalandeli noma amaphuzu okuthandwa."
+      },
+      "support": {
+        "name": "Cela ukusekelwa",
+        "text": "Imibuzo emifushane eyisikhombisa, izizathu ezicacile zesiphakamiso ngasinye, nemvume ngaphambi kokuba kwabiwe noma yini."
+      },
+      "languages": {
+        "name": "Xhumana ngezilimi ezihlukene",
+        "text": "Funda okuthunyelwe ngolimi okwabhalwa ngalo, noma ucele ukuhunyushwa."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Ikhalenda elilodwa, eligcinwa <a>yizandla eziningi.</a>",
+    "text": "Akusadingeki uhlole amawebhusayithi nezincwadi zezindaba eziningi. Inhlangano ngayinye ifaka imicimbi yayo, futhi wonke umuntu angayithola.",
+    "fictional": "Imicimbi eyisampula yezinhlangano eziqanjiwe.",
+    "all": "Yonke imicimbi nekhalenda",
+    "libraryTitle": "Umtapo okhomba emthonjeni",
+    "libraryText": "Lezi zixhumanisi zingezangempela. Ngasinye siya enhlanganweni ekubhalile, ngoba umsebenzi wayo kufanele ufundwe ngamazwi ayo."
+  },
+  "communityHome": {
+    "title": "Ukuqondwa, ngaphandle kokuchaza",
+    "text": "Abantu babelana ngokuthi usuku olujwayelekile lunjani, bayabuzana futhi baphikisane ngomusa. Abanye bathola ukwelashwa kanti abanye cha. Bobabili banendawo lapha.",
+    "fictional": "Ingxoxo eqanjiwe ebhalelwe lesi sibonisi.",
+    "peerTitle": "Kuhlala kucacile ukuthi ukhuluma nobani",
+    "peerText": "Abasekeli abangontanga banikeza ulwazi lwempilo yabo. Abasibo abelaphi, futhi i-app ayisoze yavumela ukuba laba ababili badidaniswe.",
+    "roles": {
+      "member": "Noma ubani obamba iqhaza",
+      "peer": "Wabelana ngolwazi lwempilo yakhe",
+      "mentor": "Uqede ukuqeqeshwa enhlanganweni",
+      "charity": "Ukhulumela inhlangano",
+      "professional": "Uneziqu ezifanele"
+    }
+  },
+  "supportHome": {
+    "title": "Kusukela ekutholeni kuye ekusizweni",
+    "text": "Imibuzo embalwa ezolile iholela ezinhlanganweni ezifanele, nesizathu sesiphakamiso ngasinye. Umuntu ukhetha eyodwa, noma angakhethi lutho.",
+    "cta": "Zama uhambo lokusekelwa",
+    "choose": "Nguwe onquma ukuthi yini eyabiwayo",
+    "receipt": "Lokho inhlangano engakubona",
+    "nothing": "Lutho",
+    "withdraw": "Kusevisi esebenzayo, ungakuhoxisa noma nini.",
+    "share": {
+      "need": {
+        "label": "Yini engasiza",
+        "value": "Ukujoyina iqembu"
+      },
+      "language": {
+        "label": "Ulimi",
+        "value": "IsiPutukezi"
+      },
+      "region": {
+        "label": "Indawo ngobubanzi",
+        "value": "INingizimu Melika"
+      },
+      "age": {
+        "label": "Iqembu leminyaka",
+        "value": "Umuntu omdala"
+      },
+      "contact": {
+        "label": "Indlela yokuphendula",
+        "value": "Ngomlayezo obhaliwe"
+      },
+      "name": {
+        "label": "Igama lokuqala",
+        "value": "Igama eliyisampula"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Akuhunyushwanga kamuva. Izilimi eziningi kwasekuqaleni.",
+    "text": "Khetha ulimi ufunde isithembiso esifanayo. Iwebhusayithi ne-app kusebenza kokubili ngezilimi ezingamashumi amathathu, futhi kungafakwa ezinye.",
+    "choose": "Bonisa ngolimi",
+    "note": "Lokhu kuhumusha kusewuhlaka okudingeka luhlolwe ngabakhulumi bolimi ngalunye. Ulwazi lwezokwelapha, lwemvume nolokuvikela luyohlala luhlolwa ngumuntu ngaphambi kokushicilelwa."
+  },
+  "benefits": {
+    "title": "Umsebenzi wakho. Ukufinyelela okubanzi. <a>Umphakathi womhlaba wonke</a> oqinile.",
+    "text": "Izinhlangano zabantu abangingizayo emhlabeni wonke sezivele zinikeza ukusekelwa, izinsiza namathuba ayigugu. Inhloso yethu ukuhlanganisa lowo msebenzi enkundleni eyodwa efinyelelekayo, ukuze abantu abaningi bathole ukusekelwa osekukhona kakade.",
+    "gainTitle": "Lokho ukubamba iqhaza okungakuletha",
+    "gain": {
+      "visible": {
+        "name": "Tholakala kalula",
+        "text": "Umuntu osesha ngolimi lwakho, noma oseduze nawe, angathola inhlangano yakho engakalazi negama layo."
+      },
+      "events": {
+        "name": "Gcwalisa igumbi",
+        "text": "Faka umcimbi kanye, uvele ekhalendeni elabiwayo, kokuphakelayo kwabalandeli nasekuseshweni."
+      },
+      "reach": {
+        "name": "Fundwa kabanzi",
+        "text": "Imihlahlandlela yakho ihlala kuwebhusayithi yakho, futhi ifinyelela kubafundi lapho incwadi yakho yezindaba ingafinyeleli khona."
+      },
+      "enquiries": {
+        "name": "Thola imibuzo elungiselelwe kangcono",
+        "text": "Abantu bafika bekwazi okunikezayo futhi sebevumile ukuba umbuzo wabo wabiwe nawe."
+      },
+      "learn": {
+        "name": "Sebenzisana nabanye",
+        "text": "Hlangana nezinhlangano ezinemibuzo efanayo, nihlele imikhankaso noma imicimbi ndawonye."
+      }
+    },
+    "notTitle": "Lokho okungakusho",
+    "not": {
+      "independence": "Ukudela ukuzimela noma ubunikazi bakho",
+      "website": "Ukushintsha iwebhusayithi yakho",
+      "ownership": "Ukulahlekelwa ubunikazi bezinsiza zakho",
+      "services": "Ukunikela ngokulawula amasevisi akho",
+      "data": "Ukwabelana ngolwazi oluyimfihlo ngokuzenzakalelayo",
+      "money": "Ukungena esibophezelweni sezimali"
+    },
+    "honest": "Asikwazi ukuthembisa ukukhula kwezithameli, izimali noma inani lemibuzo, futhi ngeke sizenzise."
+  },
+  "dashboard": {
+    "title": "Inhlangano yakho, ezandleni zakho",
+    "text": "Lesi yisibonisi esisebenzayo salokho inhlangano ebambe iqhaza engakuphatha. Dala umcimbi, uzovela efonini kuleli khasi.",
+    "englishOnly": "Okwamanje lesi sibonisi sitholakala ngesiNgisi kuphela.",
+    "cta": "Zama ideshibhodi"
+  },
+  "invitation": {
+    "title": "Siza ukubumba ikusasa lokusekelwa kokungingiza emhlabeni wonke.",
+    "text": "Abekho okwamanje ozakwethu abangabasunguli abaqinisekisiwe. Yiyona kanye inhloso yalesi simemo: ukuklama inkundla kanye nezinhlangano ezazi lo mphakathi kangcono.",
+    "cta": "Bonisa intshisekelo",
+    "cta2": "Lokho okukushoyo ezinhlanganweni",
+    "can": {
+      "feedback": "Nikeza umbono ngesiphakamiso",
+      "needs": "Khomba izidingo ezingakahlangatshezwa",
+      "safety": "Yeluleka ngokufinyeleleka nokuvikelwa",
+      "tools": "Bumba amathuluzi izinhlangano ezizowasebenzisa",
+      "pilot": "Joyina umkhankaso wokuhlola wesikhathi esizayo, uma zombili izinhlangothi zivuma"
+    },
+    "none": "Ukuhlola lokhu ndawonye akukubopheli kulutho."
+  },
+  "founder": {
+    "title": "Kwaqala ngombuzo olula",
+    "role": "Umsunguli",
+    "photo": "Isithombe sizolandela",
+    "more": "Okuningi ngomsunguli"
+  },
+  "faq": {
+    "title": "Imibuzo efanele",
+    "text": "Lapho kukhona okungakanqunywa, siyasho.",
+    "open": "Akukanqunywa",
+    "all": "Funda yonke imibuzo"
+  },
+  "form": {
+    "title": "Qala ingxoxo",
+    "text": "Sitshele ukuthi ungubani nokuthi yini ekuthakaselisayo. Kuthatha cishe imizuzu emibili futhi akukubopheli kulutho.",
+    "after": {
+      "one": "Siyakufunda okuthumelayo futhi siphendule mathupha.",
+      "two": "Siyaxoxa, ngokubhala noma ngocingo, noma yikuphi okuthandayo.",
+      "three": "Nguwe onquma ukuthi siqhubeke yini."
+    },
+    "or": "Noma ubhalele ku",
+    "demoNotice": "Leli fomu liyisibonisi. Akukho okubhalayo okuthunyelwayo noma okugcinwayo.",
+    "organisation": "Inhlangano",
+    "country": "Izwe",
+    "website": "Iwebhusayithi",
+    "contactName": "Igama lakho",
+    "role": "Indima yakho",
+    "email": "I-imeyili",
+    "language": "Ulimi oluthandayo",
+    "interests": "Ungathanda ukukhuluma ngani?",
+    "interest": {
+      "listing": "Ukufaka inhlangano yethu ohlwini",
+      "events": "Ukukhangisa imicimbi",
+      "resources": "Ukwabelana ngezinsiza",
+      "enquiries": "Ukuthola imibuzo yokusekelwa",
+      "community": "Ukubambisana komphakathi",
+      "pilot": "Ukujoyina umkhankaso wokuhlola",
+      "feedback": "Ukunikeza umbono",
+      "international": "Ubudlelwano bamazwe ngamazwe"
+    },
+    "message": "Noma yini ongathanda ukuyengeza",
+    "optional": "ongakukhetha",
+    "consent": "Ngiyavuma ukuthi le mininingwane isetshenziselwe ukuphendula lokhu kubonisa intshisekelo.",
+    "privacyDemo": "Kumodi yesibonisi, imininingwane ihlala kule thebhu yesiphequluli futhi iyanyamalala uma uyivala.",
+    "privacyLive": "Imininingwane yakho isetshenziselwa ukukuphendula kuphela. Ayabiwa, futhi ungacela ukuba isuswe.",
+    "submit": "Thumela",
+    "submitDemo": "Qedela isibonisi",
+    "error": {
+      "organisation": "Faka igama lenhlangano yakho.",
+      "country": "Faka izwe.",
+      "website": "Faka ikheli lewebhu elifana ne-example.org, noma ulishiye lingenalutho.",
+      "contactName": "Faka igama lakho.",
+      "role": "Faka indima yakho.",
+      "email": "Faka ikheli le-imeyili elifana ne-name@example.org.",
+      "interests": "Khetha okungenani isihloko esisodwa.",
+      "consent": "Sicela umake ibhokisi ukuze sikwazi ukuphendula."
+    },
+    "demoTitle": "Akukho okuthunyelwe",
+    "demoText": "Ifomu liyasebenza, kodwa alikaxhunywa ebhokisini lemilayezo. Ungagcina ikhophi yalokho okubhalile.",
+    "sentTitle": "Siyabonga. Umlayezo wakho uthunyelwe.",
+    "sentText": "Sizophendula ekhelini le-imeyili osinike lona.",
+    "failedTitle": "Umlayezo wakho awuthunyelwanga",
+    "failedText": "Kukhona okungahambanga kahle. Gcina ikhophi ngezansi bese uzama futhi.",
+    "download": "Landa ikhophi",
+    "byEmail": "Yithumele nge-imeyili",
+    "again": "Buyela efomini",
+    "subject": "Ukubonisa intshisekelo"
+  },
+  "eventsPage": {
+    "title": "Imicimbi nomtapo",
+    "text": "Konke endaweni eyodwa, noma ngabe ubani okuhlelayo. Izikhathi ziboniswa ngezoni yesikhathi sakho.",
+    "type": "Uhlobo lomcimbi",
+    "near": "Izwe",
+    "date": "Nini",
+    "week": "Izinsuku eziyi-7 ezizayo",
+    "fortnight": "Izinsuku eziyi-14 ezizayo",
+    "month": "Izinsuku ezingama-30 ezizayo",
+    "fictional": "Yonke imicimbi elapha iyizibonelo eziqanjiwe zezinhlangano eziqanjiwe.",
+    "count": "{count, plural, =0 {Ayikho imicimbi} one {umcimbi ongu-#} other {imicimbi engu-#}}",
+    "previous": "Inyanga edlule",
+    "next": "Inyanga ezayo",
+    "close": "Vala",
+    "libraryTitle": "Umtapo",
+    "libraryText": "Okunesixhumanisi kuvula okwangempela kuwebhusayithi yomshicileli. Amasampula anelebula.",
+    "collections": "Amaqoqo"
+  },
+  "vision": {
+    "title": "Umhlaba lapho kungekho muntu ongingizayo ozizwa eyedwa.",
+    "text": "Inhloso yethu ukuhlanganisa umphakathi womhlaba wonke wabantu abangingizayo ngenkundla enezilimi eziningi eyenza ulwazi, imicimbi, ukuxhumana nontanga nokusekelwa kufinyeleleke kalula, noma ngabe abantu bakuphi.",
+    "principlesTitle": "Esikugcinayo",
+    "principles": {
+      "collaboration": {
+        "name": "Ukubambisana, hhayi ukuncintisana",
+        "text": "Sihlanganisa izinhlangano ezikhona futhi siwuhloniphe umsebenzi wazo ngegama lazo."
+      },
+      "connection": {
+        "name": "Ukuxhumana, hhayi ukuthatha indawo",
+        "text": "Izinhlangano zigcina ubunikazi, amasevisi nobudlelwano bazo."
+      },
+      "borders": {
+        "name": "Ayikho imingcele",
+        "text": "Iqembu lase-inthanethi kwelinye izwekazi kungaba yilona elifanele."
+      },
+      "respect": {
+        "name": "Konke okuhlangenwe nakho kubalulekile",
+        "text": "Ayikho indlela eyodwa yokungingiza futhi ayikho indlela eyodwa yokuzizwa ngakho. Akekho lapha odinga ukulungiswa."
+      },
+      "languages": {
+        "name": "Zonke izilimi zibalulekile",
+        "text": "Izilimi namasiko endawo kuza kuqala, ukuhumusha kube yibhuloho."
+      },
+      "judgement": {
+        "name": "Ukusekelwa ngaphandle kokwahlulela",
+        "text": "Abantu bakhetha abakufunayo, ngisho nokungakhethi lutho."
+      }
+    },
+    "dayTitle": "Usuku emphakathini",
+    "dayText": "Izimo ezinhlanu eziwumfanekiso. Azibona ubufakazi, futhi abantu abasibo bangempela."
+  },
+  "appPage": {
+    "safeTitle": "Ukuphepha kufanele kuze kuqala",
+    "safeText": "Umphakathi osebenzayo ungaba nabantu beminyaka ehlukene. Lezi yizidingo zesevisi yesikhathi esizayo. Azikakhiwa noma zigunyazwe.",
+    "safeLink": "Okungokwangempela nokulingisiwe",
+    "safe": {
+      "age": "Okuhlinzekwayo okufanele iminyaka, nokuqinisekiswa kweminyaka okufanele",
+      "moderation": "Abaphathi bezingxoxo abaqeqeshiwe, nokubika nokuvimba kuyo yonke ingxoxo",
+      "messaging": "Imilayezo ngemvume kuphela, futhi ayikho phakathi kwabantu abadala nezingane",
+      "location": "Azikho izindawo eziqondile, nanini",
+      "peers": "Ukuqeqeshwa nokuqondiswa kwawo wonke umsekeli ongontanga",
+      "escalation": "Izindlela ezicacile zokuphakamisa ukukhathazeka ngokuvikelwa nokuthola usizo oluphuthumayo"
+    }
+  },
+  "networkPage": {
+    "correct": "Uma umele inhlangano ebhalwe lapha futhi ufuna okuthile kulungiswe noma kususwe, sicela uxhumane nathi."
+  },
+  "charitiesPage": {
+    "phoneTitle": "Futhi yilokhu abantu abangakubona",
+    "phoneText": "Ifoni nedeshibhodi kusebenzisa idatha eyisampula efanayo. Shicilela umcimbi ngenhla, bese uwuthola lapha ngaphansi kwe-Imicimbi."
+  },
+  "contactPage": {
+    "title": "Xhumana nathi",
+    "text": "Lona umzamo omncane, ozimele. Imilayezo ifundwa ngumsunguli.",
+    "charity": "Usebenza nenhlangano yosizo",
+    "charityText": "Ifomu lokubonisa intshisekelo iyindawo engcono kakhulu yokuqala.",
+    "charityCta": "Bonisa intshisekelo",
+    "write": "Ungathanda kakhulu ukubhala",
+    "noEmail": "Ikheli le-imeyili lizoshicilelwa lapha maduze.",
+    "support": "Ufuna ukusekelwa",
+    "supportText": "Inkundla ayikaqali ukusebenza, ngakho asikwazi ukunikeza ukusekelwa thina. Uhlu lunezinhlangano okungenzeka zikwazi.",
+    "supportCta": "Bona uhlu",
+    "urgent": "Kuyaphuthuma",
+    "urgentText": "Le webhusayithi ayiyona isevisi yezimo eziphuthumayo. Esimweni esiphuthumayo, shayela inombolo yezimo eziphuthumayo yalapho ukhona."
+  },
+  "photos": {
+    "note": "Isithombe esingumfanekiso",
+    "laugh": "Abantu ababili behleli phansi behleka ndawonye kanti owesithathu uyafunda ngemuva kwabo",
+    "dawn": "Abangani abane bebambene ngamahlombe bebuka ukuphuma kwelanga",
+    "hands": "Abantu ababili behleli eduze bexoxa, izandla zihlangene",
+    "friends": "Abangani abathathu odongeni lwamatshe bayahleka, ihlathi elinenkungu lingemuva kwabo"
+  },
+  "directory": {
+    "title": "Thola ukusekelwa, <a>izwe nezwe.</a>",
+    "text": "Khetha izwe ubone izinhlangano zalo nendlela yokuxhumana nazo.",
+    "search": "Sesha izwe noma inhlangano",
+    "all": "Wonke amazwe",
+    "profile": "Buka iphrofayela",
+    "contact": "Xhumana nathi",
+    "email": "I-imeyili",
+    "phone": "Ucingo",
+    "helpline": "Ucingo losizo",
+    "address": "Ikheli",
+    "form": "Ifomu lokuxhumana",
+    "openForm": "Vula ifomu",
+    "about": "Mayelana nenhlangano",
+    "noContact": "Ayikho imininingwane yokuxhumana ebesingayiqinisekisa enhlanganweni uqobo.",
+    "checked": "Imininingwane yomphakathi, ihlolwe ngoJanuwari 2027.",
+    "more": "Okwengeziwe e-{place}",
+    "none": "Akukho okufana nalokho kusesha.",
+    "correctLink": "Cela ukulungiswa",
+    "map": "Zibone emephini"
+  },
+  "voices": {
+    "title": "Amazwi amaningi. <a>Umphakathi owodwa.</a>",
+    "experiences": "Okuhlangenwe nakho okuhlukene.",
+    "countries": "Amazwe ahlukene.",
+    "languages": "Izilimi ezihlukene.",
+    "shared": "Umphakathi owodwa owabiwayo.",
+    "hint": "Khetha umuntu ukuze umuzwe.",
+    "note": "Abantu abaqanjiwe. Izithombe ezingumfanekiso.",
+    "invite": "Izwi ngalinye linendaba. Singathanda ukuzwa eyakho.",
+    "inviteText": "Ukwabelana ngezindaba kuhlelelwe ikusasa. Amazwi noma isithombe somuntu ngeke kuvele ngaphandle kwemvume yakhe ecacile, futhi angakushintsha noma akususe noma nini.",
+    "inviteCta": "Bona ukuthi ukwabelana kungasebenza kanjani",
+    "read": "Funda indaba ka-{name}",
+    "close": "Buyela kubo bonke",
+    "previous": "Umuntu wangaphambili",
+    "next": "Umuntu olandelayo",
+    "alt": "Izithombe zabantu abayishumi nanye abanobuso obungabonakali. Bahlangana babe yindilinga efana nelogo ye-StamConnect, enendawo eyodwa evulekile."
+  }
+}

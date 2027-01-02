@@ -34,14 +34,14 @@ export function HomeScreen() {
         <h3 className="text-[27px] leading-[1.08] font-semibold tracking-[-0.025em] text-balance">{t("home.greeting")}</h3>
         <p className="mt-2 text-[14px] leading-snug text-muted">{t("home.sub")}</p>
         <button type="button" onClick={() => push({ screen: "search" })} className="field mt-4 flex h-12 w-full items-center gap-2.5 px-3.5 text-start text-[14px] text-muted"><Search className="size-[18px] shrink-0" aria-hidden /><span className="truncate">{t("home.search")}</span></button>
-        <div className="mt-3 grid grid-cols-[1.25fr_1fr] gap-2">
+        <div className="mt-3 grid grid-cols-[minmax(0,1.25fr)_minmax(0,1fr)] gap-2">
           <button type="button" onClick={() => push({ screen: "support" })} className="group row-span-2 flex min-h-[148px] flex-col rounded-2xl bg-straw p-3.5 text-start hover:bg-straw-deep">
             <span className="flex w-full justify-between"><LifeBuoy className="size-5" aria-hidden /><ArrowUpRight className="size-4 rtl:-scale-x-100" aria-hidden /></span>
-            <span className="mt-auto text-[19px] leading-tight font-semibold tracking-tight">{t("home.support")}</span>
+            <span className="mt-auto w-full text-[19px] leading-tight font-semibold tracking-tight hyphens-auto break-words">{t("home.support")}</span>
             <span className="mt-1 text-[12px] leading-snug">{t("home.supportText")}</span>
           </button>
-          <button type="button" onClick={() => open({ screen: "community", view: "peers" })} className="flex flex-col justify-between rounded-2xl bg-sage p-3 text-start hover:bg-sage-deep"><Users className="size-[18px] text-teal" aria-hidden /><span className="text-[13px] leading-tight font-semibold">{t("community.peers")}</span></button>
-          <button type="button" onClick={() => open({ screen: "discover", view: "organisations" })} className="flex flex-col justify-between rounded-2xl bg-ink p-3 text-start text-white hover:bg-teal"><MapPin className="size-[18px] text-straw" aria-hidden /><span className="text-[13px] leading-tight font-semibold">{t("home.organisations")}</span></button>
+          <button type="button" onClick={() => open({ screen: "community", view: "peers" })} className="flex flex-col justify-between rounded-2xl bg-sage p-3 text-start hover:bg-sage-deep"><Users className="size-[18px] text-teal" aria-hidden /><span className="w-full text-[13px] leading-tight font-semibold hyphens-auto break-words">{t("community.peers")}</span></button>
+          <button type="button" onClick={() => open({ screen: "discover", view: "organisations" })} className="flex flex-col justify-between rounded-2xl bg-ink p-3 text-start text-white hover:bg-teal"><MapPin className="size-[18px] text-straw" aria-hidden /><span className="w-full text-[13px] leading-tight font-semibold tracking-tight hyphens-auto break-words">{t("home.organisations")}</span></button>
         </div>
       </div>
       <Section title={t("home.upcoming")} onMore={() => open({ screen: "discover", view: "events" })}><Rows>{filterEvents(events, {}).slice(0, 3).map((e) => <EventRow key={e.id} event={e} />)}</Rows></Section>

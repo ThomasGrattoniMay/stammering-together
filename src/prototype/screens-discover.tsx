@@ -7,6 +7,7 @@ import { CalendarPlus, Check, ChevronLeft, ChevronRight, ExternalLink, List, Mai
 import { organisations } from "@/data/organisations";
 import { regions } from "@/data/countries";
 import type { CollectionId, CommunityEvent, EventCategory, RegionId, ResourceTopic, SupportType } from "@/data/types";
+import { dateFormat } from "@/lib/intl";
 import { filterEvents, filterOrganisations, filterResources } from "@/lib/filters";
 import { downloadText, eventStart, eventToIcs } from "@/lib/dates";
 import { useToday } from "@/lib/hooks";
@@ -85,8 +86,8 @@ function Events() {
 
 export function MonthGrid({ month, selected, onSelect, hasEvent, tag }: { month: Date; selected: Date; onSelect: (d: Date) => void; hasEvent: (d: Date) => number; tag: string }) {
   const days = eachDayOfInterval({ start: startOfWeek(startOfMonth(month), { weekStartsOn: 1 }), end: endOfWeek(endOfMonth(month), { weekStartsOn: 1 }) });
-  const weekday = new Intl.DateTimeFormat(tag, { weekday: "narrow" });
-  const full = new Intl.DateTimeFormat(tag, { weekday: "long", day: "numeric", month: "long" });
+  const weekday = dateFormat(tag, { weekday: "narrow" });
+  const full = dateFormat(tag, { weekday: "long", day: "numeric", month: "long" });
   return (
     <div className="grid grid-cols-7 text-center">
       {days.slice(0, 7).map((d) => <span key={d.getTime()} aria-hidden className="pb-1 text-[11px] text-muted">{weekday.format(d)}</span>)}
@@ -107,7 +108,7 @@ export function MonthGrid({ month, selected, onSelect, hasEvent, tag }: { month:
 function PhoneCalendar({ events }: { events: CommunityEvent[] }) {
   const t = useTranslations("events");
   const tag = useTag();
-  const monthName = (d: Date) => new Intl.DateTimeFormat(tag, { month: "long", year: "numeric" }).format(d);
+  const monthName = (d: Date) => dateFormat(tag, { month: "long", year: "numeric" }).format(d);
   const today = useToday();
   const [picked, setPicked] = useState<Date | null>(null);
   const [offset, setOffset] = useState(0);
@@ -213,7 +214,7 @@ export function EventScreen({ id }: { id: string }) {
   const [copied, setCopied] = useState(false);
   if (!e || !today) return <TopBar />;
   const start = eventStart(e, today);
-  const format = (timeZone?: string) => new Intl.DateTimeFormat(tag, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone, timeZoneName: "short" }).format(start);
+  const format = (timeZone?: string) => dateFormat(tag, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZone, timeZoneName: "short" }).format(start);
   const related = filterEvents(events, {}).filter((x) => x.id !== id && (x.category === e.category || x.language === e.language)).slice(0, 2);
   const share = async () => {
     try { await navigator.clipboard.writeText(`${e.title} (${t("common.sample")})`); setCopied(true); setTimeout(() => setCopied(false), 2000); } catch { /* clipboard not permitted */ }

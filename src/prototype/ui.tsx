@@ -6,6 +6,7 @@ import type { Locale } from "@/i18n/locales";
 import { localeInfo } from "@/i18n/locales";
 import type { CommunityEvent, Organisation, Resource, TranslatableText } from "@/data/types";
 import { organisationById } from "@/data/organisations";
+import { dateFormat } from "@/lib/intl";
 import { eventStart } from "@/lib/dates";
 import { useNames, useToday } from "@/lib/hooks";
 import { useDemo } from "./store";
@@ -115,7 +116,7 @@ export function DateBlock({ date, tag }: { date: Date | null; tag: string }) {
   return (
     <span className="flex w-12 shrink-0 flex-col items-center rounded-[10px] bg-sage py-1.5 leading-none text-teal" aria-hidden>
       <span className="text-[18px] font-semibold">{date ? new Intl.DateTimeFormat("en", { day: "numeric" }).format(date) : "·"}</span>
-      <span className="mt-1 text-[11px] font-medium">{date ? new Intl.DateTimeFormat(tag, { month: "short" }).format(date) : " "}</span>
+      <span className="mt-1 text-[11px] font-medium">{date ? dateFormat(tag, { month: "short" }).format(date) : " "}</span>
     </span>
   );
 }
@@ -135,7 +136,7 @@ export function EventRow({ event }: { event: CommunityEvent }) {
         <span className="mt-0.5 block text-[12.5px] leading-snug text-muted">
           <bdi>{organisationById.get(event.organisationId)?.name}</bdi>
           <br />
-          {start && new Intl.DateTimeFormat(tag, { weekday: "short", hour: "2-digit", minute: "2-digit" }).format(start)}
+          {start && dateFormat(tag, { weekday: "short", hour: "2-digit", minute: "2-digit" }).format(start)}
           {" · "}{event.mode === "online" ? t("common.online") : names.country(event.country)}
           {" · "}{names.language(event.language)}
         </span>

@@ -1,0 +1,518 @@
+{
+  "common": {
+    "skip": "Pumunta sa nilalaman",
+    "englishOnly": "Sa Ingles pa lang available ang bahaging ito sa ngayon.",
+    "seeInApp": "Tingnan ito sa app"
+  },
+  "nav": {
+    "main": "Pangunahin",
+    "vision": "Layunin namin",
+    "app": "Tuklasin ang app",
+    "network": "Global network",
+    "charities": "Para sa mga charity",
+    "about": "Tungkol sa amin",
+    "events": "Mga kaganapan at aklatan",
+    "faq": "Mga tanong",
+    "contact": "Makipag-ugnayan",
+    "involved": "Makilahok",
+    "demo": "Tungkol sa demonstrasyong ito",
+    "cta": "Maging founding partner",
+    "open": "Buksan ang menu",
+    "close": "Isara ang menu",
+    "language": "Wika"
+  },
+  "footer": {
+    "nav": "Footer",
+    "line": "Isang platform. Maraming organisasyon. Isang pandaigdigang komunidad.",
+    "notice": "Ipinapakita ng website na ito ang isang iminumungkahing platform. Hindi ito rehistradong charity, wala pang organisasyong sumali, at hindi pa gumagana ang app para sa publiko. Kathang-isip ang mga tao, mensahe, kaganapan at numero sa mga demonstrasyon. Ang mga totoong organisasyon ay nakalista batay lamang sa pampublikong impormasyon."
+  },
+  "phone": {
+    "label": "Interaktibong demonstrasyon ng app",
+    "demo": "Demonstrasyon, halimbawang datos",
+    "reset": "I-reset",
+    "expand": "Buksan sa buong screen",
+    "close": "Isara ang app"
+  },
+  "hero": {
+    "label": "Isang inisyatiba para sa pandaigdigang komunidad ng mga nauutal",
+    "title": "Pinag-uugnay ang mundo ng <a>pagkautal.</a>",
+    "text": "Isipin ang isang lugar kung saan ang mga taong nauutal ay makakahanap ng suporta, makakakonekta sa iba at makikilala ang gawain ng mga charity sa buong mundo. Bumubuo kami ng platform para maging posible iyon.",
+    "cta": "Maging founding partner",
+    "cta2": "Tuklasin ang app",
+    "note": "Isang malayang inisyatiba na naghahanap ng mga organisasyong magiging founding partner.",
+    "languages": "Piliin ang wika ng app",
+    "languagesHint": "Pindutin ang isang pagbati. Magpapalit ng wika ang app."
+  },
+  "mission": {
+    "statement": "Hindi dapat ang tirahan mo, ang wikang sinasalita mo o ang kalagayan mo ang magtakda kung makakahanap ka ng suporta, o ng isa’t isa.",
+    "one": "Sa buong mundo, buong ingat nang ginagawa ng mga charity at self-help group ang gawaing ito. Marami sa mga ito ang mahirap mahanap mula sa labas.",
+    "two": "Gusto naming tipunin ang gawaing iyon sa isang platform na may maraming wika, para mas maraming tao ang makatuklas ng mayroon na."
+  },
+  "challenge": {
+    "title": "May suporta. Dapat ay mas madali itong mahanap.",
+    "text": "Isang grupo rito, isang polyeto roon, isang video na minsang ibinahagi sa chat. Nakakalat ang kapaki-pakinabang na impormasyon sa maraming website, wika at bansa, at kaunting bahagi lang nito ang nakikita ng karamihan.",
+    "evidence": "Karaniwan ang pagkautal. <link>Tinataya ng NHS</link> na humigit-kumulang 1 sa 50 nasa hustong gulang ang nauutal, at humigit-kumulang 1 sa 12 maliliit na bata ang dumaraan sa yugtong nauutal sila.",
+    "toggle": "Paghambingin",
+    "today": "Ngayon",
+    "together": "Magkakasama",
+    "todayNote": "Isang paglalarawan kung saan maaaring kailangang maghanap ang isang tao.",
+    "togetherNote": "Ang pitong bagay ding iyon, at pag-aari pa rin ng organisasyong gumawa ang bawat isa.",
+    "slips": {
+      "group": {
+        "what": "Grupo sa gabi, ikalawang Martes",
+        "where": "Sa website ng isang organisasyon"
+      },
+      "leaflet": {
+        "what": "Polyeto para sa mga guro",
+        "where": "Sa silid-hintayan ng isang klinika"
+      },
+      "post": {
+        "what": "Workshop sa job interview",
+        "where": "Sa isang post sa social media"
+      },
+      "newsletter": {
+        "what": "Weekend ng pamilya, huling mga puwesto",
+        "where": "Sa newsletter para sa mga miyembro"
+      },
+      "chat": {
+        "what": "“May alam ba kayong grupo sa Arabic?”",
+        "where": "Sa isang pribadong group chat"
+      },
+      "pdf": {
+        "what": "Gabay para sa mga magulang, sa French",
+        "where": "Sa isang PDF, pahina 14"
+      },
+      "talk": {
+        "what": "Talumpati ng mga estudyanteng nauutal",
+        "where": "Sa isang video channel"
+      }
+    }
+  },
+  "model": {
+    "seat": "Mananatili sa bawat isa ang sarili nilang upuan.",
+    "table": "Kami ang gumagawa ng <a>mesa.</a>",
+    "text": "Sa pagtitipon ng mga organisasyong mayroon na, mas madaling mahahanap, mas maaabot at mas magkakaugnay ang pinagsama-sama nilang gawain.",
+    "alt": "Isang bilog na mesa na tanaw mula sa itaas. Nakaupo sa paligid nito ang mga organisasyon, kaganapan, sanggunian, serbisyo, taong nauutal, pamilya at kapwa. Ang pinagsasaluhang platform ang mesa sa gitna.",
+    "invite": "May puwesto sa mesang ito ang organisasyon mo.",
+    "hint": "Pumili ng upuan para makita ang ambag nito.",
+    "list": "Basahin bilang listahan",
+    "previous": "Nakaraang upuan",
+    "next": "Susunod na upuan",
+    "seats": {
+      "organisations": {
+        "name": "Mga charity at organisasyon",
+        "short": "Mga organisasyon",
+        "text": "May dalang kahusayan, tiwala at maraming taon ng paggawa. Mananatili sa kanila ang kanilang pangalan, kalayaan, website at komunidad.",
+        "reach": "Ang maraming taon ng lokal na kaalaman ay makakatulong sa mga tao lampas pa sa isang bansa."
+      },
+      "events": {
+        "name": "Mga kaganapan",
+        "short": "Mga kaganapan",
+        "text": "Isang beses ililista ng nag-organisa, saka ipapakita sa mga taong nagsasalita ng wikang iyon, sa sarili nilang oras.",
+        "reach": "Ang isang gabi sa Leeds ay maaaring tumanggap ng nakikinig mula sa Lagos."
+      },
+      "resources": {
+        "name": "Mga artikulo at gabay",
+        "short": "Mga gabay",
+        "text": "Mananatili sa sariling website ng naglathala. Tinutulungan ng platform ang mga tao na mahanap ang mga ito at doon dinadala ang mga mambabasa.",
+        "reach": "Ang gabay na minsang isinulat ay mahahanap sa maraming wika."
+      },
+      "services": {
+        "name": "Mga serbisyo ng suporta",
+        "short": "Suporta",
+        "text": "Ang bawat organisasyon ang nagpapasya kung ano ang iaalok nito at kung tatanggap ito ng mga tanong. Walang ibinabahagi nang walang pahintulot.",
+        "reach": "Malalaman ng taong nangangailangan ng tulong kung sino ang nag-aalok nito, saan man siya nakatira."
+      },
+      "people": {
+        "name": "Mga taong nauutal",
+        "short": "Mga tao",
+        "text": "Hinahanap ang gusto nila, sa wikang gusto nila, nang hindi kailangan ng account para tumingin.",
+        "reach": "Walang dapat maghanap nang mag-isa, o sa wikang hindi kanila."
+      },
+      "families": {
+        "name": "Mga pamilya",
+        "short": "Mga pamilya",
+        "text": "Nakakahanap ng malinaw na impormasyon at ng ibang magulang na may gayon ding mga tanong.",
+        "reach": "Ang tanong ng isang magulang ay makakatulong sa marami pa."
+      },
+      "peers": {
+        "name": "Ugnayan ng magkakapwa",
+        "short": "Mga kapwa",
+        "text": "Mga taong may karanasang maibabahagi, at mga taong gustong makarinig nito, na pinag-uugnay lamang kapag pareho silang pumayag.",
+        "reach": "Baka nasa ibang kontinente ang taong nakakaunawa."
+      }
+    }
+  },
+  "map": {
+    "title": "May mabuting gawain sa <a>bawat kontinente.</a>",
+    "text": "Ang hangarin ay pag-ugnayin ang mga organisasyon sa iba’t ibang bansa, wika at komunidad. Nagsisimula ang mapang ito sa kung ano ang pampubliko na, at ipinapakita ang maaaring maging anyo ng mas kumpletong network.",
+    "search": "Maghanap ayon sa pangalan, lungsod o bansa",
+    "count": "{count, plural, =0 {Walang organisasyon} one {# organisasyon} other {# na organisasyon}}",
+    "results": "Mga organisasyon",
+    "view": "Tingnan bilang",
+    "back": "Lahat ng organisasyon",
+    "where": "Saan",
+    "country": "Bansa",
+    "status": "Tala",
+    "type": "Uri ng organisasyon",
+    "meeting": "Paano sila nagkikita",
+    "google": "Buksan sa Google Maps",
+    "legend": {
+      "confirmed": "Pumayag nang nakasulat na lumahok. Wala pa sa ngayon.",
+      "listed": "Isang totoong organisasyon, ipinapakita mula sa pampublikong impormasyon. Hindi partner, at walang ipinahihiwatig na pagsang-ayon.",
+      "illustrative": "Kathang-isip, para ipakita ang maaaring maging anyo ng kumpletong profile."
+    },
+    "more": "Buksan ang buong direktoryo",
+    "pick": "Pumili ng organisasyon para makita ito sa Google Maps"
+  },
+  "tour": {
+    "title": "Libutin ang app",
+    "text": "Gumagana ang lahat ng nasa telepono. Ikaw mismo ang tumuklas, o hayaan ang tour na ipakita sa iyo ang anim na lugar na mapagsisimulan.",
+    "play": "I-play ang tour",
+    "pause": "I-pause",
+    "steps": {
+      "discover": {
+        "name": "Tumuklas ng mga organisasyon",
+        "text": "Maghanap ayon sa bansa, wika o uri ng suporta, bilang listahan o sa mapa."
+      },
+      "events": {
+        "name": "Tingnan ang mga kaganapan",
+        "text": "Makita ang oras ng nag-organisa at ang oras mo, ang bayad, at kung gaano ito kadaling daluhan."
+      },
+      "library": {
+        "name": "Maghanap ng impormasyon",
+        "text": "Mga koleksyon para sa mga magulang, estudyante at nagtatrabaho, na naka-link sa orihinal na pinagmulan."
+      },
+      "community": {
+        "name": "Sumali sa komunidad",
+        "text": "Mga usapang walang bilang ng follower o puntos ng kasikatan."
+      },
+      "support": {
+        "name": "Humingi ng suporta",
+        "text": "Pitong maiikling tanong, malinaw na dahilan ng bawat mungkahi, at pahintulot bago may ibahagi."
+      },
+      "languages": {
+        "name": "Kumonekta sa iba’t ibang wika",
+        "text": "Basahin ang post sa wikang ginamit sa pagsulat, o humingi ng salin."
+      }
+    }
+  },
+  "eventsHome": {
+    "title": "Isang kalendaryo, inaalagaan ng <a>maraming kamay.</a>",
+    "text": "Hindi na kailangang tingnan ang isang dosenang website at newsletter. Idinaragdag ng bawat organisasyon ang sarili nitong mga kaganapan, at mahahanap ito ng lahat.",
+    "fictional": "Mga halimbawang kaganapan ng mga kathang-isip na organisasyon.",
+    "all": "Lahat ng kaganapan at ang kalendaryo",
+    "libraryTitle": "Isang aklatang nagtuturo sa pinagmulan",
+    "libraryText": "Totoo ang mga link na ito. Dinadala ka ng bawat isa sa organisasyong sumulat nito, dahil dapat basahin ang gawa nila sa sarili nilang salita."
+  },
+  "communityHome": {
+    "title": "Naiintindihan, nang hindi nagpapaliwanag",
+    "text": "Nagkukuwento ang mga tao kung paano ang karaniwang araw, nagtatanungan at magalang na hindi sumasang-ayon. Ang ilan ay nagte-therapy at ang ilan ay hindi. Pareho silang kabilang dito.",
+    "fictional": "Isang kathang-isip na usapang isinulat para sa demonstrasyong ito.",
+    "peerTitle": "Laging malinaw kung sino ang kausap mo",
+    "peerText": "Sariling karanasan ang iniaalok ng mga peer supporter. Hindi sila mga therapist, at hindi hahayaan ng app na mapagkamalan ang dalawa.",
+    "roles": {
+      "member": "Sinumang nakikilahok",
+      "peer": "Nagbabahagi ng sariling karanasan",
+      "mentor": "Nakatapos ng pagsasanay sa isang organisasyon",
+      "charity": "Nagsasalita para sa isang organisasyon",
+      "professional": "May kaugnay na kuwalipikasyon"
+    }
+  },
+  "supportHome": {
+    "title": "Mula sa paghahanap hanggang sa matulungan",
+    "text": "Ilang mahinahong tanong ang magdadala sa mga organisasyong nababagay, kasama ang dahilan ng bawat mungkahi. Ang tao ang pipili ng isa, o wala.",
+    "cta": "Subukan ang paglalakbay sa suporta",
+    "choose": "Ikaw ang magpapasya kung ano ang ibabahagi",
+    "receipt": "Ang makikita ng organisasyon",
+    "nothing": "Wala",
+    "withdraw": "Sa isang gumaganang serbisyo, maaari mo itong bawiin anumang oras.",
+    "share": {
+      "need": {
+        "label": "Ano ang makakatulong",
+        "value": "Sumali sa grupo"
+      },
+      "language": {
+        "label": "Wika",
+        "value": "Portuguese"
+      },
+      "region": {
+        "label": "Pangkalahatang lugar",
+        "value": "South America"
+      },
+      "age": {
+        "label": "Pangkat ng edad",
+        "value": "Nasa hustong gulang"
+      },
+      "contact": {
+        "label": "Paano sasagot",
+        "value": "Sa pamamagitan ng text"
+      },
+      "name": {
+        "label": "Unang pangalan",
+        "value": "Halimbawang pangalan"
+      }
+    }
+  },
+  "languagesHome": {
+    "title": "Hindi isinalin sa bandang huli. Maraming wika mula sa simula.",
+    "text": "Pumili ng wika at basahin ang gayon ding pangako. Parehong gumagana sa tatlumpung wika ang website at ang app, at maaari pang magdagdag.",
+    "choose": "Ipakita sa",
+    "note": "Mga burador pa ang mga saling ito na kailangang suriin ng mga nagsasalita ng bawat wika. Ang impormasyong klinikal, tungkol sa pahintulot at sa proteksyon ay laging susuriin ng tao bago ilathala."
+  },
+  "benefits": {
+    "title": "Ang gawain mo. Mas malawak na abot. Mas matatag na <a>pandaigdigang komunidad.</a>",
+    "text": "Nagbibigay na ng napakahalagang suporta, sanggunian at pagkakataon ang mga organisasyon para sa mga nauutal sa buong mundo. Hangarin naming tipunin ang gawaing iyon sa isang platform na madaling magamit, para mas maraming tao ang makatuklas ng suportang mayroon na.",
+    "gainTitle": "Ang maibibigay ng paglahok",
+    "gain": {
+      "visible": {
+        "name": "Mas madaling mahanap",
+        "text": "Ang taong naghahanap sa wika mo, o malapit sa iyo, ay mahahanap ang organisasyon mo kahit hindi pa niya alam ang pangalan nito."
+      },
+      "events": {
+        "name": "Punuin ang silid",
+        "text": "Magdagdag ng kaganapan nang isang beses at lalabas ito sa pinagsasaluhang kalendaryo, sa feed ng mga follower at sa mga paghahanap."
+      },
+      "reach": {
+        "name": "Mas marami ang makakabasa",
+        "text": "Mananatili ang mga gabay mo sa website mo, at makakarating sa mga mambabasang hindi naaabot ng newsletter mo."
+      },
+      "enquiries": {
+        "name": "Tumanggap ng mas handang mga tanong",
+        "text": "Darating ang mga tao na alam na ang iniaalok mo at pumayag nang ibahagi sa iyo ang tanong nila."
+      },
+      "learn": {
+        "name": "Makipagtulungan sa iba",
+        "text": "Makilala ang mga organisasyong may gayon ding mga tanong, at magplano ng mga kampanya o kaganapan nang magkakasama."
+      }
+    },
+    "notTitle": "Ang hindi nito ibig sabihin",
+    "not": {
+      "independence": "Pagsuko ng kalayaan o pagkakakilanlan ninyo",
+      "website": "Pagpapalit sa website ninyo",
+      "ownership": "Pagkawala ng pagmamay-ari sa mga sanggunian ninyo",
+      "services": "Pagbigay ng kontrol sa mga serbisyo ninyo",
+      "data": "Awtomatikong pagbabahagi ng kumpidensyal na impormasyon",
+      "money": "Pagpasok sa anumang obligasyong pinansyal"
+    },
+    "honest": "Hindi namin maipapangako ang pagdami ng tagasubaybay, pondo o bilang ng mga tanong, at hindi kami magkukunwari."
+  },
+  "dashboard": {
+    "title": "Ang organisasyon mo, nasa mga kamay mo",
+    "text": "Ito ay gumaganang demonstrasyon ng mga mapapamahalaan ng kalahok na organisasyon. Gumawa ng kaganapan at lalabas ito sa telepono sa pahinang ito.",
+    "englishOnly": "Sa Ingles pa lang available ang demonstrasyong ito sa ngayon.",
+    "cta": "Subukan ang dashboard"
+  },
+  "invitation": {
+    "title": "Tumulong na hubugin ang kinabukasan ng pandaigdigang suporta sa pagkautal.",
+    "text": "Wala pang kumpirmadong founding partner. Iyon mismo ang dahilan ng paanyayang ito: idisenyo ang platform kasama ang mga organisasyong pinakanakakakilala sa komunidad na ito.",
+    "cta": "Magpahayag ng interes",
+    "cta2": "Ang kahulugan nito para sa mga organisasyon",
+    "can": {
+      "feedback": "Magbigay ng puna sa panukala",
+      "needs": "Ituro ang mga pangangailangang hindi natutugunan",
+      "safety": "Magpayo tungkol sa accessibility at proteksyon",
+      "tools": "Hubugin ang mga kasangkapang gagamitin ng mga organisasyon",
+      "pilot": "Sumali sa magiging pilot, kung papayag ang dalawang panig"
+    },
+    "none": "Ang sama-samang pagtalakay rito ay walang anumang obligasyon."
+  },
+  "founder": {
+    "title": "Nagsimula ito sa isang simpleng tanong",
+    "role": "Tagapagtatag",
+    "photo": "Susunod ang larawan",
+    "more": "Higit pa tungkol sa tagapagtatag"
+  },
+  "faq": {
+    "title": "Mga makatuwirang tanong",
+    "text": "Kapag may hindi pa napagpapasyahan, sinasabi namin.",
+    "open": "Hindi pa napagpapasyahan",
+    "all": "Basahin ang lahat ng tanong"
+  },
+  "form": {
+    "title": "Magsimula ng usapan",
+    "text": "Sabihin sa amin kung sino ka at ano ang interes mo. Mga dalawang minuto lang ito at walang obligasyon.",
+    "after": {
+      "one": "Binabasa namin ang ipinadala mo at personal kaming sumasagot.",
+      "two": "Mag-uusap tayo, sa sulat o sa tawag, alinman ang gusto mo.",
+      "three": "Ikaw ang magpapasya kung magpapatuloy."
+    },
+    "or": "O sumulat sa",
+    "demoNotice": "Demonstrasyon ang form na ito. Walang ipinapadala o iniimbak sa anumang ita-type mo.",
+    "organisation": "Organisasyon",
+    "country": "Bansa",
+    "website": "Website",
+    "contactName": "Ang pangalan mo",
+    "role": "Ang tungkulin mo",
+    "email": "Email",
+    "language": "Gustong wika",
+    "interests": "Ano ang gusto mong pag-usapan?",
+    "interest": {
+      "listing": "Ilista ang aming organisasyon",
+      "events": "Mag-promote ng mga kaganapan",
+      "resources": "Magbahagi ng mga sanggunian",
+      "enquiries": "Tumanggap ng mga tanong tungkol sa suporta",
+      "community": "Pakikipagtulungan sa komunidad",
+      "pilot": "Sumali sa pilot",
+      "feedback": "Magbigay ng puna",
+      "international": "Mga pandaigdigang pakikipagsosyo"
+    },
+    "message": "Anumang gusto mong idagdag",
+    "optional": "opsyonal",
+    "consent": "Pumapayag akong gamitin ang mga detalyeng ito para sagutin ang pagpapahayag ng interes na ito.",
+    "privacyDemo": "Sa demonstration mode, mananatili ang mga detalye sa tab na ito ng browser at mawawala kapag isinara mo ito.",
+    "privacyLive": "Gagamitin lamang ang mga detalye mo para sagutin ka. Hindi ibinabahagi ang mga ito, at maaari mong hilinging burahin ang mga ito.",
+    "submit": "Ipadala",
+    "submitDemo": "Kumpletuhin ang demonstrasyon",
+    "error": {
+      "organisation": "Ilagay ang pangalan ng organisasyon mo.",
+      "country": "Maglagay ng bansa.",
+      "website": "Maglagay ng web address na tulad ng example.org, o iwanang blangko.",
+      "contactName": "Ilagay ang pangalan mo.",
+      "role": "Ilagay ang tungkulin mo.",
+      "email": "Maglagay ng email address na tulad ng name@example.org.",
+      "interests": "Pumili ng kahit isang paksa.",
+      "consent": "Pakilagyan ng tsek ang kahon para makasagot kami."
+    },
+    "demoTitle": "Walang naipadala",
+    "demoText": "Gumagana ang form, pero hindi pa ito nakakonekta sa inbox. Maaari kang magtago ng kopya ng isinulat mo.",
+    "sentTitle": "Salamat. Naipadala na ang mensahe mo.",
+    "sentText": "Sasagot kami sa email address na ibinigay mo.",
+    "failedTitle": "Hindi naipadala ang mensahe mo",
+    "failedText": "May nangyaring mali. Magtago ng kopya sa ibaba at pakisubukan ulit.",
+    "download": "Mag-download ng kopya",
+    "byEmail": "Ipadala sa email",
+    "again": "Bumalik sa form",
+    "subject": "Pagpapahayag ng interes"
+  },
+  "eventsPage": {
+    "title": "Mga kaganapan at aklatan",
+    "text": "Lahat sa iisang lugar, sinuman ang nag-organisa. Ipinapakita ang mga oras sa sarili mong time zone.",
+    "type": "Uri ng kaganapan",
+    "near": "Bansa",
+    "date": "Kailan",
+    "week": "Susunod na 7 araw",
+    "fortnight": "Susunod na 14 na araw",
+    "month": "Susunod na 30 araw",
+    "fictional": "Ang lahat ng kaganapan dito ay kathang-isip na halimbawa ng mga kathang-isip na organisasyon.",
+    "count": "{count, plural, =0 {Walang kaganapan} one {# kaganapan} other {# na kaganapan}}",
+    "previous": "Nakaraang buwan",
+    "next": "Susunod na buwan",
+    "close": "Isara",
+    "libraryTitle": "Ang aklatan",
+    "libraryText": "Ang mga entry na may link ay bubukas sa orihinal sa website ng naglathala. May tatak ang mga halimbawa.",
+    "collections": "Mga koleksyon"
+  },
+  "vision": {
+    "title": "Isang mundong walang nauutal na nag-iisa.",
+    "text": "Misyon naming pag-isahin ang pandaigdigang komunidad ng mga nauutal sa pamamagitan ng platform na may maraming wika, na nagpapadali sa pag-abot ng impormasyon, pagkakataon, ugnayan at suporta, saan man naroon ang mga tao.",
+    "principlesTitle": "Ang pinaninindigan namin",
+    "principles": {
+      "collaboration": {
+        "name": "Pagtutulungan, hindi kompetisyon",
+        "text": "Tinitipon namin ang mga organisasyong mayroon na at kinikilala ang kanilang gawain."
+      },
+      "connection": {
+        "name": "Pag-uugnay, hindi pagpapalit",
+        "text": "Mananatili sa mga organisasyon ang kanilang pagkakakilanlan, mga serbisyo at mga ugnayan."
+      },
+      "borders": {
+        "name": "Walang hangganan",
+        "text": "Baka ang online na grupo sa ibang kontinente ang siyang nababagay."
+      },
+      "respect": {
+        "name": "Mahalaga ang bawat karanasan",
+        "text": "Walang iisang paraan ng pagkautal at walang iisang paraan ng pagtingin dito. Walang sinuman dito ang kailangang ayusin."
+      },
+      "languages": {
+        "name": "Mahalaga ang bawat wika",
+        "text": "Nauuna ang mga lokal na wika at kultura, at tulay ang pagsasalin."
+      },
+      "judgement": {
+        "name": "Suportang walang panghuhusga",
+        "text": "Ang mga tao ang pumipili ng gusto nila, kahit na wala."
+      }
+    },
+    "dayTitle": "Isang araw sa komunidad",
+    "dayText": "Limang naglalarawang sitwasyon. Hindi ito mga testimonya, at hindi totoo ang mga tao."
+  },
+  "appPage": {
+    "safeTitle": "Kailangang mauna ang kaligtasan",
+    "safeText": "Maaaring may iba’t ibang edad sa isang gumaganang komunidad. Mga pangangailangan ito para sa serbisyong darating. Hindi pa nagagawa o naaaprubahan ang mga ito.",
+    "safeLink": "Ano ang totoo at ano ang ginaya lamang",
+    "safe": {
+      "age": "Mga karanasang angkop sa edad, na may naaangkop na pagtiyak ng edad",
+      "moderation": "Mga sinanay na moderator, na may pag-uulat at pag-block sa bawat usapan",
+      "messaging": "Mga mensaheng may pahintulot lamang, at walang anuman sa pagitan ng matatanda at bata",
+      "location": "Walang eksaktong lokasyon, kailanman",
+      "peers": "Pagsasanay at paggabay para sa bawat peer supporter",
+      "escalation": "Malinaw na hakbang para magpaabot ng alalahanin sa proteksyon at maabot ang agarang tulong"
+    }
+  },
+  "networkPage": {
+    "correct": "Kung kinakatawan mo ang isang organisasyong nakalista rito at may gusto kang ipatama o ipaalis, makipag-ugnayan sa amin."
+  },
+  "charitiesPage": {
+    "phoneTitle": "At ito ang makikita ng mga tao",
+    "phoneText": "Iisang halimbawang datos ang gamit ng telepono at ng dashboard. Maglathala ng kaganapan sa itaas, saka hanapin ito rito sa ilalim ng Mga kaganapan."
+  },
+  "contactPage": {
+    "title": "Makipag-ugnayan",
+    "text": "Maliit at malayang inisyatiba ito. Ang tagapagtatag ang nagbabasa ng mga mensahe.",
+    "charity": "Nagtatrabaho ka sa isang organisasyon",
+    "charityText": "Ang form ng interes ang pinakamagandang simula.",
+    "charityCta": "Magpahayag ng interes",
+    "write": "Mas gusto mong sumulat",
+    "noEmail": "Malapit nang ilathala rito ang isang email address.",
+    "support": "Naghahanap ka ng suporta",
+    "supportText": "Hindi pa tumatakbo ang platform, kaya hindi pa kami mismo makapagbibigay ng suporta. Nakalista sa direktoryo ang mga organisasyong maaaring makatulong.",
+    "supportCta": "Tingnan ang direktoryo",
+    "urgent": "Kagyat ito",
+    "urgentText": "Hindi serbisyong pang-emergency ang website na ito. Sa emergency, tumawag sa numerong pang-emergency kung nasaan ka."
+  },
+  "photos": {
+    "note": "Larawang nagpapakita lamang",
+    "laugh": "Dalawang taong nakaupo sa sahig at nagtatawanan habang may ikatlong nagbabasa sa likod nila",
+    "dawn": "Apat na magkakaibigang magkakaakbay na nanonood ng pagsikat ng araw",
+    "hands": "Dalawang taong magkalapit na nakaupo at nag-uusap, magkasalikop ang mga kamay",
+    "friends": "Tatlong magkakaibigang nagtatawanan sa batong pader, may maulap na gubat sa likod nila"
+  },
+  "directory": {
+    "title": "Maghanap ng suporta, <a>bansa bawat bansa.</a>",
+    "text": "Pumili ng bansa para makita ang mga organisasyon nito at kung paano sila maaabot.",
+    "search": "Maghanap ng bansa o organisasyon",
+    "all": "Lahat ng bansa",
+    "profile": "Tingnan ang profile",
+    "contact": "Makipag-ugnayan",
+    "email": "Email",
+    "phone": "Telepono",
+    "helpline": "Helpline",
+    "address": "Address",
+    "form": "Form sa pakikipag-ugnayan",
+    "openForm": "Buksan ang form",
+    "about": "Tungkol sa organisasyon",
+    "noContact": "Walang detalye sa pakikipag-ugnayan na nakumpirma namin mula mismo sa organisasyon.",
+    "checked": "Mga pampublikong detalye, sinuri noong Enero 2027.",
+    "more": "Higit pa sa {place}",
+    "none": "Walang tumutugma sa paghahanap na iyon.",
+    "correctLink": "Humiling ng pagtatama",
+    "map": "Tingnan sila sa mapa"
+  },
+  "voices": {
+    "title": "Maraming tinig. <a>Isang komunidad.</a>",
+    "experiences": "Iba’t ibang karanasan.",
+    "countries": "Iba’t ibang bansa.",
+    "languages": "Iba’t ibang wika.",
+    "shared": "Iisang komunidad.",
+    "hint": "Pumili ng tao para marinig siya.",
+    "note": "Mga kathang-isip na tao. Mga larawang nagpapakita lamang.",
+    "invite": "May kuwento ang bawat tinig. Gusto naming marinig ang sa iyo.",
+    "inviteText": "Nakaplano para sa hinaharap ang pagbabahagi ng kuwento. Hindi lalabas ang salita o larawan ng sinuman nang walang malinaw na pahintulot, at maaari niya itong baguhin o alisin anumang oras.",
+    "inviteCta": "Tingnan kung paano maaaring magbahagi",
+    "read": "Basahin ang kuwento ni {name}",
+    "close": "Bumalik sa lahat",
+    "previous": "Nakaraang tao",
+    "next": "Susunod na tao",
+    "alt": "Mga larawan ng labing-isang taong hindi makikilala ang mukha. Nagtitipon sila sa isang bilog, tulad ng logo ng StamConnect, na may isang bakanteng puwesto."
+  }
+}

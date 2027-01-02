@@ -7,6 +7,7 @@ import { CalendarPlus, ChevronLeft, ChevronRight, X } from "lucide-react";
 import { organisationById, organisations } from "@/data/organisations";
 import type { AgeGroup, CollectionId, CommunityEvent, EventCategory, Mode, ResourceTopic } from "@/data/types";
 import { localeInfo, type Locale } from "@/i18n/locales";
+import { dateFormat } from "@/lib/intl";
 import { downloadText, eventStart, eventToIcs } from "@/lib/dates";
 import { filterEvents, filterResources, type EventFilter } from "@/lib/filters";
 import { useNames, useToday } from "@/lib/hooks";
@@ -72,7 +73,7 @@ export function EventsExplorer() {
           <p className="mb-4 text-[14.5px] text-muted">{t("fictional")}</p>
           {view === "calendar" && month && today && selectedDay && (
             <div className="mb-8 max-w-md rounded-[2px] border border-line bg-paper p-4">
-              <div className="mb-2 flex items-center justify-between"><button type="button" aria-label={t("previous")} onClick={() => setOffset(offset - 1)} className="grid size-11 place-items-center rounded-full hover:bg-sage"><ChevronLeft className="size-5 rtl:-scale-x-100" aria-hidden /></button><p aria-live="polite" className="font-semibold">{new Intl.DateTimeFormat(tag, { month: "long", year: "numeric" }).format(month)}</p><button type="button" aria-label={t("next")} onClick={() => setOffset(offset + 1)} className="grid size-11 place-items-center rounded-full hover:bg-sage"><ChevronRight className="size-5 rtl:-scale-x-100" aria-hidden /></button></div>
+              <div className="mb-2 flex items-center justify-between"><button type="button" aria-label={t("previous")} onClick={() => setOffset(offset - 1)} className="grid size-11 place-items-center rounded-full hover:bg-sage"><ChevronLeft className="size-5 rtl:-scale-x-100" aria-hidden /></button><p aria-live="polite" className="font-semibold">{dateFormat(tag, { month: "long", year: "numeric" }).format(month)}</p><button type="button" aria-label={t("next")} onClick={() => setOffset(offset + 1)} className="grid size-11 place-items-center rounded-full hover:bg-sage"><ChevronRight className="size-5 rtl:-scale-x-100" aria-hidden /></button></div>
               <MonthGrid month={month} selected={selectedDay} onSelect={setDay} hasEvent={(d) => onDay(d).length} tag={tag} />
             </div>
           )}
@@ -84,10 +85,10 @@ export function EventsExplorer() {
               const following = followed.includes(o.id);
               return (
                 <li key={e.id} className="grid gap-x-8 gap-y-2 border-b border-line py-6 sm:grid-cols-[6.5rem_minmax(0,1fr)]">
-                  <div className="text-teal"><span className="block text-[2rem] leading-none font-semibold tracking-tight">{start ? start.getDate() : " "}</span><span className="text-[14.5px] font-medium">{start && new Intl.DateTimeFormat(tag, { month: "short", weekday: "short" }).format(start)}</span></div>
+                  <div className="text-teal"><span className="block text-[2rem] leading-none font-semibold tracking-tight">{start ? start.getDate() : " "}</span><span className="text-[14.5px] font-medium">{start && dateFormat(tag, { month: "short", weekday: "short" }).format(start)}</span></div>
                   <div><h3 className="text-[1.35rem] leading-snug font-semibold tracking-tight"><button type="button" lang={e.language} dir="auto" onClick={() => setOpenId(e.id)} className="text-start underline-offset-4 hover:underline">{e.title}</button></h3>
                     <p className="mt-1 text-[15px] text-muted"><bdi>{o.name}</bdi> <button type="button" aria-pressed={following} aria-label={`${a(following ? "common.following" : "common.follow")}: ${o.name}`} onClick={() => toggle("followed", o.id)} className="link ms-1 min-h-8 text-[14px]">{a(following ? "common.following" : "common.follow")}</button></p>
-                    <p className="mt-2 text-[15.5px]">{[start && new Intl.DateTimeFormat(tag, { hour: "2-digit", minute: "2-digit", timeZoneName: "short" }).format(start), e.mode === "online" ? a("common.online") : e.place, names.language(e.language), e.cost ?? a("common.free"), e.ages.map((x) => a(`age.${x}`)).join(", ")].filter(Boolean).map((x, i) => <span key={i}>{i > 0 && " · "}<bdi>{x}</bdi></span>)}</p></div>
+                    <p className="mt-2 text-[15.5px]">{[start && dateFormat(tag, { hour: "2-digit", minute: "2-digit", timeZoneName: "short" }).format(start), e.mode === "online" ? a("common.online") : e.place, names.language(e.language), e.cost ?? a("common.free"), e.ages.map((x) => a(`age.${x}`)).join(", ")].filter(Boolean).map((x, i) => <span key={i}>{i > 0 && " · "}<bdi>{x}</bdi></span>)}</p></div>
                 </li>
               );
             })}
@@ -112,7 +113,7 @@ function EventDetail({ event: e, today }: { event: CommunityEvent; today: Date }
   const toggle = useDemo((s) => s.toggle);
   const o = organisationById.get(e.organisationId)!;
   const start = eventStart(e, today);
-  const when = (timeZone?: string) => new Intl.DateTimeFormat(tag, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZoneName: "short", timeZone }).format(start);
+  const when = (timeZone?: string) => dateFormat(tag, { weekday: "long", day: "numeric", month: "long", hour: "2-digit", minute: "2-digit", timeZoneName: "short", timeZone }).format(start);
   return (
     <>
       <Dialog.Close aria-label={t("close")} className="float-end -me-2 -mt-2 grid size-11 place-items-center rounded-full hover:bg-sage"><X className="size-5" aria-hidden /></Dialog.Close>
